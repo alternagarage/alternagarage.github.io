@@ -1,0 +1,2405 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="青森県三戸郡階上町（国道沿い）のレンタルガレージ「オルタナガレージ」。車ガレージ1〜4号・バイクガレージ1〜8号、全契約者が24時間使える共用フリーガレージ付き。初期費用は初月賃料のみ。開業準備中です。" />
+<link rel="icon" href="data:," />
+<title>オルタナガレージ | 階上町のレンタルガレージ（開業準備中）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f3f3f0;
+    --bg-2:#e9e9e4;
+    --surface:#ffffff;
+    --surface-2:#f7f7f3;
+    --ink:#191c20;
+    --ink-2:#3f454e;
+    --muted:#6b7280;
+    --line:#d9d9d2;
+    --accent:#5a5e38;
+    --accent-ink:#454a28;
+    --accent-soft:#eef0e0;
+    --dark:#14161a;
+    --dark-2:#1e2127;
+    --on-dark:#f4f2ec;
+    --on-dark-2:#c9cdd4;
+    --steel:#2a2e35;
+    --ok:#1d7a4f;
+    --olive:#3f4226;
+    --olive-2:#565a36;
+    --gold:#b08d4f;
+    --gold-soft:#f3ecd9;
+    --radius:14px;
+    --header-h:64px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101215;
+      --bg-2:#16181c;
+      --surface:#1a1d22;
+      --surface-2:#20232a;
+      --ink:#f2f1ec;
+      --ink-2:#d3d6dc;
+      --muted:#9aa1ab;
+      --line:#2e323a;
+      --accent:#7a7f4e;
+      --accent-ink:#d6d9ae;
+      --accent-soft:#262a1a;
+      --dark:#0b0c0e;
+      --dark-2:#17191d;
+      --on-dark:#f4f2ec;
+      --on-dark-2:#c9cdd4;
+      --steel:#262a31;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-anchor:none}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  .en{font-family:"Archivo","Noto Sans JP",sans-serif;letter-spacing:.04em}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  section{scroll-margin-top:calc(var(--header-h) + 16px)}
+
+  /* draft bar */
+  .draft-bar{background:var(--dark);color:var(--on-dark);font-size:.82rem}
+  .draft-bar .wrap{display:flex;gap:10px;align-items:center;justify-content:center;padding-top:8px;padding-bottom:8px;text-align:center;flex-wrap:wrap}
+  .draft-bar b{background:var(--accent);color:#fff;padding:1px 10px;border-radius:999px;font-size:.75rem;letter-spacing:.08em;white-space:nowrap}
+  .draft-bar span{color:var(--on-dark-2)}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--header-h)}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand-logo{height:44px;width:auto;max-width:160px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 8px;flex:0 0 auto}
+  .brand-text{display:flex;flex-direction:column;line-height:1.25}
+  .brand .name{font-weight:900;font-size:1.08rem;letter-spacing:.02em;white-space:nowrap}
+  .brand .name em{font-style:normal;color:var(--accent)}
+  .brand .sub{font-size:.64rem;color:var(--muted);letter-spacing:.14em;font-weight:700;white-space:nowrap}
+  @media (max-width:560px){ .brand-logo{max-width:132px;height:38px} .brand .name{font-size:.98rem} }
+  nav.main{display:flex;gap:4px;align-items:center}
+  nav.main a{text-decoration:none;font-size:.86rem;font-weight:700;color:var(--ink-2);padding:9px 9px;border-radius:8px;white-space:nowrap}
+  nav.main a:hover{color:var(--accent-ink);background:var(--surface)}
+  nav.main a.cta{background:var(--ink);color:var(--bg);margin-left:8px;padding:10px 18px}
+  nav.main a.cta:hover{background:var(--accent);color:#fff}
+  .menu-btn{display:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+  .menu-btn span{display:block;width:20px;height:2px;background:var(--ink)}
+  .header-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+  .member-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--accent);color:#fff;font-weight:800;font-size:.92rem;text-decoration:none;padding:10px 18px;border-radius:10px;min-height:44px;white-space:nowrap;box-shadow:0 2px 10px rgba(90,94,56,.35)}
+  .member-btn:hover{background:#6b7044;color:#fff}
+  .member-btn svg{flex:0 0 17px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  @media (max-width:560px){
+    .brand-text{display:none}
+    .member-btn{padding:9px 13px;font-size:.85rem}
+  }
+  @media (max-width:1080px){
+    nav.main{display:none;position:absolute;top:var(--header-h);left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px}
+    nav.main.open{display:flex}
+    nav.main a{padding:12px}
+    nav.main a.cta{margin:8px 0 0;text-align:center}
+    .menu-btn{display:flex}
+    .brand .sub{display:none}
+  }
+
+  /* hero */
+  .hero{position:relative;background:var(--dark);color:var(--on-dark)}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.95}
+  .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg, rgba(10,11,13,.9) 0%, rgba(10,11,13,.68) 48%, rgba(10,11,13,.18) 80%), linear-gradient(0deg, rgba(10,11,13,.6), transparent 45%)}
+  .hero-in{position:relative;padding:72px 0 80px;max-width:640px}
+  .hero .status{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em}
+  .hero .status i{width:8px;height:8px;border-radius:50%;background:#d9b877;display:inline-block}
+  .hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.28;font-weight:900;margin:22px 0 6px;letter-spacing:.01em}
+  .hero h1 .hl{color:#d9b877}
+  .hero .romaji{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.34em;font-size:.8rem;color:var(--on-dark-2);margin:0 0 4px}
+  .hero p.lead{font-size:1.06rem;color:var(--on-dark-2);margin:14px 0 0;max-width:34em}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:10px;padding:14px 26px;font-size:.98rem;border:1px solid transparent;cursor:pointer;min-height:48px}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:#6b7044}
+  .btn-ghost{background:rgba(255,255,255,.06);color:var(--on-dark);border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-dark{background:var(--ink);color:var(--bg)}
+  .btn-dark:hover{background:var(--accent);color:#fff}
+  .btn-line{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  .hero-facts{display:flex;gap:0;flex-wrap:wrap;margin-top:44px;border-top:1px solid rgba(255,255,255,.22);padding-top:22px}
+  .hero-facts div{padding-right:28px;margin-right:28px;border-right:1px solid rgba(255,255,255,.18)}
+  .hero-facts div:last-child{border-right:0;margin-right:0;padding-right:0}
+  .hero-facts b{display:block;font-family:"Archivo",sans-serif;font-size:1.5rem;font-weight:800;line-height:1.2}
+  .hero-facts span{font-size:.8rem;color:var(--on-dark-2)}
+  .img-note{position:relative;text-align:right;font-size:.72rem;color:rgba(255,255,255,.75);padding:0 20px 12px;max-width:1120px;margin:-34px auto 0}
+  @media (max-width:640px){ .hero-in{padding:40px 0 56px} .hero h1{margin-top:16px} .hero-cta{margin-top:22px} .hero-facts div{padding-right:16px;margin-right:16px} }
+
+  /* sections */
+  .sec{padding:84px 0}
+  .sec.alt{background:var(--bg-2)}
+  .sec-head{max-width:720px;margin-bottom:40px}
+  .sec-head .no{font-family:"Archivo",sans-serif;font-weight:800;color:var(--accent);letter-spacing:.22em;font-size:.78rem;margin:0 0 8px}
+  .sec-head h2{font-size:clamp(1.55rem,4vw,2.15rem);font-weight:900;line-height:1.4;margin:0 0 12px}
+  .sec-head p{color:var(--ink-2);margin:0}
+  .note{font-size:.85rem;color:var(--muted)}
+
+  /* concept */
+  .concept-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;max-width:840px}
+  @media (max-width:860px){ .concept-grid{grid-template-columns:1fr} }
+  .concept-grid h3{font-size:1.3rem;font-weight:900;margin:0 0 14px;line-height:1.55}
+  .concept-grid p{color:var(--ink-2);margin:0 0 14px}
+  .points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  .points li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+  .points .ic{flex:0 0 38px;width:38px;height:38px;border-radius:9px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
+  .points .ic svg{width:21px;height:21px;stroke:var(--accent-ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .points b{display:block;font-size:.98rem}
+  .points span{font-size:.88rem;color:var(--ink-2)}
+  .photo-card{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .photo-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .photo-card figcaption{font-size:.78rem;color:var(--muted);padding:10px 14px;background:var(--surface)}
+
+  /* garage cards */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media (max-width:860px){ .cards{grid-template-columns:1fr} }
+  .g-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .g-card img{aspect-ratio:2/1;object-fit:cover;width:100%}
+  .g-body{padding:26px 26px 28px;display:flex;flex-direction:column;gap:0;flex:1}
+  .g-tag{display:inline-block;align-self:flex-start;background:var(--accent-soft);color:var(--accent-ink);font-weight:800;font-size:.78rem;padding:3px 12px;border-radius:999px;letter-spacing:.05em}
+  .g-card h3{font-size:1.35rem;font-weight:900;margin:12px 0 4px}
+  .g-card .desc{color:var(--ink-2);font-size:.94rem;margin:0 0 18px}
+  .spec{width:100%;border-collapse:collapse;font-size:.9rem;margin-bottom:20px}
+  .spec th,.spec td{padding:9px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .spec th{color:var(--muted);font-weight:500;width:38%;white-space:nowrap}
+  .spec td{font-weight:700}
+  .price-row{margin-top:auto;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:16px}
+  .price-row .yen{font-family:"Archivo",sans-serif;font-size:2rem;font-weight:900;line-height:1}
+  .price-row .per{color:var(--muted);font-size:.88rem}
+  .price-row .incl{background:var(--dark);color:var(--on-dark);font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px}
+  @media (prefers-color-scheme: dark){ .price-row .incl{background:var(--on-dark);color:var(--dark)} }
+  .avail{font-size:.85rem;color:var(--ok);font-weight:700;margin-top:8px}
+
+  .vac-group{margin-bottom:30px}
+  .vac-group:last-of-type{margin-bottom:0}
+  .vac-group>h3{font-size:1.05rem;font-weight:900;margin:0 0 6px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .vac-group>h3 .sub{font-size:.82rem;font-weight:500;color:var(--muted)}
+  .vac-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+  @media (max-width:860px){ .vac-grid{grid-template-columns:repeat(2,1fr)} }
+  .vac-cell{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+  .vac-cell .unit{font-weight:900;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+  .vac-cell .unit .en{font-size:.72rem;color:var(--muted);letter-spacing:.12em}
+  .vac-cell .meta{font-size:.82rem;color:var(--ink-2);margin:0}
+  .vac-cell.free-cell{border-color:var(--gold);background:var(--gold-soft)}
+  @media (prefers-color-scheme: dark){ .vac-cell.free-cell{background:#2a2415} }
+  .st{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-size:.8rem;font-weight:800;padding:4px 12px;border-radius:999px;white-space:nowrap}
+  .st i{width:8px;height:8px;border-radius:50%;background:currentColor;flex:0 0 auto}
+  .st-pre{background:var(--bg-2);color:var(--ink-2);border:1px solid var(--line)}
+  .st-open{background:#e3f2e9;color:var(--ok);border:1px solid #bcdcc9}
+  .st-apply{background:#fdf0dc;color:#9a6206;border:1px solid #eed9ac}
+  .st-full{background:#f6e3e0;color:#a33c2e;border:1px solid #e8c4bd}
+  .st-soon{background:#e4e9f7;color:#2f4a8a;border:1px solid #b9c6e8}
+  .vac-chip .st-soon{white-space:normal;line-height:1.45;text-align:left}
+  .vac-guide{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:26px;font-size:.92rem;color:var(--ink-2)}
+  .vac-guide b{color:var(--ink)}
+  .vac-guide p{margin:0}
+  .vac-guide .st{margin:0 2px;vertical-align:1px}
+  @media (prefers-color-scheme: dark){
+    .st-open{background:#12281d;border-color:#274d38}
+    .st-apply{background:#2c2210;border-color:#57451c;color:#e0b45e}
+    .st-full{background:#2e1a16;border-color:#5c332a;color:#e59a8d}
+    .st-soon{background:#1a2440;border-color:#3a4c7d;color:#a9bde8}
+  }
+
+  /* free garage */
+  .free{background:var(--dark);color:var(--on-dark)}
+  .free .sec-head h2{color:var(--on-dark)}
+  .free .sec-head p{color:var(--on-dark-2)}
+  .free-grid{display:grid;grid-template-columns:1fr;gap:24px;align-items:stretch;max-width:840px}
+  @media (max-width:860px){ .free-grid{grid-template-columns:1fr} }
+  .free-photo{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/3}
+  .free-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .free-photo figcaption{position:absolute;left:0;right:0;bottom:0;font-size:.75rem;color:rgba(255,255,255,.85);background:linear-gradient(transparent,rgba(0,0,0,.65));padding:26px 16px 10px}
+  .equip{background:var(--dark-2);border:1px solid #33373f;border-radius:18px;padding:28px}
+  .equip h3{margin:0 0 6px;font-size:1.15rem;font-weight:900}
+  .equip>p{color:var(--on-dark-2);font-size:.92rem;margin:0 0 18px}
+  .equip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  @media (max-width:480px){ .equip ul{grid-template-columns:1fr} }
+  .equip li{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;font-weight:700;padding:15px 0;border-bottom:1px dashed #3a3f47}
+  .equip li svg{flex:0 0 20px;width:20px;height:20px;margin-top:3px;stroke:#d9b877;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .equip li small{display:block;font-weight:400;color:var(--on-dark-2);font-size:.8rem}
+
+  /* features */
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:860px){ .feat-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .feat-grid{grid-template-columns:1fr} }
+  .feat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .feat .ic{width:44px;height:44px;border-radius:10px;background:var(--steel);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .feat .ic svg{width:23px;height:23px;stroke:#d9b877;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .feat h3{font-size:1.02rem;font-weight:900;margin:0 0 6px}
+  .feat p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+
+  .price-notes{margin-top:16px;font-size:.86rem;color:var(--muted)}
+  .price-notes li{margin-bottom:4px}
+
+  /* fee summary table: rent / initial fee / reservation prepayment */
+  .fee-title{font-size:1.15rem;font-weight:900;margin:0 0 6px}
+  .fee-lead{margin:0 0 14px;color:var(--ink-2);font-size:.92rem}
+  .fee-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:.95rem}
+  .fee-table th,.fee-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+  .fee-table thead th{background:var(--steel);color:#f4f2ec;font-size:.85rem;letter-spacing:.04em;line-height:1.5}
+  .fee-table thead th small{display:block;font-weight:500;color:#c9cdd4;font-size:.76rem;letter-spacing:0}
+  .fee-table tbody th{font-weight:900;white-space:nowrap;line-height:1.5}
+  .fee-table tbody th small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+  .fee-table .amount{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.25rem;white-space:nowrap}
+  .fee-table .unit{color:var(--muted);font-size:.82rem;white-space:nowrap}
+  .fee-table tbody tr.fixed{background:var(--accent-soft)}
+  .fee-table tbody tr:last-child th,.fee-table tbody tr:last-child td{border-bottom:0}
+  .fee-table tbody tr[data-detail]{cursor:pointer}
+  .fee-table tbody tr[data-detail]:hover{background:var(--surface-2)}
+  .fee-table tbody tr.fixed[data-detail]:hover{background:var(--accent-soft)}
+  .fee-badge{display:inline-block;background:var(--olive);color:#fff;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+  @media (max-width:640px){
+    .fee-table thead{display:none}
+    .fee-table,.fee-table tbody,.fee-table tr,.fee-table td,.fee-table th{display:block;width:100%}
+    .fee-table tbody tr{padding:14px 16px;border-bottom:1px solid var(--line)}
+    .fee-table tbody tr:last-child{border-bottom:0}
+    .fee-table tbody th{padding:0 0 8px;border:0;white-space:normal}
+    .fee-table tbody td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:5px 0;border:0;text-align:right}
+    .fee-table tbody td::before{content:attr(data-label);color:var(--muted);font-size:.82rem;font-weight:700;text-align:left}
+    .fee-table .amount{font-size:1.12rem}
+  }
+
+  /* flow */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
+  @media (max-width:860px){ .flow{grid-template-columns:1fr 1fr} }
+  @media (max-width:520px){ .flow{grid-template-columns:1fr} }
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .step .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.6rem;color:var(--accent);line-height:1}
+  .step h3{font-size:1rem;font-weight:900;margin:10px 0 6px}
+  .step p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+  /* apply / contract entry */
+  .flow-6{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:860px){ .flow-6{grid-template-columns:1fr 1fr} }
+  @media (max-width:520px){ .flow-6{grid-template-columns:1fr} }
+  .apply-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:860px){ .apply-grid{grid-template-columns:1fr} }
+  .apply-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+  .apply-card .kicker{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.18em;font-size:.72rem;color:var(--accent);margin:0 0 8px}
+  .apply-card h3{font-size:1.12rem;font-weight:900;margin:0 0 8px;line-height:1.5}
+  .apply-card p{font-size:.9rem;color:var(--ink-2);margin:0 0 16px}
+  .apply-card ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:7px;font-size:.87rem;color:var(--ink-2)}
+  .apply-card ul li{display:flex;gap:8px;align-items:flex-start}
+  .apply-card ul li::before{content:"";flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:.55em}
+  .apply-card .foot{margin-top:auto}
+  .btn-disabled{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;border-radius:10px;padding:13px 20px;font-size:.92rem;min-height:48px;background:var(--bg-2);color:var(--muted);border:1px dashed var(--line);cursor:not-allowed;width:100%;text-align:center}
+  .keybox-band{margin-top:22px}
+  .qr-box{border:2px dashed var(--line);border-radius:14px;background:var(--surface-2);padding:26px 20px;text-align:center;color:var(--muted);font-size:.88rem}
+  .qr-box b{display:block;color:var(--ink);font-size:1rem;margin-bottom:6px}
+  .qr-box .qr-mark{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.3em;font-size:1.4rem;color:var(--ink-2);margin-bottom:10px}
+
+  /* access + faq */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  @media (max-width:860px){ .two-col{grid-template-columns:1fr} }
+  .access-list{margin:0;padding:0;list-style:none}
+  .access-list li{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .access-list li:last-child{border-bottom:0}
+  .access-list .k{flex:0 0 92px;font-weight:900;font-size:.9rem}
+  .access-list .v{color:var(--ink-2);font-size:.94rem}
+  .map-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:800;color:var(--accent-ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:12px 20px;border-radius:10px;min-height:48px}
+  .map-link:hover{border-color:var(--accent)}
+  details.faq{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details.faq summary{cursor:pointer;font-weight:800;padding:16px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-family:"Archivo",sans-serif;font-size:1.3rem;color:var(--accent);flex:0 0 auto}
+  details.faq[open ] summary::after{content:"−"}
+  details.faq .a{padding:0 18px 18px;color:var(--ink-2);font-size:.93rem}
+
+  /* terms */
+  .terms-layout{display:grid;grid-template-columns:250px 1fr;gap:36px;align-items:start}
+  @media (max-width:860px){ .terms-layout{grid-template-columns:1fr} }
+  .terms-toc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:sticky;top:calc(var(--header-h) + 16px)}
+  @media (max-width:860px){ .terms-toc{position:static} }
+  .terms-toc h3{font-size:.95rem;font-weight:900;margin:0 0 12px}
+  .terms-toc ol{margin:0;padding:0 0 0 1.4em;display:grid;gap:7px;font-size:.87rem}
+  .terms-toc a{color:var(--ink-2);text-decoration:none}
+  .terms-toc a:hover{color:var(--accent-ink);text-decoration:underline}
+  .terms-toc .draft-note{font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+  .terms-doc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:36px 38px}
+  @media (max-width:640px){ .terms-doc{padding:26px 20px} }
+  .terms-doc .lead{color:var(--ink-2);font-size:.94rem;margin:0 0 8px}
+  .terms-doc article{padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--header-h) + 16px)}
+  .terms-doc article:first-of-type{padding-top:14px}
+  .terms-doc article:last-of-type{border-bottom:0;padding-bottom:4px}
+  .terms-doc h3{font-size:1.05rem;font-weight:900;margin:0 0 10px;display:flex;gap:10px;align-items:baseline}
+  .terms-doc h3 .art-no{font-family:"Archivo",sans-serif;font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.06em;white-space:nowrap}
+  .terms-doc p{font-size:.92rem;color:var(--ink-2);margin:0 0 8px}
+  .terms-doc p:last-child{margin-bottom:0}
+  .terms-doc ul,.terms-doc ol{margin:6px 0 8px;padding-left:1.5em;font-size:.92rem;color:var(--ink-2);display:grid;gap:5px}
+  .terms-doc b{color:var(--ink)}
+  .terms-end{margin-top:26px;padding-top:18px;border-top:2px solid var(--ink);font-size:.88rem;color:var(--muted)}
+
+  /* terms confirmation checks */
+  .art-check{display:flex;gap:12px;align-items:flex-start;margin-top:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;cursor:pointer;font-size:.88rem;color:var(--ink-2);line-height:1.65}
+  .art-check input{flex:0 0 auto;width:22px;height:22px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer}
+  .art-check b{color:var(--ink)}
+  .art-check.on{background:var(--accent-soft);border-color:var(--accent)}
+  .agree-box{margin-top:26px;border:2px solid var(--ink);border-radius:14px;padding:22px}
+  @media (max-width:640px){ .agree-box{padding:18px 16px} }
+  .agree-progress{font-size:.9rem;color:var(--ink-2)}
+  .agree-progress b{color:var(--ink);font-family:"Archivo",sans-serif;font-size:1.05rem}
+  .agree-bar{height:8px;border-radius:99px;background:var(--bg-2);overflow:hidden;margin:0 0 18px}
+  .agree-bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .3s ease}
+  .agree-check{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:1.02rem;font-weight:900;color:var(--ink);line-height:1.6}
+  .agree-check input{flex:0 0 auto;width:26px;height:26px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer}
+  .agree-check input:disabled{cursor:not-allowed;opacity:.45}
+  .agree-check:has(input:disabled){color:var(--muted);cursor:not-allowed}
+  .agree-hint{font-size:.84rem;color:var(--muted)}
+  .agree-done{background:#e3f2e9;border:1px solid #bcdcc9;color:var(--ok);border-radius:10px;padding:12px 14px;font-size:.9rem;font-weight:700}
+  @media (prefers-color-scheme: dark){ .agree-done{background:#12281d;border-color:#274d38} }
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .agree-apply{margin-top:20px;border-top:1px solid var(--line);padding-top:20px}
+  .apply-missing{background:#fdf0dc;border:1px solid #eed9ac;color:#7a5205;border-radius:10px;padding:12px 14px;font-size:.9rem;font-weight:700}
+  .apply-missing a{color:var(--accent-ink);text-decoration:underline}
+  @media (prefers-color-scheme: dark){ .apply-missing{background:#2c2210;border-color:#57451c;color:#e0b45e} }
+
+  /* terms as a separate page (shown on the way to contracting) */
+  body[data-page="home"] #terms{display:none}
+  body[data-page="terms"] main>*:not(#terms){display:none}
+  body[data-page="terms"] #terms{min-height:70vh}
+  /* terms page: always a bright, easy-to-read colour scheme (scoped to #terms only; other pages unchanged) */
+  #terms{
+    color-scheme:light;
+    --bg:#faf8f2;--bg-2:#efe9d8;--surface:#ffffff;--surface-2:#f7f4ea;
+    --ink:#1d2126;--ink-2:#383f47;--muted:#5c646e;--line:#e0dac7;
+    --accent:#5a5e38;--accent-ink:#454a28;--accent-soft:#eef0e0;--ok:#1d7a4f;
+    background:#faf8f2;color:var(--ink);box-shadow:inset 0 4px 0 var(--gold);
+  }
+  #terms .sec-head .no{color:var(--olive-2)}
+  #terms .sec-head h2{color:var(--ink)}
+  #terms .sec-head p{color:var(--ink-2)}
+  #terms .page-back{background:#ffffff;color:var(--accent-ink);border-color:var(--line)}
+  #terms .page-back:hover{border-color:var(--gold)}
+  #terms .terms-toc,#terms .terms-doc{background:#ffffff;border-color:var(--line);box-shadow:0 10px 30px rgba(76,80,44,.07)}
+  #terms .terms-toc h3{color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:8px}
+  #terms .terms-toc a{color:var(--ink-2)}
+  #terms .terms-toc a:hover{color:var(--accent-ink)}
+  #terms .terms-toc .draft-note{color:var(--muted);border-top-color:var(--line)}
+  #terms .terms-doc .lead,#terms .terms-doc p,#terms .terms-doc ul,#terms .terms-doc ol{color:var(--ink-2)}
+  #terms .terms-doc article{border-bottom-color:var(--line)}
+  #terms .terms-doc h3{color:var(--ink)}
+  #terms .terms-doc h3 .art-no{color:var(--olive-2)}
+  #terms .terms-doc b{color:var(--ink)}
+  #terms .terms-doc h3 .sum-btn{background:var(--accent-soft);color:var(--accent-ink);border-color:var(--line)}
+  #terms .terms-doc h3 .sum-btn:hover{border-color:var(--accent)}
+  #terms .terms-end{border-top:2px solid var(--gold);color:var(--muted)}
+  #terms .art-check{background:var(--surface-2);border-color:var(--line);color:var(--ink-2)}
+  #terms .art-check b{color:var(--ink)}
+  #terms .art-check.on{background:var(--accent-soft);border-color:var(--accent)}
+  #terms .art-check input,#terms .agree-check input{accent-color:var(--accent)}
+  #terms .agree-box{background:#fffefa;border-color:var(--olive-2)}
+  #terms .agree-progress{color:var(--ink-2)}
+  #terms .agree-progress b{color:var(--ink)}
+  #terms .agree-bar{background:#eae3cf}
+  #terms .agree-bar span{background:var(--olive-2)}
+  #terms .agree-check{color:var(--ink)}
+  #terms .agree-check:has(input:disabled){color:var(--muted)}
+  #terms .agree-hint{color:var(--muted)}
+  #terms .agree-done{background:#e3f2e9;border-color:#bcdcc9;color:#17613f}
+  #terms .pre-notice,#terms .apply-missing{background:#fdf0dc;border-color:#eed9ac;color:#7a5205}
+  #terms .pre-notice b{color:#5f3f04}
+  #terms .apply-missing a{color:var(--accent-ink)}
+  #terms .btn-accent{background:var(--accent);color:#ffffff}
+  #terms .btn-accent:hover{background:var(--olive-2)}
+  #terms .terms-foot-nav .btn-line{background:#ffffff;color:var(--ink);border-color:var(--line)}
+  #terms .terms-foot-nav .btn-line:hover{border-color:var(--accent)}
+  /* summary dialog opened from the terms page follows the same bright scheme */
+  body[data-page="terms"] dialog.detail{
+    color-scheme:light;
+    --bg:#faf8f2;--surface:#ffffff;--surface-2:#f7f4ea;
+    --ink:#1d2126;--ink-2:#383f47;--muted:#5c646e;--line:#e0dac7;
+    --accent:#5a5e38;--accent-ink:#454a28;--accent-soft:#eef0e0;
+    background:#ffffff;color:var(--ink);
+  }
+  /* contact form as a separate page (opened from the email links) */
+  body[data-page="home"] #contact-form{display:none}
+  body[data-page="contact"] main>*:not(#contact-form){display:none}
+  body[data-page="contact"] #contact-form{min-height:70vh}
+  /* application form as a separate page (opened from the apply section) */
+  body[data-page="home"] #apply-form{display:none}
+  body[data-page="apply"] main>*:not(#apply-form){display:none}
+  body[data-page="apply"] #apply-form{min-height:70vh}
+  /* application form page: same bright scheme as the terms page, fixed light even in dark mode (scoped to #apply-form only) */
+  #apply-form{
+    color-scheme:light;
+    --bg:#faf8f2;--bg-2:#efe9d8;--surface:#ffffff;--surface-2:#f7f4ea;
+    --ink:#1d2126;--ink-2:#383f47;--muted:#5c646e;--line:#e0dac7;
+    --accent:#5a5e38;--accent-ink:#454a28;--accent-soft:#eef0e0;--ok:#1d7a4f;
+    --on-dark:#1d2126;--on-dark-2:#5c646e;
+    background:#faf8f2;color:var(--ink);box-shadow:inset 0 4px 0 var(--gold);
+  }
+  #apply-form .sec-head .no{color:var(--olive-2)}
+  #apply-form .sec-head h2{color:var(--ink)}
+  #apply-form .sec-head p{color:var(--ink-2)}
+  #apply-form .page-back{background:#ffffff;color:var(--accent-ink);border-color:var(--line)}
+  #apply-form .page-back:hover{border-color:var(--gold)}
+  #apply-form .contact{background:transparent;color:var(--ink);padding:0}
+  #apply-form .cform{max-width:760px;background:#ffffff;border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:0 10px 30px rgba(76,80,44,.07)}
+  @media (max-width:640px){ #apply-form .cform{padding:22px 18px} }
+  #apply-form .cform label{color:var(--ink)}
+  #apply-form .cform .req{background:var(--accent);color:#ffffff}
+  #apply-form .cform input,#apply-form .cform select,#apply-form .cform textarea{background:var(--surface-2);color:var(--ink);border-color:var(--line)}
+  #apply-form .cform input:focus,#apply-form .cform select:focus,#apply-form .cform textarea:focus{outline-color:var(--accent);border-color:var(--accent)}
+  #apply-form .pre-notice{background:#fdf0dc;border-color:#eed9ac;color:#7a5205}
+  #apply-form .pre-notice b{color:#5f3f04}
+  #apply-form .test-status{border-radius:12px;padding:14px 16px;font-size:.92rem;font-weight:700;line-height:1.7;margin:14px 0 0}
+  #apply-form .test-status[hidden]{display:none}
+  #apply-form .test-status.ok{background:#e3f2e9;border:1px solid #bcdcc9;color:#17613f}
+  #apply-form .test-status.ng{background:#fdf0dc;border:1px solid #eed9ac;color:#7a5205}
+  #apply-form .test-mailto{width:100%;margin-top:12px;background:#ffffff;color:var(--ink);border-color:var(--accent)}
+  #apply-form .test-mailto[hidden]{display:none}
+  #apply-form .contact .cform-note{color:var(--muted)}
+  #apply-form .btn-accent{background:var(--accent);color:#ffffff}
+  #apply-form .btn-accent:hover{background:var(--olive-2)}
+  #apply-form .terms-foot-nav .btn-dark{background:var(--ink);color:#faf8f2}
+  #apply-form .terms-foot-nav .btn-dark:hover{background:var(--accent);color:#ffffff}
+  #apply-form .terms-foot-nav .btn-line{background:#ffffff;color:var(--ink);border-color:var(--line)}
+  #apply-form .terms-foot-nav .btn-line:hover{border-color:var(--accent)}
+  /* payment method selection as a separate page (between agreeing to the terms and registering) */
+  body[data-page="home"] #pay-select{display:none}
+  body[data-page="payselect"] main>*:not(#pay-select){display:none}
+  body[data-page="payselect"] #pay-select{min-height:70vh}
+  .pay-choices{display:grid;gap:12px;max-width:720px}
+  .pay-choice{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font:inherit;font-weight:800;font-size:1.02rem;cursor:pointer;min-height:56px}
+  .pay-choice:hover{border-color:var(--accent)}
+  .pay-choice small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:2px}
+  .pay-choice .arr{margin-left:auto;color:var(--accent);font-weight:900;flex:0 0 auto}
+  /* payment registration as a separate page (opened after choosing a payment method) */
+  body[data-page="home"] #payment{display:none}
+  body[data-page="payment"] main>*:not(#payment){display:none}
+  body[data-page="payment"] #payment{min-height:70vh}
+  /* member page as a separate page (opened from the header's member page button; no login) */
+  body[data-page="home"] #member{display:none}
+  body[data-page="member"] main>*:not(#member){display:none}
+  body[data-page="member"] #member{min-height:70vh}
+  .member-guide{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;font-size:.92rem;color:var(--ink-2);margin:0 0 22px}
+  .member-guide b{color:var(--ink)}
+  .member-guide ul{margin:8px 0 0;padding-left:1.4em;display:grid;gap:4px}
+  .pre-notice{background:#fdf0dc;border:1px solid #eed9ac;color:#7a5205;border-radius:12px;padding:14px 16px;font-size:.92rem;font-weight:700;line-height:1.7;margin:0 0 20px;text-align:left}
+  .pre-notice b{color:#5f3f04}
+  .cform .pre-notice{margin-bottom:18px}
+  @media (prefers-color-scheme: dark){ .pre-notice{background:#2c2210;border-color:#57451c;color:#e0b45e} .pre-notice b{color:#f0cd82} }
+  /* member page image colour: olive (scoped to #member only; other pages unchanged) */
+  #member{background:var(--olive);color:#f4f2ec;box-shadow:inset 0 4px 0 var(--gold)}
+  #member .sec-head .no{color:#d9b877}
+  #member .sec-head h2{color:#ffffff}
+  #member .sec-head p{color:#e6e8d4}
+  #member .page-back{background:transparent;color:#f4f2ec;border-color:rgba(244,242,236,.45)}
+  #member .page-back:hover{background:rgba(255,255,255,.08);border-color:#d9b877}
+  #member .member-guide{background:rgba(255,255,255,.08);border-color:#71754f;color:#eef0e0}
+  #member .member-guide b{color:#ffffff}
+  #member .contact{background:transparent;padding:0;text-align:left}
+  #member .cform{max-width:760px;background:#f7f7ee;border:1px solid #d8dbbd;border-radius:18px;padding:32px;box-shadow:0 18px 44px rgba(20,22,10,.28)}
+  @media (max-width:640px){ #member .cform{padding:22px 18px} }
+  #member .cform label{color:var(--olive)}
+  #member .cform .req{background:var(--olive-2)}
+  #member .cform input,#member .cform select,#member .cform textarea{background:#ffffff;color:#191c20;border-color:#c3c69f}
+  #member .cform input:focus,#member .cform select:focus,#member .cform textarea:focus{outline-color:var(--olive-2);border-color:var(--olive-2)}
+  #member .btn-accent{background:var(--olive-2);color:#ffffff}
+  #member .btn-accent:hover{background:var(--olive)}
+  #member .contact .cform-note{color:#5c6046}
+  #member .terms-foot-nav .btn-dark{background:#f4f2ec;color:var(--olive)}
+  #member .terms-foot-nav .btn-dark:hover{background:var(--gold-soft);color:var(--olive)}
+  #member .terms-foot-nav .btn-line{background:transparent;color:#f4f2ec;border-color:rgba(244,242,236,.45)}
+  #member .terms-foot-nav .btn-line:hover{background:rgba(255,255,255,.08);border-color:#d9b877}
+  @media (prefers-color-scheme: dark){
+    #member{background:#2b2e1b}
+    #member .cform{background:#20231a;border-color:#4a4e33;box-shadow:0 18px 44px rgba(0,0,0,.4)}
+    #member .cform label{color:#eef0e0}
+    #member .cform .req{background:#7a7f4e}
+    #member .cform input,#member .cform select,#member .cform textarea{background:#262a1a;color:#f2f1ec;border-color:#4a4e33}
+    #member .cform input:focus,#member .cform select:focus,#member .cform textarea:focus{outline-color:#a8ad7d;border-color:#a8ad7d}
+    #member .btn-accent{background:#6f734e}
+    #member .btn-accent:hover{background:#7a7f4e}
+    #member .contact .cform-note{color:#c9cba8}
+  }
+  .pay-guide{max-width:720px}
+  .pay-guide[hidden]{display:none}
+  .pay-soon{display:inline-flex;align-items:center;font-weight:900;font-size:.82rem;color:#7a5205;background:#fdf0dc;border:1px solid #eed9ac;border-radius:99px;padding:5px 14px;margin:0 0 14px}
+  @media (prefers-color-scheme: dark){ .pay-soon{background:#2c2210;border-color:#57451c;color:#e0b45e} }
+  .page-back{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--accent-ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:10px 18px;border-radius:10px;min-height:44px}
+  .page-back:hover{border-color:var(--accent)}
+  .terms-foot-nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .terms-entry{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:22px}
+  .terms-entry h3{font-size:1.08rem;font-weight:900;margin:0 0 6px}
+  .terms-entry p{font-size:.9rem;color:var(--ink-2);margin:0;max-width:44em}
+  .terms-entry .btn{flex:0 0 auto}
+
+  /* contact */
+  .contact{background:var(--dark);color:var(--on-dark);border-radius:22px;padding:48px 40px;text-align:center}
+  @media (max-width:640px){ .contact{padding:36px 22px} }
+  .contact h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:900;margin:0 0 12px;line-height:1.45}
+  .contact p{color:var(--on-dark-2);margin:0 auto 26px;max-width:36em}
+  .contact .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .insta{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--on-dark);border:1px solid rgba(255,255,255,.45);border-radius:10px;padding:13px 22px;font-weight:800;text-decoration:none;min-height:48px}
+  .insta:hover{border-color:#fff}
+  .insta svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8}
+
+  .layout-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:28px}
+  .layout-diagram{display:grid;grid-template-columns:minmax(0,1fr) 92px 104px;grid-template-rows:auto 1fr;gap:10px;padding:18px;background:var(--surface-2)}
+  .ld-main{min-width:0;display:flex;flex-direction:column;gap:10px}
+  .ld-road{grid-column:1/3;background:var(--steel);color:#f4f2ec;text-align:center;font-weight:800;font-size:.85rem;letter-spacing:.14em;padding:8px;border-radius:8px}
+  .ld-cars{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .ld-cell{background:var(--surface);border:1.5px solid var(--accent);border-radius:10px;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;padding:8px 4px}
+  .ld-cell b{font-size:1.15rem;font-weight:900;line-height:1.3}
+  .ld-cell span{font-size:.72rem;color:var(--muted);font-weight:700;line-height:1.4}
+  .ld-cell.ld-free{background:var(--gold-soft);border-color:var(--gold)}
+  @media (prefers-color-scheme: dark){ .ld-cell.ld-free{background:#2a2415} }
+  .ld-yard{flex:1;min-height:104px;border:1.5px dashed var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:14px 10px}
+  .ld-entry{font-weight:900;color:var(--accent-ink);font-size:.92rem}
+  .ld-yard-label{color:var(--muted);font-size:.85rem;font-weight:700}
+  .ld-turn{border:1.5px dashed var(--line);border-top:3px solid var(--accent);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:0 0 10px}
+  .ld-turn-barrier{flex:0 0 auto;align-self:stretch;height:28px;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--accent) 0 5px,transparent 5px 11px);border-bottom:3px solid var(--accent)}
+  .ld-turn-barrier span{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:.68rem;font-weight:900;letter-spacing:.1em;line-height:1.4;white-space:nowrap}
+  .ld-turn-label{flex:1;display:flex;align-items:center;writing-mode:vertical-rl;font-weight:900;color:var(--accent-ink);letter-spacing:.18em;font-size:.92rem;white-space:nowrap}
+  .ld-bikes{display:flex;flex-direction:column;gap:6px}
+  .ld-bikes-head{align-self:center;text-align:center;font-weight:900;font-size:.85rem;padding:4px 0 2px}
+  .ld-bikes .ld-cell{flex:1;min-height:0;padding:4px}
+  .ld-bikes .ld-cell b{font-size:.95rem}
+  @media (max-width:640px){
+    .layout-diagram{grid-template-columns:minmax(0,1fr) 58px 58px;padding:12px;gap:8px}
+    .ld-turn{padding:0 0 8px}
+    .ld-turn-barrier{height:24px}
+    .ld-turn-barrier span{font-size:.62rem;padding:1px 4px}
+    .ld-turn-label{font-size:.8rem;letter-spacing:.08em}
+    .ld-cell{min-height:84px}
+    .ld-cell b{font-size:1rem}
+    .ld-cell span{font-size:.62rem}
+    .ld-yard{min-height:84px}
+  }
+  .layout-card figcaption{padding:16px 20px;font-size:.88rem;color:var(--ink-2);border-top:1px solid var(--line)}
+  .layout-card figcaption b{color:var(--ink)}
+  .mail-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#14161a;border-radius:10px;padding:13px 22px;font-weight:800;text-decoration:none;min-height:48px;word-break:break-all}
+  .mail-btn:hover{background:var(--gold-soft)}
+  .mail-btn svg{flex:0 0 20px;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+  /* contact form (mailto) */
+  .cform{max-width:640px;margin:0 auto 30px;text-align:left;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:26px}
+  @media (max-width:640px){ .cform{padding:20px 16px} }
+  .cform-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){ .cform-grid{grid-template-columns:1fr} }
+  .cform .field{margin-bottom:14px}
+  .cform label{display:block;font-weight:800;font-size:.88rem;margin-bottom:6px;color:var(--on-dark)}
+  .cform .req{background:var(--accent);color:#fff;font-size:.68rem;font-weight:800;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:2px;letter-spacing:.05em}
+  .cform input,.cform select,.cform textarea{width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;font-size:.95rem}
+  .cform textarea{resize:vertical;min-height:120px}
+  .cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .cform-submit{width:100%;margin-top:2px}
+  .contact .cform-note{font-size:.8rem;color:var(--on-dark-2);margin:12px 0 0;max-width:none}
+  footer.site{padding:40px 0 48px;font-size:.85rem;color:var(--muted)}
+  footer .f-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+  footer .f-brand{font-weight:900;color:var(--ink);font-size:1rem}
+  footer p{margin:4px 0}
+  footer a{color:var(--accent-ink);font-weight:700}
+
+  /* vacancy compact chips */
+  .vac-compact{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin-top:12px}
+  .vac-chip{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.88rem}
+  .vac-chip b{font-weight:900;white-space:nowrap}
+  .vac-chip .st{font-size:.72rem;padding:2px 9px}
+  .vac-chip.free-chip{background:var(--gold-soft);border-color:var(--gold)}
+  @media (prefers-color-scheme: dark){ .vac-chip.free-chip{background:#2a2415} }
+
+
+  /* clickable cards / items that open a detail dialog */
+  .tap-hint{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border:1px solid var(--line);border-radius:999px;padding:4px 13px;margin-top:14px}
+  .free .tap-hint{background:rgba(255,255,255,.08);color:#d9b877;border-color:#454b55}
+  .g-card[data-detail],.feat[data-detail]{cursor:pointer}
+  .g-card[data-detail]:hover,.feat[data-detail]:hover{border-color:var(--accent)}
+  .g-card[data-detail]:focus-visible,.feat[data-detail]:focus-visible,.vac-chip:focus-visible,.equip-toggle:focus-visible,.equip li button.more:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .g-open-hint{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:13px;border-top:1px dashed var(--line);font-size:.88rem;font-weight:800;color:var(--accent-ink)}
+  .g-open-hint .arr{font-family:"Archivo",sans-serif;font-size:1.15rem;line-height:1}
+  .equip-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:rgba(217,184,119,.1);color:var(--on-dark);border:1px solid #454b55;border-radius:12px;padding:14px 18px;font:inherit;font-weight:900;font-size:1rem;cursor:pointer;min-height:52px;text-align:left}
+  .equip-toggle:hover{border-color:#d9b877}
+  .equip-toggle .chev{font-family:"Archivo",sans-serif;font-weight:900;color:#d9b877;flex:0 0 auto;transition:transform .2s ease}
+  .equip-toggle[aria-expanded="true"]{margin-bottom:6px}
+  .equip-toggle[aria-expanded="true"] .chev{transform:rotate(90deg)}
+  .equip ul[hidden]{display:none}
+  .equip li .more{margin-left:auto;flex:0 0 auto;align-self:center;font:inherit;font-size:.78rem;font-weight:800;color:#d9b877;background:transparent;border:1px solid #454b55;border-radius:999px;padding:7px 14px;white-space:nowrap;cursor:pointer;min-height:36px}
+  .equip li .more:hover{border-color:#d9b877;background:rgba(217,184,119,.08)}
+  .feat .more{display:inline-block;margin-top:12px;font-size:.8rem;font-weight:800;color:var(--accent-ink)}
+  .row-more{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:800;color:var(--accent-ink);white-space:nowrap}
+  button.vac-chip{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;min-width:0;flex-wrap:wrap}
+  .vac-compact>*{min-width:0}
+  button.vac-chip b{white-space:normal;overflow-wrap:anywhere}
+  button.vac-chip:hover{border-color:var(--accent)}
+  button.vac-chip .chev{font-family:"Archivo",sans-serif;font-weight:900;color:var(--accent);flex:0 0 auto}
+  .terms-doc h3 .sum-btn{margin-left:auto;flex:0 0 auto;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--line);border-radius:999px;padding:4px 13px;font:inherit;font-size:.78rem;font-weight:800;cursor:pointer;min-height:36px}
+  .terms-doc h3 .sum-btn:hover{border-color:var(--accent)}
+
+  /* detail dialog (bottom sheet on phones) */
+  dialog.detail{border:0;padding:0;width:min(640px,calc(100vw - 32px));max-height:min(88dvh,860px);border-radius:20px;background:var(--surface);color:var(--ink);box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  dialog.detail::backdrop{background:rgba(8,9,11,.62);backdrop-filter:blur(3px)}
+  dialog.detail[open]{display:flex;flex-direction:column}
+  .detail-head{flex:0 0 auto;position:relative;z-index:2;background:var(--surface);display:flex;align-items:flex-start;gap:14px;padding:22px 24px 4px}
+  .detail-head .titles{flex:1;min-width:0}
+  .detail-tag{display:inline-block;background:var(--accent-soft);color:var(--accent-ink);font-weight:800;font-size:.76rem;padding:3px 12px;border-radius:999px;letter-spacing:.04em}
+  .detail-head h3{font-size:1.32rem;font-weight:900;line-height:1.45;margin:9px 0 0}
+  .detail-close{flex:0 0 42px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:1.15rem;line-height:1;cursor:pointer}
+  .detail-close:hover{border-color:var(--accent);color:var(--accent-ink)}
+  .detail-body{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 24px 24px}
+  .detail-lead{color:var(--ink-2);font-size:.95rem;line-height:1.75;margin:0 0 16px}
+  .detail-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 6px}
+  dialog.detail [hidden]{display:none}
+  .detail-price .yen{font-family:"Archivo",sans-serif;font-size:1.85rem;font-weight:900;line-height:1.2}
+  .detail-price .per{color:var(--muted);font-size:.88rem;line-height:1.6}
+  /* 契約方法ごとの金額：契約名の下に値段を置く縦積み */
+  .plan-prices{display:grid;gap:10px;flex:1 1 100%;min-width:0}
+  .detail-spec .plan-prices{margin:10px 0}
+  .plan-price{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 14px 12px}
+  .plan-price .plan-name{display:block;font-size:.85rem;font-weight:800;color:var(--accent-ink);line-height:1.5}
+  .plan-price .plan-amount{display:block;font-family:"Archivo","Noto Sans JP",sans-serif;font-size:1.45rem;font-weight:900;line-height:1.3;margin-top:2px}
+  .plan-price .plan-amount .plan-unit{font-family:"Noto Sans JP",sans-serif;font-size:.82rem;font-weight:700;color:var(--muted);margin-left:6px}
+  .detail-price .per.plan-note{flex:1 1 100%}
+  .detail-spec{width:100%;border-collapse:collapse;font-size:.92rem}
+  .detail-spec th,.detail-spec td{padding:12px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.75}
+  .detail-spec th{color:var(--muted);font-weight:500;width:34%;white-space:nowrap}
+  .detail-spec td{font-weight:700}
+  .detail-note{font-size:.85rem;color:var(--muted);margin:14px 0 0}
+  .detail-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .detail-cta .btn{flex:1 1 180px}
+  .detail-cta .btn:disabled{background:var(--bg-2);color:var(--muted);border:1px dashed var(--line);cursor:not-allowed;opacity:1;font-family:inherit;text-align:center}
+  @media (max-width:640px){
+    dialog.detail{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:20px 20px 0 0;max-height:92dvh}
+    .detail-head{padding:18px 18px 0}
+    .detail-body{padding:12px 18px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .detail-cta .btn{flex:1 1 100%}
+  }
+
+  @media (max-width:640px){
+    body{line-height:1.8}
+    .sec{padding:56px 0}
+    .sec-head{margin-bottom:28px}
+    .wrap{padding:0 16px}
+    .hero p.lead{font-size:1rem}
+    .hero-shade{background:linear-gradient(90deg, rgba(10,11,13,.9) 0%, rgba(10,11,13,.78) 62%, rgba(10,11,13,.45) 100%), linear-gradient(0deg, rgba(10,11,13,.6), transparent 45%)}
+    .hero-cta .btn{flex:1 1 100%}
+    .hero-facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+    .hero-facts div{padding-right:0;margin-right:0;border-right:0}
+    .hero-facts b{font-size:1.05rem}
+    .hero-facts span{font-size:.72rem}
+    .g-body{padding:22px 18px 24px}
+    .equip{padding:22px 18px}
+    .apply-card,.feat,.step{padding:20px 18px}
+    .contact{padding:32px 18px}
+    .contact .row>*{width:100%;justify-content:center}
+  }
+</style>
+</head>
+<body data-page="home">
+
+<div class="draft-bar" role="note">
+  <div class="wrap">
+    <b>下書き</b>
+    <span>開業準備中のホームページ原案です。仕様等は予定であり、正式募集の際に確定いたします。</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="オルタナガレージ トップへ">
+      <img class="brand-logo" src="assets/logo-olive.webp" alt="オルタナガレージ 公式ロゴ（オリーブ＋ゴールド）" />
+      <span class="brand-text">
+        <span class="name">オルタナ<em>ガレージ</em></span>
+        <span class="sub en">ALTERNA GARAGE</span>
+      </span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="メインメニュー">
+      <a href="#garage">ガレージ</a>
+      <a href="#vacancy">空き状況</a>
+      <a href="#free">フリーガレージ</a>
+      <a href="#price">料金</a>
+      <a href="#apply">お申し込み</a>
+      <a href="#access">アクセス</a>
+      <a class="cta" href="#contact">お問い合わせ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="member-btn" href="#member" aria-label="会員ページへ進む">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        会員ページ
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-img" src="assets/free-garage.webp" alt="" aria-hidden="true" fetchpriority="high" />
+    <div class="hero-shade"></div>
+    <div class="wrap">
+      <div class="hero-in">
+        <span class="status"><i></i>開業準備中 ― 青森県・階上町</span>
+        <h1>作業ができる、<br /><span class="hl">自分のガレージ。</span></h1>
+        <p class="lead">階上町の国道沿いに生まれる、作業ができるレンタルガレージ。全契約者が24時間使える共用フリーガレージ付きです。</p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#price">料金を見る</a>
+          <a class="btn btn-ghost" href="#vacancy">空き状況を見る</a>
+          <a class="btn btn-ghost" href="#free">フリーガレージとは</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>1–4<span style="font-size:.95rem"> 号</span></b><span>車ガレージ（賃貸）</span></div>
+          <div><b>1–8<span style="font-size:.95rem"> 号</span></b><span>バイクガレージ（賃貸）</span></div>
+          <div><b>0<span style="font-size:.95rem"> 号 ・ 24h</span></b><span>共用フリーガレージ</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="img-note">※ 写真は完成イメージです</p>
+  </section>
+
+  <!-- CONCEPT -->
+  <section class="sec" id="concept">
+    <div class="wrap">
+      <div class="concept-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:20px">
+            <p class="no en">CONCEPT</p>
+            <h2>「保管場所」ではなく、<br />クルマ・バイクと向き合う場所を。</h2>
+          </div>
+          <h3>月極め駐車場でも、ただの貸し倉庫でもない。</h3>
+          <p>オルタナガレージは、愛車を雨風と雪から守るだけでなく、その場で整備・カスタムできる「作業のできるガレージ」です。雪国・階上町に合わせ、全棟が積雪100cm対応の多雪仕様です。</p>
+          <ul class="points">
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+              <div><b>全区画に電源・エアー</b><span>軽整備は自分の区画でできます（<a href="#garage" style="font-weight:700;color:var(--accent-ink)">区画の設備</a>・<a href="#free" style="font-weight:700;color:var(--accent-ink)">フリーガレージ設備</a>）。</span></div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16M8 5v4M16 5v4"/><path d="M6 13a2.5 2.5 0 0 1 4 0M14 13a2.5 2.5 0 0 1 4 0"/><path d="M4 21h16"/></svg></span>
+              <div><b>賃貸は落ち着いた黒の内装、フリーは白壁・黒床</b><span>スポットライトが映える、集中できる高級感のある空間です。詳細は<a href="#garage" style="font-weight:700;color:var(--accent-ink)">区画案内</a>と<a href="#free" style="font-weight:700;color:var(--accent-ink)">フリーガレージ</a>をご覧ください。</span></div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5v-7z"/><path d="M3 8.5 12 13l9-4.5M12 13v7"/></svg></span>
+              <div><b>倉庫・併用利用も可</b><span>用途によらず同じ月額です（<a href="#price" style="font-weight:700;color:var(--accent-ink)">料金</a>）。</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GARAGE -->
+  <section class="sec alt" id="garage">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">GARAGE LINEUP</p>
+        <h2>ガレージのご案内 ― 区画と番号について</h2>
+        <p>車ガレージは<strong>1〜4号</strong>、共用<strong>フリーガレージは0号</strong>。バイクガレージは<strong>1〜8号</strong>です。</p>
+        <span class="tap-hint">区画カードをタップ／クリックすると、寸法・設備・料金の詳細が開きます</span>
+      </div>
+      <div class="cards">
+        <article class="g-card" data-detail="car-all" tabindex="0" role="button" aria-haspopup="dialog" aria-label="車ガレージ1〜4号の詳細を開く">
+          <img src="assets/car-garage.webp" alt="車ガレージ（賃貸スペース）内の完成イメージ。落ち着いた黒の内装で、スポットライトが映える空間です。下部は黒塗りOSBの腰壁、上部は黒いボード壁、黒エポキシ床、ダクトレール照明、奥の工具棚の前に車両が停まる" style="object-position:center 55%" loading="lazy" />
+          <div class="g-body">
+            <span class="g-tag">CAR ― 車ガレージ 1〜4号</span>
+            <h3>レンタルガレージ（車）1〜4号</h3>
+            <p class="desc">奥行き約6.3mのゆとりある区画。車両の保管はもちろん、区画内で軽整備も可能です。</p>
+            <table class="spec">
+              <tr><th>サイズ</th><td>開口 約3.3m × 奥行 約6.3m × 高さ 約2.7m（本体幅 3.63m／フリーガレージと同一仕様）</td></tr>
+              <tr><th>仕様</th><td>多雪型（積雪100cm対応）／換気ファン用パネル付き</td></tr>
+              <tr><th>内装</th><td>落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）</td></tr>
+              <tr><th>設備</th><td>100V電源・エアー（コンプレッサー）配管<br /><span class="note">単相200V電源はオプション対応予定</span></td></tr>
+            </table>
+            <div class="price-row">
+              <span class="yen">¥60,000</span><span class="per">/ 月・通常契約</span>
+              <span class="per">終了日確定契約 <b>¥55,000</b> / 月</span>
+              <span class="incl">0号利用料込み</span>
+            </div>
+            <p class="avail">● 募集開始前（開業時に募集開始予定）</p>
+            <span class="g-open-hint">この区画の詳細を見る<span class="arr" aria-hidden="true">›</span></span>
+          </div>
+        </article>
+
+        <article class="g-card" data-detail="bike-all" tabindex="0" role="button" aria-haspopup="dialog" aria-label="バイクガレージ1〜8号の詳細を開く">
+          <img src="assets/bike-garage.webp" alt="バイクガレージ1〜8号の完成イメージ。ミストグレーの本体に8区画が連なり、開いた区画は落ち着いた黒の内装で、ダクトレール照明のスポットライトが映え、奥の後面棚の前にバイクが収まる様子" loading="lazy" />
+          <div class="g-body">
+            <span class="g-tag">BIKE ― バイクガレージ 1〜8号</span>
+            <h3>バイクガレージ 1〜8号</h3>
+            <p class="desc">約5.3㎡の独立区画は、近隣のバイクボックスよりひと回り広く、ヘルメットや用品の収納にも余裕があります。</p>
+            <table class="spec">
+              <tr><th>サイズ</th><td>間口 約1.5m × 奥行 約3.1m（1号）<br />間口 約1.8m × 奥行 約3.1m（2〜8号）<br />内高 約2.18m（ハイルーフ仕様・全高 約2.39m）</td></tr>
+              <tr><th>仕様</th><td>ハイルーフ仕様／豪雪・多雪対応タイプ</td></tr>
+              <tr><th>内装</th><td>落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）</td></tr>
+              <tr><th>設備</th><td>後面棚（Dセット）標準装備（全8区画・側面棚なし）<br />電源・エアー（コンプレッサー）配管</td></tr>
+            </table>
+            <div class="price-row">
+              <span class="yen">¥20,000</span><span class="per">/ 月・通常契約</span>
+              <span class="per">終了日確定契約 <b>¥18,000</b> / 月</span>
+              <span class="incl">0号利用権付き</span>
+            </div>
+            <p class="avail">● 募集開始前（開業時に募集開始予定）</p>
+            <span class="g-open-hint">この区画の詳細を見る<span class="arr" aria-hidden="true">›</span></span>
+          </div>
+        </article>
+      </div>
+      <p class="note" style="margin-top:18px">※ 写真は完成イメージです。シャッター色は検討中のため、実際の色味とは異なる場合があります。サイズは計画段階の概寸です。</p>
+
+      <div id="layout" style="scroll-margin-top:80px">
+        <div class="sec-head" style="margin:48px 0 0">
+          <p class="no en">SITE LAYOUT</p>
+          <h2 style="font-size:1.5rem">配置図（番号付き・計画段階）</h2>
+          <p>入口は西側の道路からのみで、国道から直接は入れません。車棟の前のヤード（約7.8m）は出入り・転回専用で、作業はフリーガレージ内でお願いします。</p>
+        </div>
+        <figure class="layout-card" style="margin-left:0;margin-right:0">
+          <div class="layout-diagram" role="img" aria-label="配置の概略図。北側の国道に面して車ガレージ1号から4号とフリーガレージ0号が並び、転回スペース・バイク通路を挟んでバイクガレージ1号から8号があり、ヤードが広がります。転回スペース・バイク通路の国道側には仕切りがあり、国道へは出られません。入口は西側の道路から入ります">
+            <div class="ld-road" aria-hidden="true">国道（北側）</div>
+            <div class="ld-bikes-head" aria-hidden="true">バイク棟</div>
+            <div class="ld-main">
+              <div class="ld-cars" aria-hidden="true">
+                <div class="ld-cell"><b>1号</b><span>車</span></div>
+                <div class="ld-cell"><b>2号</b><span>車</span></div>
+                <div class="ld-cell"><b>3号</b><span>車</span></div>
+                <div class="ld-cell"><b>4号</b><span>車</span></div>
+                <div class="ld-cell ld-free"><b>0号</b><span>フリーガレージ（共用）</span></div>
+              </div>
+              <div class="ld-yard" aria-hidden="true">
+                <span class="ld-entry">入口：西側の道路</span>
+                <span class="ld-yard-label">ヤード（出入り・転回専用）</span>
+              </div>
+            </div>
+            <div class="ld-turn" aria-hidden="true"><span class="ld-turn-barrier"><span>仕切り</span></span><span class="ld-turn-label">転回スペース・バイク通路</span></div>
+            <div class="ld-bikes" aria-hidden="true">
+              <div class="ld-cell"><b>1号</b></div>
+              <div class="ld-cell"><b>2号</b></div>
+              <div class="ld-cell"><b>3号</b></div>
+              <div class="ld-cell"><b>4号</b></div>
+              <div class="ld-cell"><b>5号</b></div>
+              <div class="ld-cell"><b>6号</b></div>
+              <div class="ld-cell"><b>7号</b></div>
+              <div class="ld-cell"><b>8号</b></div>
+            </div>
+          </div>
+          <figcaption>※ 概略図です。配置・寸法は計画段階の目安で、正式募集時に確定します。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VACANCY -->
+  <!-- 空き状況：区画ごとの状態は .vac-chip の data-status と .st のクラス／文言で管理します。
+       状態の種類： pre=募集開始前 / open=空きあり（募集中） / apply=申込受付中 / full=満室（契約中） / soon=空き予定
+       区画詳細の下部ボタンはこの状態で自動切替：open・apply・soon は「予約申し込み」、pre（募集開始前）も
+       「予約申し込み（募集開始前）」を押すと申込フォームのページ自体は開けます（送信は受付開始前で無効）。
+       full は「契約中（予約申し込み不可）」で無効化され、申込フォームへは進めません。
+       空き予定の出し方：空き予定は次の契約者の終了予定日まで表示します。対象区画の data-vacancy-from に、
+       次の契約者の終了予定日を踏まえた空き予定年月（空きになる年月）を "YYYY-MM" 形式で入れる（例：data-vacancy-from="2028-04"）。
+       入れるとカードとクリック詳細の両方に「空き予定 2028年4月から」と自動表示されます。空欄（""）の間は現在の表示のままです。 -->
+  <section class="sec" id="vacancy">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">VACANCY</p>
+        <h2>空き状況</h2>
+        <p>現在は開業準備中のため、全区画とも<strong>募集開始前</strong>です。募集を開始した区画から、このページで順次ご案内いたします。</p>
+        <span class="tap-hint">区画をタップ／クリックすると、その区画の詳細が開きます</span>
+      </div>
+
+      <div class="vac-guide">
+        <p><b>空き予定について：</b>空き予定は、次の契約者の終了予定日まで <span class="st st-soon"><i></i>空き予定 ○年○月から</span> と表示します。ご予約には本人確認と契約賃料2か月分の前払いが必要で、キャンセル時は2か月分が違約金となります（金額は<a href="#price" style="font-weight:700;color:var(--accent-ink)">料金欄</a>をご覧ください）。</p>
+      </div>
+
+      <div class="vac-group">
+        <h3>車ガレージ <span class="sub">1〜4号</span></h3>
+        <div class="vac-compact">
+          <button type="button" class="vac-chip" data-unit="car-1" data-status="pre" data-vacancy-from="" data-detail="unit-car-1" aria-haspopup="dialog" aria-label="車 1号の詳細を開く"><b>車 1号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="car-2" data-status="pre" data-vacancy-from="" data-detail="unit-car-2" aria-haspopup="dialog" aria-label="車 2号の詳細を開く"><b>車 2号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="car-3" data-status="pre" data-vacancy-from="" data-detail="unit-car-3" aria-haspopup="dialog" aria-label="車 3号の詳細を開く"><b>車 3号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="car-4" data-status="pre" data-vacancy-from="" data-detail="unit-car-4" aria-haspopup="dialog" aria-label="車 4号の詳細を開く"><b>車 4号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+        </div>
+      </div>
+
+      <div class="vac-group">
+        <h3>バイクガレージ <span class="sub">1〜8号（1号は間口の狭い区画）</span></h3>
+        <div class="vac-compact">
+          <button type="button" class="vac-chip" data-unit="bike-1" data-status="pre" data-vacancy-from="" data-detail="unit-bike-1" aria-haspopup="dialog" aria-label="バイク 1号の詳細を開く"><b>バイク 1号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-2" data-status="pre" data-vacancy-from="" data-detail="unit-bike-2" aria-haspopup="dialog" aria-label="バイク 2号の詳細を開く"><b>バイク 2号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-3" data-status="pre" data-vacancy-from="" data-detail="unit-bike-3" aria-haspopup="dialog" aria-label="バイク 3号の詳細を開く"><b>バイク 3号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-4" data-status="pre" data-vacancy-from="" data-detail="unit-bike-4" aria-haspopup="dialog" aria-label="バイク 4号の詳細を開く"><b>バイク 4号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-5" data-status="pre" data-vacancy-from="" data-detail="unit-bike-5" aria-haspopup="dialog" aria-label="バイク 5号の詳細を開く"><b>バイク 5号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-6" data-status="pre" data-vacancy-from="" data-detail="unit-bike-6" aria-haspopup="dialog" aria-label="バイク 6号の詳細を開く"><b>バイク 6号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-7" data-status="pre" data-vacancy-from="" data-detail="unit-bike-7" aria-haspopup="dialog" aria-label="バイク 7号の詳細を開く"><b>バイク 7号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+          <button type="button" class="vac-chip" data-unit="bike-8" data-status="pre" data-vacancy-from="" data-detail="unit-bike-8" aria-haspopup="dialog" aria-label="バイク 8号の詳細を開く"><b>バイク 8号</b><span class="st st-pre"><i></i>募集開始前</span><span class="chev" aria-hidden="true">›</span></button>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:22px">※ 募集開始のご案内はこのページでお知らせします。公式Instagramでの発信は工事開始後に開始予定です。</p>
+    </div>
+  </section>
+
+  <!-- FREE GARAGE -->
+  <section class="sec free" id="free">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">FREE GARAGE — No.0</p>
+        <h2>フリーガレージ ― 全契約者が24時間使える共用作業場</h2>
+        <p>全契約者共用の区画です。車・バイクどちらの契約者も、カードキーで24時間利用できます。ここには水道・洗車設備を備え、洗車や流し台の利用ができます。</p>
+        <p style="margin-top:12px">白い壁・天井と黒い防滑エポキシ床にハニカムLED照明を組み合わせ、部品や汚れも見分けやすい明るい作業場にします。屋内なので、雨や雪の日でも天候を気にせず作業できます。</p>
+      </div>
+      <div class="free-grid">
+        <figure class="free-photo" style="margin:0">
+          <img src="assets/free-garage.webp" alt="フリーガレージ内の完成イメージ。白塗装OSBの白い壁と白い天井、黒い防滑エポキシ床、天井のハニカムLED照明、奥の壁際の工具棚と作業台、中央に停めた車両" loading="lazy" />
+          <figcaption>フリーガレージ（0号）の完成イメージ ― 白い壁・黒い床の内装に、リフト・工具・洗車設備を備えた共用作業場です。</figcaption>
+        </figure>
+        <div class="equip">
+          <h3>フリーガレージの主な設備（予定）</h3>
+          <p><span class="tap-hint" style="margin:0 0 12px">「説明」をタップ／クリックすると、説明が開きます</span><br />設備は奥の壁際に集約します。大きな車は鼻先を出す停め方で、後方に広い作業スペースが取れます。</p>
+          <button type="button" class="equip-toggle" id="equip-toggle" aria-expanded="false" aria-controls="equip-list"><span>設備一覧</span><span class="chev" aria-hidden="true">›</span></button>
+          <ul id="equip-list" hidden>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>QuickJack（ポータブルカーリフト）<small>タイヤ交換・下回り点検に</small></div><button type="button" class="more" data-detail="equip-quickjack" aria-haspopup="dialog" aria-label="QuickJack（ポータブルカーリフト）の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>高圧洗浄機<small>フリーガレージ内での洗車・タイヤ洗浄に。下回りの塩カル落としにも</small></div><button type="button" class="more" data-detail="equip-washer" aria-haspopup="dialog" aria-label="高圧洗浄機の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>コンプレッサー<small>フリーガレージに本体を置き、各賃貸区画へもエアー配管</small></div><button type="button" class="more" data-detail="equip-compressor" aria-haspopup="dialog" aria-label="コンプレッサーの説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>流し台（温水付き）<small>LPガス小型給湯器で温水が使えます。手洗い・部品洗浄に</small></div><button type="button" class="more" data-detail="equip-sink" aria-haspopup="dialog" aria-label="流し台（温水付き）の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>単相200V・100V電源<small>電動工具などの利用に（200Vは単相です）</small></div><button type="button" class="more" data-detail="equip-power" aria-haspopup="dialog" aria-label="単相200V・100V電源の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>水道設備<small>洗車・流し台に利用可能</small></div><button type="button" class="more" data-detail="equip-water" aria-haspopup="dialog" aria-label="水道設備の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>電動シャッター＋開き戸<small>大きな荷物の搬入もスムーズ</small></div><button type="button" class="more" data-detail="equip-shutter" aria-haspopup="dialog" aria-label="電動シャッター＋開き戸の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>黒い防滑エポキシ床＋出口の横断排水<small>床は出口側へ緩やかに傾斜。排水は油水分離槽を経由</small></div><button type="button" class="more" data-detail="equip-floor" aria-haspopup="dialog" aria-label="黒い防滑エポキシ床＋出口の横断排水の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>ハニカムLED照明＋白ベースの内装<small>白い壁・天井と天井一面の明るい照明で、細かな作業も見やすく</small></div><button type="button" class="more" data-detail="equip-light" aria-haspopup="dialog" aria-label="ハニカムLED照明＋白ベースの内装の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>工具の貸出<small>基本工具を常備し、契約者は貸出を受けられます</small></div><button type="button" class="more" data-detail="equip-tools" aria-haspopup="dialog" aria-label="工具の貸出の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>ジャンプスターター<small>バッテリー上がりの際の始動補助に</small></div><button type="button" class="more" data-detail="equip-jump" aria-haspopup="dialog" aria-label="ジャンプスターターの説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>洗車用品の常備<small>シャンプー等の洗車用品を備え付けます</small></div><button type="button" class="more" data-detail="equip-supplies" aria-haspopup="dialog" aria-label="洗車用品の常備の説明を開く">説明 ›</button></li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>Wi-Fi<small>作業中の調べものや動画視聴にも</small></div><button type="button" class="more" data-detail="equip-wifi" aria-haspopup="dialog" aria-label="Wi-Fiの説明を開く">説明 ›</button></li>
+          </ul>
+          <div style="margin:18px 0 0;padding:16px 18px;border:1px solid var(--gold);border-radius:12px;background:rgba(176,141,79,.12)">
+            <p style="margin:0 0 6px;font-weight:900;color:var(--on-dark);font-size:.98rem">タイヤ交換から保管まで、その場で完結</p>
+            <p style="margin:0;font-size:.9rem;color:var(--on-dark-2)">フリーガレージで QuickJack（ポータブルカーリフト）とコンプレッサーを使ってタイヤ交換ができ、外したタイヤは高圧洗浄機や水道で洗浄してから、自分のガレージにそのまま保管して退出できます。汚れたタイヤを車に積んで持ち帰る必要がなく、自宅に保管場所を用意する必要もありません。シーズンオフのタイヤ保管にも便利です。</p>
+          </div>
+          <p style="margin:18px 0 0;padding:14px 16px;border:1px solid #454b55;border-radius:12px;font-size:.9rem;color:var(--on-dark-2)"><b style="color:var(--on-dark)">フリーガレージ使用中の水道利用について：</b>フリーガレージをどなたかが使用している最中に水道を使いたくなった場合は、トラブル防止のため、使用中の方に一言お声がけのうえ、シャッターではなく開き戸の方から入ってご利用ください。作業中の方のスペースや動線を妨げないよう、譲り合ってお使いください。</p>
+        </div>
+      </div>
+      <p style="margin:26px 0 0"><a class="btn btn-accent" href="#member">フリーガレージのご予約は会員ページから</a></p>
+      <p class="note" style="margin:10px 0 0;color:var(--on-dark-2)">ご予約はご契約者様専用です（1回最大3時間まで）。現在は予約受付開始前です。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">FACILITY</p>
+        <h2>設備と安心への取り組み</h2>
+        <span class="tap-hint">項目をタップ／クリックすると、説明が開きます</span>
+      </div>
+      <div class="feat-grid">
+        <div class="feat" data-detail="feat-alsok" tabindex="0" role="button" aria-haspopup="dialog" aria-label="防犯カメラ・警備（ALSOK）の説明を開く">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M23 7 16 12l7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+          <h3>防犯カメラ・警備（ALSOK）</h3>
+          <p>ALSOKのカメラ・警備体制を導入予定です。夜間照明とカードキーによる入室管理と合わせて、無人運営でも安心を高めます。</p>
+        <span class="more">説明を見る ›</span></div>
+        <div class="feat" data-detail="feat-snow" tabindex="0" role="button" aria-haspopup="dialog" aria-label="多雪仕様とドライな室内の説明を開く">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7l7-4 7 4M5 17l7 4 7-4M3 12h18"/></svg></span>
+          <h3>多雪仕様とドライな室内</h3>
+          <p>全棟に換気対策を施し、湿気をためないため、錆や結露を抑えて乾いた状態で保管・作業できます。</p>
+        <span class="more">説明を見る ›</span></div>
+        <div class="feat" data-detail="feat-yard" tabindex="0" role="button" aria-haspopup="dialog" aria-label="区画された敷地と広いヤードの説明を開く">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M2 21h20"/></svg></span>
+          <h3>区画された敷地と広いヤード</h3>
+          <p>約100坪の敷地に車棟とバイク棟を配置し、車棟の前に約7.8mのヤードを確保します。</p>
+        <span class="more">説明を見る ›</span></div>
+        <div class="feat" data-detail="feat-snowremoval" tabindex="0" role="button" aria-haspopup="dialog" aria-label="冬季の除雪についての説明を開く">
+          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <h3>冬季の除雪について</h3>
+          <p>除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪の際は、出入りに時間をいただく場合があります。</p>
+        <span class="more">説明を見る ›</span></div>
+        <div class="feat" data-detail="feat-cardkey" tabindex="0" role="button" aria-haspopup="dialog" aria-label="カードキーで入室管理の説明を開く">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>
+          <h3>カードキーで入室管理</h3>
+          <p>フリーガレージは契約者だけが入れるカードキー方式。利用履歴が残る安心の仕組みです。</p>
+        <span class="more">説明を見る ›</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="sec alt" id="price">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">PRICE</p>
+        <h2>料金プラン</h2>
+        <p>フリーガレージの利用料は月額に含まれます（バイク契約者には利用権が付きます）。初期費用は初月賃料のみで、敷金・礼金・更新料・仲介手数料・事務手数料はありません。</p>
+        <span class="tap-hint">料金の行をタップ／クリックすると、内訳の詳細が開きます</span>
+      </div>
+      <h3 class="fee-title">賃料・初期費用・予約前払い 一覧</h3>
+      <p class="fee-lead">契約方法は、通常契約と、契約時に終了日を決める終了日確定契約（割引期間は最大12か月）の2つです。</p>
+      <table class="fee-table" aria-label="車・バイクの契約方法別 月額賃料・初期費用・予約前払い一覧">
+        <thead>
+          <tr>
+            <th>区画・契約方法</th>
+            <th>月額賃料</th>
+            <th>初期費用<small>初月賃料のみ</small></th>
+            <th>予約前払い<small>契約賃料2か月分</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-detail="price-car">
+            <th>車ガレージ・通常契約<small>1〜4号／フリーガレージ利用料込み</small></th>
+            <td data-label="月額賃料"><span><span class="amount">¥60,000</span> <span class="unit">/ 月</span></span></td>
+            <td data-label="初期費用"><span class="amount">¥60,000</span></td>
+            <td data-label="予約前払い（2か月分）"><span class="amount">¥120,000</span></td>
+          </tr>
+          <tr class="fixed" data-detail="price-car">
+            <th>車ガレージ・終了日確定契約<span class="fee-badge">月¥5,000割引</span><small>1〜4号／フリーガレージ利用料込み</small></th>
+            <td data-label="月額賃料"><span><span class="amount">¥55,000</span> <span class="unit">/ 月</span></span></td>
+            <td data-label="初期費用"><span class="amount">¥55,000</span></td>
+            <td data-label="予約前払い（2か月分）"><span class="amount">¥110,000</span></td>
+          </tr>
+          <tr data-detail="price-bike">
+            <th>バイクガレージ・通常契約<small>1〜8号／フリーガレージ利用権付き</small></th>
+            <td data-label="月額賃料"><span><span class="amount">¥20,000</span> <span class="unit">/ 月</span></span></td>
+            <td data-label="初期費用"><span class="amount">¥20,000</span></td>
+            <td data-label="予約前払い（2か月分）"><span class="amount">¥40,000</span></td>
+          </tr>
+          <tr class="fixed" data-detail="price-bike">
+            <th>バイクガレージ・終了日確定契約<span class="fee-badge">月¥2,000割引</span><small>1〜8号／フリーガレージ利用権付き</small></th>
+            <td data-label="月額賃料"><span><span class="amount">¥18,000</span> <span class="unit">/ 月</span></span></td>
+            <td data-label="初期費用"><span class="amount">¥18,000</span></td>
+            <td data-label="予約前払い（2か月分）"><span class="amount">¥36,000</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="vac-guide" style="margin-top:22px;margin-bottom:0">
+        <p><b>延長・再契約：</b>延長は、次の契約者が決まっていない時に限り、経過月数×差額（車 5,000円／バイク 2,000円）をお支払いいただくことで可能です。次の予約がなければ、終了日確定契約の賃料で再契約できます。</p>
+        <p style="margin-top:8px"><b>途中解約：</b>残り期間分、または解約月＋2か月分のうち、安い方をお支払いいただきます。解約が決まった場合は、翌月から解約月まで終了日確定契約の賃料となります。</p>
+        <p style="margin-top:8px"><b>ご予約：</b>本人確認と契約賃料2か月分の前払いが必要です（金額は上表のとおり）。キャンセルの場合は、2か月分が違約金となります。申込が重なった場合は、運営側で手続きの順序を決めます。予約金のご案内は、本人確認と承認の後に行います。</p>
+      </div>
+      <ul class="price-notes">
+        <li>月額は、車両保管・倉庫利用・併用のいずれの用途でも同額です。</li>
+        <li>フリーガレージ（0号）の単独募集は行いません。</li>
+        <li>車ガレージへの単相200V電源の追加は、オプション（別途見積）で対応予定です。</li>
+        <li>オープン時のキャンペーン料金を設定する場合があります。</li>
+      </ul>
+
+      <div id="flow" style="margin-top:56px;scroll-margin-top:80px">
+        <div class="sec-head" style="margin-bottom:28px">
+          <p class="no en">FLOW</p>
+          <h2 style="font-size:1.5rem">ご契約までの流れ（予定）</h2>
+        </div>
+        <div class="flow flow-6">
+          <div class="step"><span class="n">01</span><h3>お申し込み（QRコード）</h3><p>QRコードから<a href="#apply-form" style="font-weight:700;color:var(--accent-ink)">申込フォーム</a>へ進み、氏名・住所・連絡先、車両情報（車種・ナンバーなど）、希望区画・開始希望日、希望契約方法（通常契約／終了日確定契約。終了日確定契約の場合は終了希望日も）をご自身で入力いただきます。</p></div>
+          <div class="step"><span class="n">02</span><h3>本人確認・ご契約</h3><p>運転免許証の写真をお送りいただき、<a href="#terms" style="font-weight:700;color:var(--accent-ink)">利用規約</a>に同意のうえ、電子契約（または郵送）で完結します。現地に来なくても手続きできます。</p></div>
+          <div class="step"><span class="n">03</span><h3>初期費用のご入金</h3><p>初期費用（初月賃料のみ）は決済リンクからご入金いただき、確認後に次のステップへ進みます。現金でのお支払いは受け付けておりません。</p></div>
+          <div class="step"><span class="n">04</span><h3>決済方法の登録</h3><p>口座振替（収納代行会社のネット口座振替受付で、銀行の認証により申し込み完了）・クレジットカード（Stripeの決済ページで登録し、月額の定期課金）から選択し、各サービスの公式画面で登録いただきます。口座番号・カード番号を当サイトで集めることはなく、カード番号はStripe側が保管して当方には残りません。登録リンクは契約手続きのご案内メールでお送りします。</p></div>
+          <div class="step"><span class="n">05</span><h3>鍵・カードキーのお渡し</h3><p>原則はスマートキーボックスでの無人受け渡し。対面でのお渡しも選べます。</p></div>
+          <div class="step"><span class="n">06</span><h3>利用開始のご案内</h3><p>使い方やルールをメールでご案内し、利用開始となります。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY / ENTRY -->
+  <section class="sec" id="apply">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="no en">APPLY &amp; PAYMENT</p>
+        <h2>お申し込み・決済登録のご案内</h2>
+        <p>現地看板やチラシの<strong>QRコードの飛び先</strong>です。お申し込み・本人確認・初期費用・決済登録・鍵・カードキーのお渡しまでの手順は、<a href="#flow" style="font-weight:700;color:var(--accent-ink)">ご契約までの流れ</a>にまとめています。現在は受付開始前のため、フォームはまだ送信できません。</p>
+      </div>
+
+      <div class="terms-entry">
+        <div>
+          <h3>お申し込みフォーム（別ページ）</h3>
+          <p>スマートフォンで入力して進めます。入力項目とその後の手順は<a href="#flow" style="font-weight:700;color:var(--accent-ink)">ご契約までの流れ</a>をご覧ください。</p>
+        </div>
+        <a class="btn btn-accent" href="#apply-form">申込フォームを開く</a>
+      </div>
+
+      <div class="terms-entry">
+        <div>
+          <h3>ご契約の前に ― 利用規約のご確認（別ページ）</h3>
+          <p>料金・鍵・フリーガレージのルール・禁止事項などを全12条にまとめています。</p>
+        </div>
+        <a class="btn btn-dark" href="#terms">利用規約を開く</a>
+      </div>
+
+      <div class="keybox-band">
+        <div class="qr-box" role="img" aria-label="QRコードは開業時に発行します">
+          <div class="qr-mark">QR</div>
+          <b>QRコードは開業時に発行します</b>
+          現地看板・チラシのQRコードは、このページを指します。発行後にこちらにも掲載予定です。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESS + FAQ -->
+  <section class="sec" id="access">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="sec-head" style="margin-bottom:18px">
+            <p class="no en">ACCESS</p>
+            <h2>アクセス</h2>
+          </div>
+          <ul class="access-list">
+            <li><span class="k">所在地</span><span class="v">青森県三戸郡階上町（国道沿い）<br /><span class="note">入口は西側の道路からのみ（国道から直接は入れません。国道を東・西どちらの方向からお越しでも、西側の道路へお回りください）／詳細な所在地は開業時にご案内します（現在は町名までの公開です）</span></span></li>
+            <li><span class="k">営業形態</span><span class="v">無人運営（ALSOK・カードキー管理）／フリーガレージは24時間利用可</span></li>
+            <li><span class="k">開業時期</span><span class="v">開業準備中 ― 決まり次第このページでお知らせします</span></li>
+            <li><span class="k">お問い合わせ</span><span class="v"><a href="#contact-form" style="font-weight:800;color:var(--accent-ink)">alternagarage@gmail.com</a><br /><span class="note">現在は受付開始前です（フォームは開きますが、まだ送信できません）</span></span></li>
+          </ul>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%9D%92%E6%A3%AE%E7%9C%8C%E4%B8%89%E6%88%B8%E9%83%A1%E9%9A%8E%E4%B8%8A%E7%94%BA" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Googleマップで階上町周辺を確認
+          </a>
+        </div>
+        <div id="faq">
+          <div class="sec-head" style="margin-bottom:18px">
+            <p class="no en">FAQ</p>
+            <h2>よくあるご質問</h2>
+          </div>
+          <details class="faq">
+            <summary>空いている区画は自分で選べますか？</summary>
+            <div class="a">はい、空き区画の中からお選びいただけます（先着順）。位置は配置図と空き状況でご確認ください。なお、バイク1号は間口の狭い区画です。</div>
+          </details>
+          <details class="faq">
+            <summary>申し込みや決済の登録はどうやって行いますか？</summary>
+            <div class="a">QRコードからこのページの「お申し込み・登録」入口へ進み、申込フォームに必要事項をご自身で入力いただきます。月額の決済登録は、口座振替なら収納代行会社のネット受付、クレジットカードならStripeの決済ページと、各サービスの公式画面で行います。口座番号・カード番号を当サイトのフォームで集めることはありません。お支払い方法は口座振替・クレジットカードで、現金は取り扱いません。</div>
+          </details>
+          <details class="faq">
+            <summary>鍵とカードキーはどうやって受け取りますか？</summary>
+            <div class="a">原則はスマートキーボックスでの無人受け渡しです。契約と初期費用の入金が完了したら、ワンタイムの暗証番号をメールでお知らせします。ご希望の方は対面でのお渡しも可能です。本人確認はご契約時に申込者全員へ行いますので、受け取り方法による違いはありません。カードキーは紛失した際に無効化・再発行ができます。</div>
+          </details>
+          <details class="faq">
+            <summary>いつから借りられますか？</summary>
+            <div class="a">現在は開業準備中で、受付開始前です。募集・受付の開始は、このページでお知らせします。</div>
+          </details>
+          <details class="faq">
+            <summary>フリーガレージの予約はどうすればいいですか？</summary>
+            <div class="a">ご予約はご契約者様専用です。<a href="#member" style="font-weight:700;color:var(--accent-ink)">会員ページ</a>の予約フォームからご予約いただきます（現在は予約受付開始前です）。1回最大3時間まで、24時間ご利用いただけます。ご予約は、登録メールアドレスとの照合と空き状況の確認をもって確定いたします。</div>
+          </details>
+          <details class="faq">
+            <summary>通常契約と終了日確定契約の違いは何ですか？</summary>
+            <div class="a">通常契約は車 月60,000円／バイク 月20,000円です。契約時に終了日を決める終了日確定契約は車 月55,000円／バイク 月18,000円で、割引期間は最大12か月です。車・バイクとも同じ契約方法です。</div>
+          </details>
+          <details class="faq">
+            <summary>延長や再契約はできますか？</summary>
+            <div class="a">延長は、次の契約者が決まっていない時に限り、経過月数×差額（車 5,000円／バイク 2,000円）をお支払いいただくことで可能です。次の予約がなければ、終了日確定契約の賃料（車 月55,000円／バイク 月18,000円）で再契約できます。</div>
+          </details>
+          <details class="faq">
+            <summary>途中解約した場合はどうなりますか？</summary>
+            <div class="a">途中解約の場合は、残り期間分、または解約月＋2か月分のうち、安い方をお支払いいただきます。解約が決まった場合は、翌月から解約月まで終了日確定契約の賃料（車 月55,000円／バイク 月18,000円）となります。</div>
+          </details>
+          <details class="faq">
+            <summary>区画の予約はできますか？空き予定はどこまで分かりますか？</summary>
+            <div class="a">ご予約には本人確認と、契約賃料2か月分の前払いが必要です（車：終了日確定契約110,000円／通常契約120,000円、バイク：終了日確定契約36,000円／通常契約40,000円）。キャンセルの場合は、2か月分が違約金となります。空き予定は、次の契約者の終了予定日まで<a href="#vacancy" style="font-weight:700;color:var(--accent-ink)">空き状況</a>に表示します。</div>
+          </details>
+          <details class="faq">
+            <summary>初期費用はいくらかかりますか？</summary>
+            <div class="a">初月賃料のみです。敷金・礼金・更新料・仲介手数料・事務手数料はいただきません。車ガレージは通常契約60,000円／終了日確定契約55,000円、バイクガレージは通常契約20,000円／終了日確定契約18,000円が、契約時のお支払い総額です。</div>
+          </details>
+          <details class="faq">
+            <summary>倉庫として使えますか？</summary>
+            <div class="a">はい。車両の保管だけでなく、物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）や、車両と物品の併用も可能です。月額は用途によらず同額で、倉庫利用のみの契約者もフリーガレージをご利用いただけます。保管できるのは契約者ご本人の所有物に限ります（危険物・腐敗物・貴重品などは保管できません）。</div>
+          </details>
+          <details class="faq">
+            <summary>冬の雪の日でも出入りできますか？</summary>
+            <div class="a">建物は積雪100cm対応の多雪仕様です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪の際は出入りにお時間をいただく場合があり、各区画シャッター前の雪寄せにご協力をお願いすることがあります。</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMS (separate page, opened on the way from application to contract) -->
+  <section class="sec alt" id="terms">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#apply">← お申し込み・登録のご案内へ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">TERMS OF USE</p>
+        <h2>利用規約</h2>
+        <p>お申し込みからご契約へ進む途中でご確認いただく利用規約（原案）です。正式な規約は募集開始時に確定し、ご契約時の契約書が最終的な取り決めとなります。各条文末尾のチェック欄にすべてチェックが入ると、最後の「同意します」にチェックできます。現在は申込受付開始前のため、送信はできません。</p>
+      </div>
+
+      <div class="terms-layout">
+        <aside class="terms-toc" aria-label="利用規約の目次">
+          <h3>目次</h3>
+          <ol>
+            <li><a href="#terms-1">総則</a></li>
+            <li><a href="#terms-2">お申し込みとご契約</a></li>
+            <li><a href="#terms-3">料金とお支払い方法</a></li>
+            <li><a href="#terms-4">鍵・カードキー</a></li>
+            <li><a href="#terms-5">貸し区画の使い方</a></li>
+            <li><a href="#terms-6">フリーガレージ</a></li>
+            <li><a href="#terms-7">禁止事項</a></li>
+            <li><a href="#terms-8">防犯カメラと個人情報</a></li>
+            <li><a href="#terms-9">冬季・除雪について</a></li>
+            <li><a href="#terms-10">解約・契約の終了</a></li>
+            <li><a href="#terms-11">免責と損害賠償</a></li>
+            <li><a href="#terms-12">規約の変更・お問い合わせ</a></li>
+          </ol>
+          <p class="draft-note">※ 本規約は下書き（原案）です。条項の文言・条件は正式募集時に確定します。</p>
+        </aside>
+
+        <div class="terms-doc">
+          <p class="lead">この利用規約（以下「本規約」）は、オルタナガレージ（以下「当施設」）が提供するレンタルガレージ（車ガレージ1〜4号、バイクガレージ1〜8号）および共用フリーガレージの利用条件を定めるものです。ご契約者様（以下「契約者」）は、本規約に同意のうえ当施設をご利用いただきます。</p>
+
+          <article id="terms-1" data-summary="無人運営です。入室はカードキーで管理します。">
+            <h3><span class="art-no">第1条</span>総則</h3>
+            <p>当施設は、青森県三戸郡階上町（国道沿い・入口は西側の道路からのみ）に所在する、無人運営のレンタルガレージです。警備はALSOKによるカメラ・警備体制と、カードキーによる入室管理を組み合わせて行います。</p>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第1条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-2" data-summary="免許証の提出が必要です。予約時は賃料2か月分の前払いが必要で、キャンセル時は2か月分が違約金となります。">
+            <h3><span class="art-no">第2条</span>お申し込みとご契約</h3>
+            <ol>
+              <li>お申し込みは、QRコードから案内する申込フォームに、氏名・連絡先・車両情報・希望区画・開始希望日をご自身で入力いただく形で行います。決済方法（口座振替／クレジットカード）は、お申し込みの送信後に選択いただきます。</li>
+              <li>本人確認のため、運転免許証の写真のご提出をお願いします。契約書は電子契約（または郵送）で締結します。</li>
+              <li>契約方法は、通常契約と終了日確定契約（契約時に終了日を決める契約。割引期間は最大12か月）からお選びいただきます。車・バイクとも同じ契約方法です。</li>
+              <li>ご予約の場合は、本人確認に加え、契約賃料2か月分の前払いが必要です（車：55,000円契約は110,000円、60,000円契約は120,000円／バイク：18,000円契約は36,000円、20,000円契約は40,000円）。予約をキャンセルした場合は、2か月分が違約金となります。空き予定は、次の契約者の終了予定日まで表示します。申込が重なった場合は、運営側で手続きの順序を決めます。予約金のご案内は、本人確認と承認の後に行います。</li>
+              <li>初期費用のご入金と決済方法の登録が完了した時点で、利用開始の手続きが整います。</li>
+              <li>申込内容に虚偽があった場合、または当施設の運営上支障があると判断した場合は、契約をお断りし、または解除することがあります。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第2条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-3" data-summary="車は通常60,000円／終了日確定55,000円、バイクは通常20,000円／終了日確定18,000円です。現金払いは不可で、滞納すると利用停止・契約解除になります。">
+            <h3><span class="art-no">第3条</span>料金とお支払い方法</h3>
+            <ol>
+              <li>月額賃料は、車ガレージ1〜4号が通常契約 <b>60,000円</b>／終了日確定契約 <b>55,000円</b>、バイクガレージ1〜8号が通常契約 <b>20,000円</b>／終了日確定契約 <b>18,000円</b> です。終了日確定契約は、契約時に終了日を決める契約で、割引期間は最大12か月です。料金は、車両保管・倉庫利用・併用のいずれの用途でも同額です。フリーガレージの利用料は、車ガレージの月額に含まれ、バイク契約者にもフリーガレージの利用権が付きます。</li>
+              <li>初期費用は、初月賃料のみとし、敷金・礼金・更新料・仲介手数料・事務手数料はいただきません。例：車・通常契約60,000円／終了日確定契約55,000円、バイク・通常契約20,000円／終了日確定契約18,000円です。</li>
+              <li>お支払い方法は、<b>口座振替・クレジットカード</b>のいずれかです。<b>現金でのお支払いは受け付けておりません。</b></li>
+              <li>口座番号・カード番号は、収納代行会社のネット口座振替受付や決済サービス（Stripe）の公式画面でのみご登録いただきます。当施設が自作フォーム等でこれらの番号をお預かりすることはありません。</li>
+              <li>支払期日までにお支払いが確認できない場合、カードキー・区画の利用を停止することがあります。遅延が続く場合は契約を解除することがあります。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第3条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-4" data-summary="鍵の貸与・複製は禁止です。紛失したらすぐにご連絡をお願いします。終了時には返却をお願いします。">
+            <h3><span class="art-no">第4条</span>鍵・カードキー</h3>
+            <ol>
+              <li>鍵とカードキーのお渡しは、原則としてスマートキーボックスによる無人受け渡し（ワンタイム暗証番号をメールで通知）で行い、ご希望の方には対面でもお渡しします。</li>
+              <li>暗証番号・鍵・カードキーは契約者ご本人のみが使用し、第三者への貸与・譲渡・複製はできません。</li>
+              <li>カードキーを紛失した場合は速やかにご連絡ください。無効化のうえ再発行します（再発行手数料が発生する場合は契約時にご案内します）。</li>
+              <li>契約終了時は、鍵とカードキーを速やかにご返却ください。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第4条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-5" data-summary="車両・物品の保管と併用が可能です。保管できるのは本人の所有物のみで、重機の乗り入れは禁止です。">
+            <h3><span class="art-no">第5条</span>貸し区画の使い方</h3>
+            <ol>
+              <li>貸し区画は、次のいずれの目的でもご利用いただけます。車ガレージ・バイクガレージのどちらの区画でも同じです。<br />（1）契約車両（バイク）の保管と軽整備<br />（2）物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）<br />（3）車両と物品の併用<br />居住・宿泊・営業店舗としての利用はできません。</li>
+              <li>倉庫利用で保管できるのは、第7条の禁止物に当たらない、<b>契約者ご本人の所有物</b>に限ります。第三者の物品を預かる利用はできません。</li>
+              <li>本契約はスペースの賃貸であり、<b>物品の寄託契約ではありません</b>。物品の搬入・搬出は契約者ご本人が行い、当施設が物品の受け取り・引き渡しを行うことはありません。保管物品の管理は契約者の責任となります（第11条）。</li>
+              <li>区画の床は土間（地盤に直接打つコンクリート床）のため、床荷重の数値上限は設けません。ただし、<b>フォークリフト等の重機の乗り入れは禁止</b>します。大型金庫・機械類・大量の飲料ケース等、特に重量のある物品を保管する場合は、集中荷重で土間にひびが入るおそれがあるため、事前に当施設へご相談ください。</li>
+              <li>各区画には電源・エアー（コンプレッサー）配管を備えます。洗車は、水道・洗車設備のあるフリーガレージで行っていただくことを推奨いたします。個別区画での水のご使用は禁止いたしませんが、個別区画で水をご使用になった場合の水濡れ・汚損等のトラブルについては、当施設は保証いたしかねますので、ご自身の責任でご利用ください。</li>
+              <li>区画内の床はシャッター側へ傾斜しています。オイル等の液体を流した場合は、契約者の責任で清掃してください。車両を置かない倉庫利用の場合も、区画内の清掃・原状維持は契約者の負担です。</li>
+              <li>火気の使用、近隣や他の契約者の迷惑となる騒音・臭気・振動を伴う作業は禁止します。危険物等の保管については、第7条のとおりです。</li>
+              <li>建物・設備の改造、壁や床への穴あけ・固定はできません。</li>
+              <li>ヤード（転回スペース）は、車両の出入りと転回のための共用スペースです。このエリアでの洗車・整備等の作業は、基本的に禁止です。作業はフリーガレージ内で行ってください。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第5条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-6" data-summary="使用後は清掃し、工具・設備は元の位置への返却をお願いします。ケガや損傷は自己責任です。">
+            <h3><span class="art-no">第6条</span>フリーガレージ（共用）</h3>
+            <ol>
+              <li>フリーガレージは、車・バイクの契約者はもちろん、倉庫利用のみの契約者も<b>24時間</b>利用できる共用スペースです。カードキーで入室し、入退室の履歴が記録されます。</li>
+              <li>共用設備（QuickJack、高圧洗浄機、コンプレッサー、流し台・温水、単相200V・100V電源、電動シャッター、貸出工具、ジャンプスターター、洗車用品、Wi-Fi等）は、取扱方法を守り、他の契約者と譲り合ってご利用ください。貸出工具・洗車用品は、利用後に元の位置へ戻してください。</li>
+              <li>大きな車両はシャッターから車両前方を出す停め方で、車両後方に作業スペースを確保できます。</li>
+              <li>利用後は清掃し、工具・設備を元の位置に戻してください。設備を破損させた場合、または設備の不具合・破損を発見した場合は、速やかに当施設までご連絡ください。</li>
+              <li>フリーガレージが使用中の場合に水道のみを使いたいときは、トラブル防止のため、使用中の方に一言お声がけのうえ、シャッターではなく開き戸の方から入室してご利用ください。作業中の方のスペースや動線を妨げないようご配慮ください。</li>
+              <li>設備の利用に伴うケガ・車両の損傷については、契約者ご自身の責任となります。特にQuickJack等の昇降設備は、慎重に取り扱ってください。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第6条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-7" data-summary="転貸・火気・迷惑行為は禁止です。危険物・腐敗物・貴重品などは保管できません。">
+            <h3><span class="art-no">第7条</span>禁止事項</h3>
+            <ul>
+              <li>契約区画・カードキーの第三者への転貸・譲渡</li>
+              <li>第5条に定める目的の範囲を超える使用、契約していない車両・物品の持ち込み、敷地内への無断駐車</li>
+              <li>次の物品の保管
+                <ul>
+                  <li>危険物（ガソリン・灯油等の燃料、ガスボンベ、塗料・溶剤、花火、その他消防法に定める危険物）</li>
+                  <li>腐敗・悪臭・害虫の発生のおそれがあるもの（生鮮食品その他の食品の長期保管を含む）</li>
+                  <li>法令に違反する物品</li>
+                  <li>動物・植物</li>
+                  <li>現金・有価証券・貴金属等の貴重品（万一保管した場合も、盗難・滅失について当施設は責任を負いません）</li>
+                  <li>その他、当施設が保管に適さないと認めるもの</li>
+                </ul>
+              </li>
+              <li>ヤード（転回スペース）での洗車・整備等の作業（車両の出入り・転回を除く）</li>
+              <li>敷地内での火気使用・喫煙（指定場所以外）・花火等</li>
+              <li>防犯カメラ・警備設備の妨害、破損</li>
+              <li>他の契約者や近隣住民の迷惑となる行為</li>
+              <li>法令に違反する行為、その他当施設が不適切と判断する行為</li>
+            </ul>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第7条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-8" data-summary="カメラ映像・個人情報は、防犯と運営のためだけに使います。">
+            <h3><span class="art-no">第8条</span>防犯カメラと個人情報</h3>
+            <p>当施設では、防犯のためALSOKのカメラを設置します。映像は防犯・事故対応の目的でのみ使用し、法令に基づく場合を除き第三者へ提供しません。</p>
+            <p>お申し込み・契約にあたって取得した個人情報は、契約手続き・料金請求・緊急連絡・施設運営の目的でのみ使用します。</p>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第8条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-9" data-summary="大雪の日は出入りに時間がかかります。シャッター前の雪寄せへのご協力をお願いします。">
+            <h3><span class="art-no">第9条</span>冬季・除雪について</h3>
+            <p>建物は積雪100cm対応の多雪仕様です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪等の際は出入りにお時間をいただく場合があります。各区画シャッター前の雪寄せは、契約者のご協力をお願いすることがあります。</p>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第9条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-10" data-summary="延長は次の契約者が決まっていない時だけ、差額を払って可能です。途中解約は残り期間分と解約月＋2か月分の安い方です。解約時には私物をすべて搬出していただきます。">
+            <h3><span class="art-no">第10条</span>解約・契約の終了</h3>
+            <ol>
+              <li>解約をご希望の場合は、契約書に定める期日までにご連絡ください（手続きの詳細は正式募集時にご案内します）。</li>
+              <li>途中解約の場合は、残り期間分、または解約月＋2か月分のうち、安い方をお支払いいただきます。解約が決まった場合は、翌月から解約月まで終了日確定契約の賃料（車 月55,000円／バイク 月18,000円）となります。</li>
+              <li>契約期間の延長は、次の契約者が決まっていない時に限り、経過月数×差額（車 5,000円／バイク 2,000円）をお支払いいただくことで可能です。次の予約がなければ、終了日確定契約の賃料（車 月55,000円／バイク 月18,000円）で再契約できます。</li>
+              <li>契約終了までに区画内を原状に戻し、私物・車両をすべて搬出してください。残置物がある場合は、所定の手続きのうえ処分し、費用をご負担いただくことがあります。</li>
+              <li>料金の滞納、本規約への重大な違反があった場合は、当施設から契約を解除することがあります。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第10条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-11" data-summary="保管物の管理は自己責任です。損害を与えたら賠償していただきます。">
+            <h3><span class="art-no">第11条</span>免責と損害賠償</h3>
+            <ol>
+              <li>当施設は無人運営です。区画内に保管する車両・物品の管理は契約者の責任で行ってください。盗難・損傷等について、当施設の故意または重大な過失による場合を除き、責任を負いかねます。</li>
+              <li>天災、停電、設備の故障、除雪の遅れ等により利用に支障が生じた場合も、同様とします。</li>
+              <li>契約者の行為により当施設・設備・他の契約者に損害が生じた場合は、その賠償をご負担いただきます。</li>
+            </ol>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第11条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <article id="terms-12" data-summary="規約は変更されることがあります。変更時は事前にお知らせします。">
+            <h3><span class="art-no">第12条</span>規約の変更・お問い合わせ</h3>
+            <p>本規約は、正式募集時に確定版を掲載し、ご契約時にお渡しする契約書とあわせて適用します。確定後の変更がある場合は、このページおよびメール等で事前にお知らせします。</p>
+            <p>本規約・ご契約に関するお問い合わせ窓口は、受付開始後に<a href="#contact-form" style="font-weight:700;color:var(--accent-ink)">alternagarage@gmail.com</a>で開設いたします。現在は開業準備中で受付開始前のため、まだお問い合わせを受け付けておりません。</p>
+            <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第12条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
+          </article>
+
+          <p class="terms-end">オルタナガレージ 利用規約（原案） ― 開業準備中につき、制定日・確定版は正式募集時に掲載いたします。</p>
+
+          <div class="agree-box">
+            <p class="agree-progress">確認状況：<b id="agreeCount">0 / 12 条</b> にチェックが入っています</p>
+            <div class="agree-bar" aria-hidden="true"><span id="agreeBarFill"></span></div>
+            <label class="agree-check">
+              <input type="checkbox" id="agreeAll" disabled />
+              <span>利用規約（全12条）の内容をすべて確認し、同意します</span>
+            </label>
+            <p class="agree-hint" id="agreeHint">すべての条文のチェック欄にチェックが入ると、「同意します」にチェックできるようになります。</p>
+            <p class="agree-done" id="agreeDone" hidden>全12条への確認と「同意します」へのチェックが完了しました。正式な契約の締結は、ご契約時の電子契約（または郵送）の手続きで行います。</p>
+            <div class="agree-apply">
+              <p class="pre-notice" style="margin-bottom:14px"><b>現在は開業準備中で、申込受付開始前です。</b>規約の確認はしていただけますが、お申し込みはまだ送信できません。受付開始はこのページでお知らせします。</p>
+              <button class="btn btn-accent" type="button" id="applyNowBtn" disabled aria-disabled="true" style="width:100%">申込受付開始前（送信できません）</button>
+              <p class="agree-hint" id="applyNowHint" style="margin:10px 0 0">受付開始後は、全12条の確認と「同意します」へのチェックが完了し、申込フォームへの入力が済んでいると、このボタンからお申し込みいただけるようになります。</p>
+              <p class="apply-missing" id="applyMissing" hidden style="margin:12px 0 0">お申し込みには、先に申込フォームへの入力が必要です。<a href="#apply-form">申込フォームへ進む</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="terms-foot-nav">
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact">
+        <h2>募集開始のお知らせを、<br />いち早くお届けします。</h2>
+        <p>現在は開業準備中で、受付はまだ開始しておりません。受付開始はこのページでお知らせします。工事開始後は、公式Instagramでも進捗をご案内する予定です。</p>
+        <div class="row">
+          <a class="mail-btn" href="#contact-form" aria-label="お問い合わせフォーム（別ページ）を開く">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            alternagarage@gmail.com
+          </a>
+          <a class="insta" href="https://www.instagram.com/alterna_garage/" target="_blank" rel="noopener" aria-label="公式Instagram @alterna_garage を開く（新しいタブ）">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+            Instagram @alterna_garage
+          </a>
+          <a class="btn btn-accent" href="#apply">お申し込み・登録の流れを見る</a>
+        </div>
+        <p class="note" style="color:var(--on-dark-2);margin:22px auto 0">※ ボタンを押すとお問い合わせフォームが開きますが、現在は送信できません。電話窓口は準備が整い次第掲載します。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM (separate page, opened from the email links) -->
+  <section class="sec" id="contact-form">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#contact">← お問い合わせへ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">CONTACT FORM</p>
+        <h2>お問い合わせフォーム</h2>
+        <p>現在は受付開始前のため、まだ送信できません。受付開始はこのページでお知らせします。</p>
+      </div>
+      <div class="contact">
+        <form class="cform" id="contactForm" style="margin:0 auto">
+          <p class="pre-notice"><b>受付開始前です。</b>このフォームはまだ送信できません。受付開始のご案内をお待ちください。</p>
+          <div class="cform-grid">
+            <div class="field">
+              <label for="cfName">お名前<span class="req">必須</span></label>
+              <input id="cfName" name="name" type="text" autocomplete="name" placeholder="例：山田 太郎" required />
+            </div>
+            <div class="field">
+              <label for="cfEmail">メールアドレス<span class="req">必須</span></label>
+              <input id="cfEmail" name="email" type="email" autocomplete="email" placeholder="例：example@mail.jp" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="cfType">お問い合わせの種類</label>
+            <select id="cfType" name="type">
+              <option value="">選択してください（任意）</option>
+              <option>先行案内の希望</option>
+              <option>空き状況について</option>
+              <option>料金・設備について</option>
+              <option>見学・現地について</option>
+              <option>その他</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cfMsg">お問い合わせ内容<span class="req">必須</span></label>
+            <textarea id="cfMsg" name="message" rows="5" placeholder="ご質問や、ご希望の区画（車／バイク）などがあればお書きください" required></textarea>
+          </div>
+          <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">受付開始前（送信できません）</button>
+          <p class="cform-note">受付開始後は、このフォームからお問い合わせをお送りいただけるようになります。開始時期はこのページでお知らせします。</p>
+        </form>
+      </div>
+      <div class="terms-foot-nav">
+        <a class="btn btn-dark" href="#apply">お申し込み・登録の流れを見る</a>
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION FORM (separate page, opened from the apply section) -->
+  <section class="sec" id="apply-form">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#apply">← お申し込み・登録のご案内へ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">APPLICATION FORM</p>
+        <h2>お申し込みフォーム</h2>
+        <p>現在は申込受付開始前のため、<b>まだ送信できません</b>。利用規約は下記のリンクからご確認いただけます。</p>
+      </div>
+      <div class="contact">
+        <form class="cform" id="applyForm" style="margin:0 auto">
+          <p class="pre-notice"><b>受付開始前です。</b>このフォームはまだ送信できません。受付開始のご案内をお待ちください。</p>
+          <div class="cform-grid">
+            <div class="field">
+              <label for="afName">お名前（氏名）<span class="req">必須</span></label>
+              <input id="afName" name="お名前" type="text" autocomplete="name" placeholder="例：山田 太郎" required />
+            </div>
+            <div class="field">
+              <label for="afTel">電話番号<span class="req">必須</span></label>
+              <input id="afTel" name="電話番号" type="tel" autocomplete="tel" placeholder="例：090-0000-0000" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="afEmail">メールアドレス<span class="req">必須</span></label>
+            <input id="afEmail" name="email" type="email" autocomplete="email" placeholder="例：example@mail.jp" required />
+          </div>
+          <div class="field">
+            <label for="afVehicle">登録車両（車種／ナンバー）<span class="req">必須</span></label>
+            <input id="afVehicle" name="登録車両（車種／ナンバー）" type="text" value="／" placeholder="例：トヨタ ハイエース／品川 300 あ 12-34" required />
+            <p style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">あらかじめ入力されている「／」の前に車種、「／」の後ろにナンバーを入力してください。（例：トヨタ ハイエース／品川 300 あ 12-34）</p>
+          </div>
+          <div class="field" style="margin-bottom:10px">
+            <label>その他の利用車両（任意）</label>
+            <p style="margin:0;color:var(--on-dark-2);font-size:.85rem">登録車両のほかに、利用することのある車があればご入力ください（2台まで）。</p>
+          </div>
+          <div class="field">
+            <label for="afOther1">その他の車両 1台目（車種／ナンバー）</label>
+            <input id="afOther1" name="その他の車両1台目" type="text" value="／" placeholder="例：ホンダ N-BOX／1234" />
+          </div>
+          <div class="field">
+            <label for="afOther2">その他の車両 2台目（車種／ナンバー）</label>
+            <input id="afOther2" name="その他の車両2台目" type="text" value="／" placeholder="例：スズキ ハスラー／5678" />
+          </div>
+          <div class="field">
+            <label for="afVehicleNote">備考（任意）</label>
+            <p style="margin:0 0 8px;color:var(--on-dark-2);font-size:.85rem">4台目以降の車両や、ナンバー無しの車両などがあればご記入ください。</p>
+            <textarea id="afVehicleNote" name="備考" rows="3" placeholder="例：4台目 ○○／○○、ナンバー無し ○○（車種）など"></textarea>
+          </div>
+          <div class="cform-grid">
+            <div class="field">
+              <label for="afUnit">希望区画<span class="req">必須</span></label>
+              <select id="afUnit" name="希望区画" required>
+                <option value="">選択してください</option>
+                <optgroup label="車ガレージ（通常契約 月額 ¥60,000／終了日確定契約 月額 ¥55,000）">
+                  <option>車ガレージ 1号</option>
+                  <option>車ガレージ 2号</option>
+                  <option>車ガレージ 3号</option>
+                  <option>車ガレージ 4号</option>
+                </optgroup>
+                <optgroup label="バイクガレージ（通常契約 月額 ¥20,000／終了日確定契約 月額 ¥18,000）">
+                  <option>バイクガレージ 1号</option>
+                  <option>バイクガレージ 2号</option>
+                  <option>バイクガレージ 3号</option>
+                  <option>バイクガレージ 4号</option>
+                  <option>バイクガレージ 5号</option>
+                  <option>バイクガレージ 6号</option>
+                  <option>バイクガレージ 7号</option>
+                  <option>バイクガレージ 8号</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="field">
+              <label for="afStart">利用開始希望日<span class="req">必須</span></label>
+              <input id="afStart" name="利用開始希望日" type="date" required />
+            </div>
+          </div>
+          <div class="cform-grid">
+            <div class="field">
+              <label for="afContract">希望契約方法<span class="req">必須</span></label>
+              <select id="afContract" name="希望契約方法" required>
+                <option value="">選択してください</option>
+                <option>通常契約</option>
+                <option>終了日確定契約</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="afEnd">終了希望日（終了日確定契約の場合）</label>
+              <input id="afEnd" name="終了希望日" type="date" />
+            </div>
+          </div>
+          <p class="cform-note" style="margin:0 0 12px">金額は料金欄をご覧ください。初期費用は初月賃料のみです。ご予約には本人確認と契約賃料2か月分の前払いが必要で、キャンセル時は2か月分が違約金となります。</p>
+          <button class="btn btn-accent cform-submit" type="submit" id="applyTestSubmit" disabled>受付開始前（送信できません）</button>
+          <p class="test-status" id="applyTestStatus" role="status" aria-live="polite" hidden></p>
+          <p class="cform-note">口座番号・カード番号をこのフォームで入力いただくことはありません（登録は各決済サービスの公式画面で行います）。</p>
+        </form>
+      </div>
+      <div class="terms-foot-nav">
+        <a class="btn btn-dark" href="#terms">利用規約を確認する</a>
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT METHOD SELECTION (separate page, opened right after applying from the terms page) -->
+  <section class="sec" id="pay-select">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#terms">← 利用規約へ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">PAYMENT METHOD</p>
+        <h2>決済方法の選択</h2>
+        <p>お申し込みありがとうございます。続いて、月額料金のお支払い方法を選んでください。選んだ決済方法の登録手続きのご案内へ進みます。</p>
+      </div>
+      <div class="pay-choices">
+        <button class="pay-choice" type="button" data-pay-select="口座振替"><span>口座振替<small>収納代行会社の公式画面で登録します（現在準備中）</small></span><span class="arr" aria-hidden="true">→</span></button>
+        <button class="pay-choice" type="button" data-pay-select="クレジットカード"><span>クレジットカード<small>決済サービス（Stripe）の公式画面で登録します（現在準備中）</small></span><span class="arr" aria-hidden="true">→</span></button>
+      </div>
+      <p class="note" style="margin:18px 0 0">現金でのお支払いは受け付けておりません。口座番号・カード番号を当サイトのフォームで入力いただくことはありません（登録は各決済サービスの公式画面で行います）。</p>
+      <div class="terms-foot-nav">
+        <a class="btn btn-dark" href="#apply">お申し込み・登録のご案内へ戻る</a>
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT REGISTRATION (separate page, opened after choosing a payment method) -->
+  <section class="sec" id="payment">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#pay-select">← 決済方法の選択へ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">PAYMENT REGISTRATION</p>
+        <h2>決済方法の登録</h2>
+        <p>お申し込みありがとうございます。選択した決済方法の登録手続きをご案内します。口座番号・カード番号は、各決済サービスの公式画面でのみご入力いただきます（当サイトのフォームでお預かりすることはありません）。</p>
+      </div>
+
+      <p class="apply-missing" id="payGuideMissing" hidden style="margin:0 0 22px">決済方法が選択されていません。決済方法を選ぶページから、口座振替／クレジットカードのいずれかを選択してください。<a href="#pay-select">決済方法を選ぶページへ進む</a></p>
+
+      <article class="apply-card pay-guide" data-pay-guide="口座振替" hidden>
+        <p class="kicker">DIRECT DEBIT</p>
+        <h3>口座振替の登録</h3>
+        <p><span class="pay-soon">準備中</span></p>
+        <p>口座振替の登録は、収納代行会社のネット口座振替受付（公式画面）で、金融機関の認証を行って完了する手続きです。各決済サービスの登録画面は現在準備中のため、まだこの画面からは進めません。登録の受付を開始しましたら、この画面から収納代行会社の公式画面へ進んでご登録いただけるようになります。</p>
+        <ul>
+          <li>口座番号は収納代行会社・金融機関の公式画面でのみ入力します</li>
+          <li>当サイトのフォームで口座番号をお預かりすることはありません</li>
+          <li>受付開始の際は、ご登録のメールアドレスにもご案内します</li>
+        </ul>
+        <div class="foot"><span class="btn-disabled" aria-disabled="true">準備中 ― 受付開始後に公式画面へのリンクを掲載します</span></div>
+      </article>
+
+      <article class="apply-card pay-guide" data-pay-guide="クレジットカード" hidden>
+        <p class="kicker">CREDIT CARD</p>
+        <h3>クレジットカードの登録</h3>
+        <p><span class="pay-soon">準備中</span></p>
+        <p>クレジットカードの登録は、決済サービス（Stripe）の公式決済ページで行います。各決済サービスの登録画面は現在準備中のため、まだこの画面からは進めません。登録の受付を開始しましたら、この画面からStripeの公式画面へ進んでご登録いただけるようになります。</p>
+        <ul>
+          <li>カード番号はStripe側が保管し、当方には残りません</li>
+          <li>当サイトのフォームでカード番号をお預かりすることはありません</li>
+          <li>受付開始の際は、ご登録のメールアドレスにもご案内します</li>
+        </ul>
+        <div class="foot"><span class="btn-disabled" aria-disabled="true">準備中 ― 受付開始後に公式画面へのリンクを掲載します</span></div>
+      </article>
+
+      <div class="terms-foot-nav">
+        <a class="btn btn-dark" href="#apply">お申し込み・登録のご案内へ戻る</a>
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER PAGE (separate page for contract holders: no login; the free-garage reservation form is shown directly) -->
+  <section class="sec" id="member">
+    <div class="wrap">
+      <p style="margin:0 0 22px"><a class="page-back" href="#top">← トップページへ戻る</a></p>
+      <div class="sec-head">
+        <p class="no en">MEMBER PAGE</p>
+        <h2>会員ページ</h2>
+        <p><b>ご契約者様専用</b>の会員ページです。フリーガレージ（0号）のご予約は、受付開始後に下記のフォームからお申し込みいただけます。</p>
+      </div>
+      <p class="pre-notice"><b>受付開始前です。</b>このフォームはまだ送信できません。受付開始のご案内をお待ちください。</p>
+      <div class="member-guide">
+        <b>フリーガレージのご予約について</b>
+        <ul>
+          <li>ご予約は<b>1回最大3時間まで</b>、24時間ご利用いただけます。</li>
+          <li>フォームには、<b>ご契約時に登録したメールアドレス</b>をご入力ください。登録内容との照合と空き状況の確認をもって、ご予約を確定いたします（送信時点では仮受付です）。</li>
+          <li>確定のご連絡は、ご入力いただいたメールアドレスへお送りします。</li>
+        </ul>
+      </div>
+      <div class="contact">
+        <form class="cform" id="reserveForm" style="margin:0 auto">
+          <div class="cform-grid">
+            <div class="field">
+              <label for="rfName">お名前<span class="req">必須</span></label>
+              <input id="rfName" name="name" type="text" autocomplete="name" placeholder="例：山田 太郎" required />
+            </div>
+            <div class="field">
+              <label for="rfEmail">ご契約時に登録したメールアドレス<span class="req">必須</span></label>
+              <input id="rfEmail" name="email" type="email" autocomplete="email" placeholder="例：example@mail.jp" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="rfUnit">ご契約区画<span class="req">必須</span></label>
+            <select id="rfUnit" name="unit" required>
+              <option value="">選択してください</option>
+              <optgroup label="車ガレージ">
+                <option>車ガレージ 1号</option>
+                <option>車ガレージ 2号</option>
+                <option>車ガレージ 3号</option>
+                <option>車ガレージ 4号</option>
+              </optgroup>
+              <optgroup label="バイクガレージ">
+                <option>バイクガレージ 1号</option>
+                <option>バイクガレージ 2号</option>
+                <option>バイクガレージ 3号</option>
+                <option>バイクガレージ 4号</option>
+                <option>バイクガレージ 5号</option>
+                <option>バイクガレージ 6号</option>
+                <option>バイクガレージ 7号</option>
+                <option>バイクガレージ 8号</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="cform-grid">
+            <div class="field">
+              <label for="rfDate">ご希望日<span class="req">必須</span></label>
+              <input id="rfDate" name="date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="rfTime">開始時刻<span class="req">必須</span></label>
+              <input id="rfTime" name="time" type="time" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="rfHours">利用時間<span class="req">必須</span></label>
+            <select id="rfHours" name="hours" required>
+              <option value="">選択してください</option>
+              <option>1時間</option>
+              <option>2時間</option>
+              <option>3時間</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rfNote">利用内容・ご連絡事項（任意）</label>
+            <textarea id="rfNote" name="note" rows="3" placeholder="例：タイヤ交換と洗車"></textarea>
+          </div>
+          <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">予約受付開始前（送信できません）</button>
+          <p class="cform-note">受付開始後は、このフォームからご予約をお申し込みいただけるようになります（送信時点では仮受付となり、登録メールアドレスとの照合と空き状況の確認後に確定いたします）。</p>
+        </form>
+      </div>
+
+      <div class="terms-foot-nav">
+        <a class="btn btn-dark" href="#free">フリーガレージの紹介へ戻る</a>
+        <a class="btn btn-line" href="#top">トップページへ戻る</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 詳細ダイアログ：区画カード／設備の項目／料金の行／規約の要約をクリックすると開きます -->
+<dialog class="detail" id="detailDialog" aria-labelledby="detailTitle">
+  <div class="detail-head">
+    <div class="titles">
+      <span class="detail-tag" id="detailTag"></span>
+      <h3 id="detailTitle"></h3>
+    </div>
+    <button type="button" class="detail-close" id="detailClose" aria-label="詳細を閉じる">✕</button>
+  </div>
+  <div class="detail-body">
+    <p class="detail-lead" id="detailLead"></p>
+    <div class="detail-price" id="detailPrice" hidden><div class="plan-prices" id="detailPlans" hidden></div><span class="yen" id="detailYen"></span><span class="per" id="detailPer"></span></div>
+    <table class="detail-spec" id="detailSpec"></table>
+    <p class="detail-note" id="detailNote" hidden></p>
+    <div class="detail-cta" id="detailCta"></div>
+  </div>
+</dialog>
+
+<footer class="site">
+  <div class="wrap f-in">
+    <div>
+      <p class="f-brand">オルタナガレージ <span class="en" style="font-size:.78rem;letter-spacing:.2em;color:var(--muted)">ALTERNA GARAGE</span></p>
+      <p>青森県三戸郡階上町（国道沿い）／ 開業準備中</p>
+      <p>お問い合わせ：<a href="#contact-form">alternagarage@gmail.com</a>（現在は受付開始前）</p>
+    </div>
+    <div>
+      <p><a href="#terms">利用規約</a> ／ <a href="#apply">お申し込み・登録のご案内</a></p>
+      <p>このページはホームページの下書き（原案）です。仕様等は予定であり、確定情報ではありません。</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var btn = document.getElementById('menuBtn');
+    var nav = document.getElementById('mainNav');
+    if(btn && nav){
+      btn.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+      });
+      nav.addEventListener('click', function(e){
+        if(e.target.tagName === 'A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+      });
+    }
+    /* 決済方法は、申込フォームではなく「決済方法を選ぶページ」で選択する。選択はこの変数に保持する */
+    var selectedPay = '';
+    /* 決済登録ページ：選択した決済方法の案内だけを表示する（未選択の場合はその旨と選択ページへのリンクを表示） */
+    function updatePayGuide(){
+      var guides = document.querySelectorAll('[data-pay-guide]');
+      for(var i = 0; i < guides.length; i++){
+        guides[i].hidden = guides[i].getAttribute('data-pay-guide') !== selectedPay;
+      }
+      var miss = document.getElementById('payGuideMissing');
+      if(miss){ miss.hidden = !!selectedPay; }
+    }
+    /* 決済方法を選ぶページ：方法を選ぶと、その方法の登録ページへ進む */
+    var payChoices = document.querySelectorAll('[data-pay-select]');
+    for(var pc = 0; pc < payChoices.length; pc++){
+      payChoices[pc].addEventListener('click', function(){
+        selectedPay = this.getAttribute('data-pay-select');
+        location.hash = '#payment';
+      });
+    }
+    /* 利用規約・お問い合わせフォーム・申込フォーム・決済方法の選択・決済登録は別ページとして表示する */
+    function scrollTopInstant(){
+      function go(){
+        try { window.scrollTo({top:0, left:0, behavior:'instant'}); }
+        catch(err){ window.scrollTo(0, 0); }
+        document.documentElement.scrollTop = 0;
+        if(document.body){ document.body.scrollTop = 0; }
+      }
+      go();
+      /* アンカー移動の滑らかスクロールが後から始まっても、別ページの先頭に着地させる */
+      if(window.requestAnimationFrame){ window.requestAnimationFrame(go); }
+    }
+    function applyPage(){
+      var h = location.hash || '';
+      var isTerms = (h === '#terms' || h.indexOf('#terms-') === 0);
+      var isContactForm = (h === '#contact-form');
+      var isApplyForm = (h === '#apply-form');
+      var isPaySelect = (h === '#pay-select');
+      var isPayment = (h === '#payment');
+      var isMember = (h === '#member' || h === '#reserve');
+      document.body.setAttribute('data-page', isTerms ? 'terms' : (isContactForm ? 'contact' : (isApplyForm ? 'apply' : (isPaySelect ? 'payselect' : (isPayment ? 'payment' : (isMember ? 'member' : 'home'))))));
+      if(isTerms){
+        if(h === '#terms'){ scrollTopInstant(); }
+        else {
+          var t = document.getElementById(h.slice(1));
+          if(t){ t.scrollIntoView(); }
+        }
+      }
+      if(isContactForm){ scrollTopInstant(); }
+      if(isApplyForm){ scrollTopInstant(); }
+      if(isPaySelect){ scrollTopInstant(); }
+      if(isPayment){ scrollTopInstant(); updatePayGuide(); }
+      if(isMember){ scrollTopInstant(); }
+    }
+    window.addEventListener('hashchange', applyPage);
+    window.addEventListener('popstate', applyPage);
+    /* 別ページへのリンクは、アンカーの滑らかスクロールで途中位置に着地しないよう、
+       遷移をこちらで処理してページ先頭から表示する（申込フォーム等） */
+    var PAGE_HASHES = ['#terms', '#contact-form', '#apply-form', '#pay-select', '#payment', '#member', '#reserve'];
+    document.addEventListener('click', function(e){
+      var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if(!a){ return; }
+      var h = a.getAttribute('href');
+      if(PAGE_HASHES.indexOf(h) < 0){ return; }
+      e.preventDefault();
+      if(location.hash !== h){
+        try { history.pushState(null, '', h); } catch(err){ location.hash = h; }
+      }
+      applyPage();
+    });
+    applyPage();
+
+    /* 利用規約：各条文の確認チェックと、最後の「同意します」／同意完了後のお申し込み */
+    var confirms = document.querySelectorAll('.art-confirm');
+    var agreeAll = document.getElementById('agreeAll');
+    var agreeCount = document.getElementById('agreeCount');
+    var agreeBarFill = document.getElementById('agreeBarFill');
+    var agreeDone = document.getElementById('agreeDone');
+    var agreeHint = document.getElementById('agreeHint');
+    var applyNowBtn = document.getElementById('applyNowBtn');
+    var applyNowHint = document.getElementById('applyNowHint');
+    var applyMissing = document.getElementById('applyMissing');
+    var aform = document.getElementById('applyForm');
+    function applyFormFilled(){
+      return !!(aform && aform.checkValidity());
+    }
+    function updateAgree(){
+      var n = 0, i, cb, lab;
+      for(i = 0; i < confirms.length; i++){
+        cb = confirms[i];
+        if(cb.checked){ n++; }
+        lab = cb.closest('label');
+        if(lab){ lab.classList.toggle('on', cb.checked); }
+      }
+      if(agreeCount){ agreeCount.textContent = n + ' / ' + confirms.length + ' 条'; }
+      if(agreeBarFill){ agreeBarFill.style.width = (confirms.length ? (n / confirms.length * 100) : 0) + '%'; }
+      if(agreeAll){
+        agreeAll.disabled = n < confirms.length;
+        if(agreeAll.disabled){ agreeAll.checked = false; }
+        if(agreeDone){ agreeDone.hidden = !agreeAll.checked; }
+        if(agreeHint){ agreeHint.hidden = !!agreeAll.checked; }
+      }
+      /* 開業準備中・申込受付開始前：同意・入力が済んでも申込ボタンは有効化しない */
+      if(applyNowBtn){ applyNowBtn.disabled = true; }
+      if(applyNowHint){ applyNowHint.hidden = false; }
+      if(applyMissing){ applyMissing.hidden = true; }
+    }
+    if(confirms.length && agreeAll){
+      for(var j = 0; j < confirms.length; j++){ confirms[j].addEventListener('change', updateAgree); }
+      agreeAll.addEventListener('change', updateAgree);
+      if(aform){
+        aform.addEventListener('input', updateAgree);
+        aform.addEventListener('change', updateAgree);
+      }
+      window.addEventListener('hashchange', updateAgree);
+      updateAgree();
+    }
+    /* 申込受付開始前：「この内容で申し込む」ボタンは無効化済みで、クリックしても何も送信しない */
+
+    /* お問い合わせフォーム：受付開始前のため送信を止める（Enterキーでの送信も含む） */
+    var cform = document.getElementById('contactForm');
+    if(cform){
+      cform.addEventListener('submit', function(e){ e.preventDefault(); });
+    }
+
+    /* 会員ページ（ログインなし）：予約受付開始前のため送信を止める（Enterキーでの送信も含む） */
+    var rform = document.getElementById('reserveForm');
+    if(rform){
+      rform.addEventListener('submit', function(e){ e.preventDefault(); });
+    }
+
+    /* 申込フォーム：受付開始前のため送信を止める */
+    if(aform){
+      aform.addEventListener('submit', function(e){ e.preventDefault(); });
+    }
+
+    /* 日付入力：過去の日付を選べないよう、利用開始希望日の最小値を今日にする */
+    var todayStr = (function(){
+      var d = new Date();
+      function p(n){ return (n < 10 ? '0' : '') + n; }
+      return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+    })();
+    ['afStart','afEnd','rfDate'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el){ el.min = todayStr; }
+    });
+
+    /* 車両欄：区切りの「／」があらかじめ入力された状態にし、車種は「／」の前、ナンバーは「／」の後ろに入力してもらう。「／」だけ（空白・スラッシュのみ）の欄は未入力として扱う */
+    function vehEmpty(v){ return (v || '').replace(/[\s／/]/g, '') === ''; }
+    var vehMain = document.getElementById('afVehicle');
+    function syncVehValidity(){
+      if(vehMain){ vehMain.setCustomValidity(vehEmpty(vehMain.value) ? '登録車両を入力してください（「／」の前に車種、後ろにナンバー）' : ''); }
+    }
+    ['afVehicle','afOther1','afOther2'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(!el){ return; }
+      el.addEventListener('focus', function(){
+        if(el.value.trim() === '／'){ try{ el.setSelectionRange(0, 0); }catch(err){} }
+      });
+      el.addEventListener('input', function(){ syncVehValidity(); updateAgree(); });
+    });
+    syncVehValidity();
+    updateAgree();
+  })();
+</script>
+<script>
+  /* 詳細ダイアログ：区画カード／空き状況の区画／設備の項目／料金の行／規約の要約をクリックで開く */
+  (function(){
+    var dlg = document.getElementById('detailDialog');
+    if(!dlg){ return; }
+    var elTag = document.getElementById('detailTag');
+    var elTitle = document.getElementById('detailTitle');
+    var elLead = document.getElementById('detailLead');
+    var elPrice = document.getElementById('detailPrice');
+    var elPlans = document.getElementById('detailPlans');
+    var elYen = document.getElementById('detailYen');
+    var elPer = document.getElementById('detailPer');
+    var elSpec = document.getElementById('detailSpec');
+    var elNote = document.getElementById('detailNote');
+    var elCta = document.getElementById('detailCta');
+    var closeBtn = document.getElementById('detailClose');
+
+    var NOTE_PLAN = '※ 仕様等は計画段階の予定で、正式な内容は募集開始時に確定し、このページでご案内します。';
+    var CTA_CONTACT = [{label:'お問い合わせ', href:'#contact', primary:true}, {label:'空き状況を見る', href:'#vacancy'}];
+    var CTA_FREE = [{label:'フリーガレージのご予約は会員ページから', href:'#member', primary:true}, {label:'お問い合わせ', href:'#contact'}];
+    var CTA_PRICE = [{label:'お申し込みのご案内', href:'#apply', primary:true}, {label:'お問い合わせ', href:'#contact'}];
+
+    /* 空き予定：カードの data-vacancy-from="YYYY-MM" を読んで表示文言を作る（空欄・不正値は null） */
+    function vacancyFrom(unitId){
+      var chip = document.querySelector('.vac-chip[data-unit="' + unitId + '"]');
+      if(!chip){ return null; }
+      var m = /^(\d{4})-(\d{1,2})$/.exec((chip.getAttribute('data-vacancy-from') || '').trim());
+      if(!m){ return null; }
+      var month = parseInt(m[2], 10);
+      if(month < 1 || month > 12){ return null; }
+      return m[1] + '年' + month + '月';
+    }
+    /* 区画の状態：空き状況カードの data-status（空き予定日が入っていれば soon）で判定する */
+    function unitStatus(unitId){
+      if(vacancyFrom(unitId)){ return 'soon'; }
+      var chip = document.querySelector('.vac-chip[data-unit="' + unitId + '"]');
+      var s = chip ? chip.getAttribute('data-status') : '';
+      return ['open', 'apply', 'full', 'soon'].indexOf(s) >= 0 ? s : 'pre';
+    }
+    function statusText(unitId){
+      var from = vacancyFrom(unitId);
+      if(from){
+        return '空き予定 ' + from + 'から（次の契約者の終了予定日まで表示／ご予約には本人確認と契約賃料2か月分の前払いが必要です）';
+      }
+      switch(unitStatus(unitId)){
+        case 'open': return '空きあり（募集中）';
+        case 'apply': return '申込受付中';
+        case 'full': return '契約中（満室）';
+        case 'soon': return '空き予定（ご予約には本人確認と契約賃料2か月分の前払いが必要です）';
+        default: return '募集開始前（開業時に募集開始予定）';
+      }
+    }
+    /* 区画詳細の下部ボタンは「予約申し込み」だけ。募集開始前でも申込フォームのページ自体は開ける
+       （送信は受付開始前のまま無効）。契約中のみ無効化して申込フォームへ進めないようにする */
+    function reservationCta(status){
+      if(status === 'full'){
+        return [{label:'契約中（予約申し込み不可）', disabled:true}];
+      }
+      if(status === 'open' || status === 'apply' || status === 'soon'){
+        return [{label:'予約申し込み', href:'#apply-form', primary:true}];
+      }
+      return [{label:'予約申し込み（募集開始前）', href:'#apply-form', primary:true}];
+    }
+    function unitCta(unitId){
+      return reservationCta(unitStatus(unitId));
+    }
+    /* 車1〜4号／バイク1〜8号をまとめた詳細用：押せる区画が1つでもあれば予約申し込みへ進める */
+    function groupCta(kind, total){
+      var allFull = true;
+      for(var i = 1; i <= total; i++){
+        var s = unitStatus(kind + '-' + i);
+        if(s === 'open' || s === 'apply' || s === 'soon'){ return reservationCta(s); }
+        if(s !== 'full'){ allFull = false; }
+      }
+      return reservationCta(allFull ? 'full' : 'pre');
+    }
+    /* 空き予定日が入っている区画は、カードのバッジと概要を「空き予定 ○年○月から」に切り替える */
+    (function applyVacancy(){
+      var counts = {car:0, bike:0};
+      var chips = document.querySelectorAll('.vac-chip[data-vacancy-from]');
+      for(var i = 0; i < chips.length; i++){
+        var chip = chips[i];
+        var from = vacancyFrom(chip.getAttribute('data-unit'));
+        if(!from){ continue; }
+        chip.setAttribute('data-status', 'soon');
+        var badge = chip.querySelector('.st');
+        if(badge){
+          badge.className = 'st st-soon';
+          badge.innerHTML = '<i></i>空き予定 ' + from + 'から';
+        }
+        var name = chip.querySelector('b');
+        chip.setAttribute('aria-label', (name ? name.textContent : '') + '（空き予定 ' + from + 'から）の詳細を開く');
+        if(chip.getAttribute('data-unit').indexOf('car-') === 0){ counts.car++; } else { counts.bike++; }
+      }
+      ['car','bike'].forEach(function(kind){
+        if(!counts[kind]){ return; }
+        var box = document.querySelector('[data-summary="' + kind + '"] span');
+        if(box){ box.textContent += '／空き予定 ' + counts[kind] + '区画'; }
+      });
+    })();
+
+    function carDetail(title, position, status, cta){
+      return {
+        tag:'CAR ― 車ガレージ', title:title,
+        lead:'奥行き約6.3mのゆとりある区画です。車両の保管はもちろん、区画内で軽整備も可能です。倉庫利用や車両との併用も、同じ月額でご利用いただけます。',
+        plans:[['通常契約','¥60,000','/ 月'],['終了日確定契約','¥55,000','/ 月']], per:'フリーガレージ利用料込み',
+        rows:[
+          ['位置', position],
+          ['サイズ','開口 約3.3m × 奥行 約6.3m × 高さ 約2.7m（本体幅 3.63m／フリーガレージと同一仕様）'],
+          ['仕様','多雪型（積雪100cm対応）／換気ファン用パネル付き'],
+          ['内装','落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）'],
+          ['設備','100V電源・エアー（コンプレッサー）配管'],
+          ['オプション','単相200V電源はオプション対応予定（別途見積）'],
+          ['延長・再契約','延長は次の契約者が決まっていない時に限り、経過月数×¥5,000の差額をお支払いいただくことで可能です。次の予約がなければ月¥55,000で再契約できます'],
+          ['途中解約','残り期間分、または解約月＋2か月分のうち安い方。解約が決まった場合は翌月から解約月まで月¥55,000'],
+          ['ご予約',{intro:'本人確認と契約賃料2か月分の前払いが必要です。', plans:[['通常契約','¥120,000'],['終了日確定契約','¥110,000']], outro:'キャンセル時は2か月分が違約金となります。'}],
+          ['初期費用',{plans:[['通常契約','¥60,000'],['終了日確定契約','¥55,000']], outro:'初月賃料のみです。'}],
+          ['状態', status || '募集開始前（開業時に募集開始予定）']
+        ],
+        note:NOTE_PLAN, cta:cta || reservationCta('pre')
+      };
+    }
+    function bikeDetail(title, position, narrow, status, cta){
+      return {
+        tag:'BIKE ― バイクガレージ', title:title,
+        lead:'独立区画で、奥の壁面の後面棚（Dセット）が標準装備のため、ヘルメットや用品の収納にも余裕があります。全区画ハイルーフ仕様で内高は約2.18mと高く、背の高いバイクにも対応します。倉庫利用や車両との併用も、同じ月額でご利用いただけます。',
+        plans:[['通常契約','¥20,000','/ 月'],['終了日確定契約','¥18,000','/ 月']], per:'フリーガレージ利用権付き',
+        rows:[
+          ['位置', position],
+          ['サイズ', narrow === 'all' ? '間口 約1.5m × 奥行 約3.1m（1号）／間口 約1.8m × 奥行 約3.1m（2〜8号）／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'
+                            : narrow ? '間口 約1.5m × 奥行 約3.1m（間口の狭い区画）／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'
+                            : '間口 約1.8m × 奥行 約3.1m／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'],
+          ['仕様','ハイルーフ仕様／豪雪・多雪対応タイプ'],
+          ['内装','落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）'],
+          ['設備','電源・エアー（コンプレッサー）配管'],
+          ['収納','後面棚（Dセット）標準装備（全8区画・側面棚はなし）'],
+          ['延長・再契約','延長は次の契約者が決まっていない時に限り、経過月数×¥2,000の差額をお支払いいただくことで可能です。次の予約がなければ月¥18,000で再契約できます'],
+          ['途中解約','残り期間分、または解約月＋2か月分のうち安い方。解約が決まった場合は翌月から解約月まで月¥18,000'],
+          ['ご予約',{intro:'本人確認と契約賃料2か月分の前払いが必要です。', plans:[['通常契約','¥40,000'],['終了日確定契約','¥36,000']], outro:'キャンセル時は2か月分が違約金となります。'}],
+          ['初期費用',{plans:[['通常契約','¥20,000'],['終了日確定契約','¥18,000']], outro:'初月賃料のみです。'}],
+          ['状態', status || '募集開始前（開業時に募集開始予定）']
+        ],
+        note:NOTE_PLAN, cta:cta || reservationCta('pre')
+      };
+    }
+
+    var DETAILS = {
+      'car-all': carDetail('レンタルガレージ（車）1〜4号', '車ガレージ1〜4号（共用フリーガレージは0号）', null, groupCta('car', 4)),
+      'bike-all': bikeDetail('バイクガレージ 1〜8号', 'バイクガレージ1〜8号（1号は間口の狭い区画）', 'all', null, groupCta('bike', 8)),
+      'unit-free-0': {
+        tag:'FREE GARAGE ― 共用 0号', title:'フリーガレージ（0号・共用）',
+        lead:'車・バイクどちらの契約者も24時間使える共用作業場です。寸法は賃貸の車ガレージ1〜4号と同一仕様で、広さではなく設備と共有利用が売りの区画です。単独での募集は行いません。',
+        yen:'月額に含む', per:'車は利用料込み／バイクは利用権付き',
+        rows:[
+          ['位置','車ガレージ1〜4号の隣'],
+          ['サイズ','開口 約3.3m × 奥行 約6.3m（本体幅 3.63m／賃貸区画と同一仕様）'],
+          ['利用時間','24時間（カードキー入室）'],
+          ['主な設備','QuickJack／高圧洗浄機／コンプレッサー／流し台（温水）／単相200V・100V電源／水道'],
+          ['その他','工具の貸出／ジャンプスターター／洗車用品の常備／Wi-Fi'],
+          ['内装','白い壁・天井（白塗装OSBの壁・白い天井）と黒い防滑エポキシ床・ハニカムLED照明（予定）'],
+          ['状態','開業準備中']
+        ],
+        note:NOTE_PLAN, cta:CTA_FREE
+      },
+
+      /* フリーガレージの設備 */
+      'equip-quickjack':{tag:'フリーガレージの設備', title:'QuickJack（ポータブルカーリフト）',
+        lead:'車体を持ち上げて、タイヤ交換や下回りの点検ができるポータブルリフトです。フリーガレージの奥の壁際に集約して置く計画です。',
+        rows:[['主な用途','タイヤ交換・下回り点検'],['使い方の目安','大きな車はシャッターから鼻先を出す停め方で、車両後方に広い作業スペースが取れます'],['ご注意','昇降設備ですので、取扱方法を守って慎重にご利用ください。設備の利用に伴うケガ・車両の損傷は契約者ご自身の責任となります']],
+        note:'外したタイヤは高圧洗浄機や水道で洗浄してから、自分のガレージにそのまま保管して退出できます。', cta:CTA_FREE},
+      'equip-washer':{tag:'フリーガレージの設備', title:'高圧洗浄機',
+        lead:'フリーガレージ内での洗車やタイヤ洗浄に使えます。下回りの塩カル落としにも便利です。',
+        rows:[['主な用途','洗車・タイヤ洗浄・下回りの塩カル落とし'],['場所','水道設備のあるフリーガレージ（0号）内'],['排水','床は出口側へ緩やかに傾斜し、出口の横断排水から油水分離槽を経由します']],
+        note:'洗車用品（シャンプー等）もフリーガレージに常備します。', cta:CTA_FREE},
+      'equip-compressor':{tag:'フリーガレージの設備', title:'コンプレッサー',
+        lead:'フリーガレージに本体を置き、各賃貸区画へもエアー配管を通します。自分の区画でもエアーが使えるのが、オルタナガレージの特長です。',
+        rows:[['設置場所','フリーガレージの奥の壁際'],['配管先','車1〜4号・バイク1〜8号の各区画へエアー配管'],['主な用途','エアーを使った軽整備・清掃など']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-sink':{tag:'フリーガレージの設備', title:'流し台（温水付き）',
+        lead:'LPガス小型給湯器で温水が使える流し台です。手洗いや部品洗浄にどうぞ。',
+        rows:[['場所','フリーガレージ奥の壁際'],['温水','LPガス小型給湯器で給湯'],['主な用途','手洗い・部品洗浄']],
+        note:'フリーガレージをどなたかが使用中に水道のみを使いたいときは、一言お声がけのうえ、開き戸の方から入ってご利用ください。', cta:CTA_FREE},
+      'equip-power':{tag:'フリーガレージの設備', title:'単相200V・100V電源',
+        lead:'フリーガレージには単相200Vと100Vの電源を備え、電動工具などの利用に対応します（200Vは単相です）。',
+        rows:[['フリーガレージ','単相200V・100V電源'],['車ガレージ','100V電源（単相200Vはオプション対応予定・別途見積）'],['バイクガレージ','電源あり']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-water':{tag:'フリーガレージの設備', title:'水道設備',
+        lead:'フリーガレージには水道設備を備え、洗車や流し台の利用ができます。',
+        rows:[['場所','フリーガレージ（0号）'],['主な用途','洗車・流し台の利用'],['個別区画での水使用','禁止はしませんが、水濡れ・汚損等のトラブルは保証いたしかねます']],
+        note:'洗車から片付けまで、フリーガレージでまとめて行えます。', cta:CTA_FREE},
+      'equip-shutter':{tag:'フリーガレージの設備', title:'電動シャッター＋開き戸',
+        lead:'フリーガレージは電動シャッターと開き戸を備え、大きな荷物の搬入もスムーズです。',
+        rows:[['入室','カードキー（契約者のみ・入退室の履歴が記録されます）'],['開き戸の使いどころ','使用中の方へお声がけして水道のみ使うときなど、シャッターを開けずに出入りできます']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-floor':{tag:'フリーガレージの設備', title:'黒い防滑エポキシ床＋出口の横断排水',
+        lead:'フリーガレージの床は滑りにくい黒い防滑エポキシ仕上げで、出口側へ緩やかに傾斜しています。白い壁・天井とのコントラストで、作業場全体は明るく保ちます。',
+        rows:[['床','黒い防滑エポキシ床（壁・天井は白ベース）'],['排水','出口の横断排水から、油水分離槽を経由して排水'],['傾斜','床は出口側へ緩やかに傾斜し、水はけを確保します']],
+        note:'雨や雪の日でも、屋内のフリーガレージなら天候を気にせず作業できます。', cta:CTA_FREE},
+      'equip-light':{tag:'フリーガレージの設備', title:'ハニカムLED照明＋白ベースの内装',
+        lead:'天井一面の明るいハニカムLED照明で、細かな作業も見やすくします。壁と天井も白ベースにし、明るい共用作業場にする計画です。',
+        rows:[['照明','ハニカム（六角形）LED照明で天井一面を明るく'],['壁・天井','白塗装OSBの壁・白い天井（白ベースの内装）'],['賃貸区画の照明','落ち着いた黒の内装で、ダクトレールのスポットライトが映える空間を予定']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-tools':{tag:'フリーガレージの設備', title:'工具の貸出',
+        lead:'基本工具をフリーガレージに常備し、契約者は貸出を受けられます。',
+        rows:[['対象','車・バイク・倉庫利用の全契約者'],['お願い','利用後は元の位置へ戻してください。破損・不具合を見つけたら速やかにご連絡ください']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-jump':{tag:'フリーガレージの設備', title:'ジャンプスターター',
+        lead:'バッテリー上がりの際の始動補助に使えるジャンプスターターを常備します。',
+        rows:[['主な用途','バッテリー上がり時のエンジン始動補助'],['お願い','利用後は元の位置へ戻してください']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-supplies':{tag:'フリーガレージの設備', title:'洗車用品の常備',
+        lead:'シャンプー等の洗車用品をフリーガレージに備え付けます。高圧洗浄機と合わせて、手ぶらに近い形で洗車できます。',
+        rows:[['場所','フリーガレージ内'],['お願い','利用後は元の位置へ戻してください']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'equip-wifi':{tag:'フリーガレージの設備', title:'Wi-Fi',
+        lead:'フリーガレージではWi-Fiが使えます。作業中の調べものや動画視聴にもどうぞ。',
+        rows:[['場所','フリーガレージ'],['主な用途','整備手順の調べもの・動画視聴など']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+
+      /* 設備と安心への取り組み */
+      'feat-alsok':{tag:'設備と安心', title:'防犯カメラ・警備（ALSOK）',
+        lead:'ALSOKのカメラ・警備体制を導入予定です。夜間照明とカードキーによる入室管理と合わせて、無人運営でも安心を高めます。',
+        rows:[['警備','ALSOKのカメラ・警備体制（導入予定）'],['入室管理','フリーガレージはカードキー方式で、入退室の履歴が記録されます'],['映像の扱い','防犯・事故対応の目的でのみ使用し、法令に基づく場合を除き第三者へ提供しません']],
+        note:NOTE_PLAN, cta:CTA_CONTACT},
+      'feat-initial':{tag:'設備と安心', title:'初期費用は、初月賃料のみ',
+        lead:'敷金・礼金・更新料・仲介手数料・事務手数料はなし。始める時の負担を抑え、その分を愛車に回せます。',
+        yen:'初月賃料のみ', per:'追加の初期費用なし',
+        rows:[['車・通常契約の例','¥60,000（初月賃料のみ）'],['車・終了日確定契約の例','¥55,000（初月賃料のみ）'],['バイク・通常契約の例','¥20,000（初月賃料のみ）'],['バイク・終了日確定契約の例','¥18,000（初月賃料のみ）'],['いただかないもの','敷金・礼金・更新料・仲介手数料・事務手数料']],
+        note:NOTE_PLAN, cta:CTA_PRICE},
+      'feat-snow':{tag:'設備と安心', title:'多雪仕様とドライな室内',
+        lead:'車ガレージは積雪100cm対応の多雪型。全棟に換気対策を施し、湿気をためないため、錆や結露を抑えて乾いた状態で保管・作業できます。',
+        rows:[['車ガレージ','多雪型（積雪100cm対応）／換気ファン用パネル付き'],['バイクガレージ','ハイルーフ仕様／豪雪・多雪対応タイプ'],['洗車設備','フリーガレージに水道・洗車設備を完備']],
+        note:NOTE_PLAN, cta:CTA_CONTACT},
+      'feat-yard':{tag:'設備と安心', title:'区画された敷地と広いヤード',
+        lead:'約100坪の敷地に車棟（1〜4号＋フリーガレージ）とバイク棟（1〜8号）を配置。車棟の前には約7.8mのヤードを確保します。',
+        rows:[['入口','西側の道路からのみ（国道から直接は入れません）'],['ヤード','約7.8m ― 車両の出入りと転回のためのスペースです'],['ご注意','ヤードでの洗車・整備等の作業は基本的に禁止です。作業はフリーガレージ内でお願いします']],
+        note:NOTE_PLAN, cta:[{label:'配置図を見る', href:'#layout', primary:true}, {label:'お問い合わせ', href:'#contact'}]},
+      'feat-snowremoval':{tag:'設備と安心', title:'冬季の除雪について',
+        lead:'除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。',
+        rows:[['建物','積雪100cm対応の多雪仕様'],['除雪体制','検討中 ― 開業までに決定してご案内します'],['大雪・吹雪の際','出入りに時間をいただく場合があります。各区画シャッター前の雪寄せにご協力をお願いすることがあります']],
+        note:NOTE_PLAN, cta:CTA_CONTACT},
+      'feat-cardkey':{tag:'設備と安心', title:'カードキーで入室管理',
+        lead:'フリーガレージは契約者だけが入れるカードキー方式。利用履歴が残る安心の仕組みです。',
+        rows:[['鍵のお渡し','原則はスマートキーボックスでの無人受け渡し（ワンタイム暗証番号をメールで通知）。対面でのお渡しも可能です'],['本人確認','ご契約時に申込者全員へ行います'],['紛失時','カードキーは無効化して再発行できます']],
+        note:'暗証番号・鍵・カードキーは契約者ご本人のみが使用し、第三者への貸与・譲渡・複製はできません。', cta:CTA_PRICE},
+
+      /* 料金 */
+      'price-car':{tag:'料金プラン', title:'車ガレージ 1〜4号',
+        lead:'フリーガレージの利用料を含んだ月額です。車両保管・倉庫利用・併用のいずれの用途でも同額です。',
+        plans:[['通常契約','¥60,000','/ 月'],['終了日確定契約','¥55,000','/ 月']], per:'フリーガレージ利用料込み',
+        rows:[['区画','開口 約3.3m × 奥行 約6.3m（本体幅 3.63m／フリーガレージと同一仕様）'],['設備','100V電源・エアー配管'],['延長・再契約','延長は次の契約者が決まっていない時に限り、経過月数×¥5,000の差額をお支払いいただくことで可能です。次の予約がなければ月¥55,000で再契約できます'],['途中解約','残り期間分、または解約月＋2か月分のうち安い方。解約が決まった場合は翌月から解約月まで月¥55,000'],['ご予約',{intro:'本人確認と契約賃料2か月分の前払いが必要です。', plans:[['通常契約','¥120,000'],['終了日確定契約','¥110,000']], outro:'キャンセル時は2か月分が違約金となります。'}],['初期費用',{plans:[['通常契約','¥60,000'],['終了日確定契約','¥55,000']], outro:'初月賃料のみです。'}],['お支払い','口座振替・クレジットカード（現金は取り扱いません）']],
+        note:NOTE_PLAN, cta:CTA_PRICE},
+      'price-bike':{tag:'料金プラン', title:'バイクガレージ 1〜8号',
+        lead:'フリーガレージの利用権が付いた月額です。間口の狭い1号も含め、全8区画同額です。車両保管・倉庫利用・併用のいずれの用途でも同額です。',
+        plans:[['通常契約','¥20,000','/ 月'],['終了日確定契約','¥18,000','/ 月']], per:'フリーガレージ利用権付き',
+        rows:[['区画','間口 約1.5m（1号）・約1.8m（2〜8号）× 奥行 約3.1m／内高 約2.18m（ハイルーフ仕様）'],['設備','後面棚（Dセット）標準装備（全8区画・側面棚はなし）／電源・エアー配管'],['延長・再契約','延長は次の契約者が決まっていない時に限り、経過月数×¥2,000の差額をお支払いいただくことで可能です。次の予約がなければ月¥18,000で再契約できます'],['途中解約','残り期間分、または解約月＋2か月分のうち安い方。解約が決まった場合は翌月から解約月まで月¥18,000'],['ご予約',{intro:'本人確認と契約賃料2か月分の前払いが必要です。', plans:[['通常契約','¥40,000'],['終了日確定契約','¥36,000']], outro:'キャンセル時は2か月分が違約金となります。'}],['初期費用',{plans:[['通常契約','¥20,000'],['終了日確定契約','¥18,000']], outro:'初月賃料のみです。'}],['お支払い','口座振替・クレジットカード（現金は取り扱いません）']],
+        note:NOTE_PLAN, cta:CTA_PRICE},
+      'price-free':{tag:'料金プラン', title:'フリーガレージ 0号（共用）',
+        lead:'単独での募集は行わず、全契約者が24時間使える共用設備です。車ガレージは月額に利用料が含まれ、バイク契約者にも利用権が付きます。',
+        yen:'月額に含む', per:'追加料金なし',
+        rows:[['利用時間','24時間（カードキー入室）'],['主な設備','QuickJack／高圧洗浄機／コンプレッサー／流し台（温水）／単相200V・100V電源'],['その他','工具貸出／ジャンプスターター／洗車用品／Wi-Fi']],
+        note:NOTE_PLAN, cta:CTA_FREE},
+      'price-initial':{tag:'料金プラン', title:'初期費用',
+        lead:'契約時のお支払いは、初月賃料のみです。',
+        yen:'初月賃料のみ', per:'追加の初期費用なし',
+        rows:[['車・通常契約の例','¥60,000（初月賃料のみ）'],['車・終了日確定契約の例','¥55,000（初月賃料のみ）'],['バイク・通常契約の例','¥20,000（初月賃料のみ）'],['バイク・終了日確定契約の例','¥18,000（初月賃料のみ）'],['いただかないもの','敷金・礼金・更新料・仲介手数料・事務手数料']],
+        note:NOTE_PLAN, cta:CTA_PRICE},
+      'price-option':{tag:'料金プラン', title:'オプション',
+        lead:'車ガレージへの単相200V電源の追加などを、オプションとしてご用意する予定です。',
+        yen:'別途見積', per:'内容により異なります',
+        rows:[['オプションの例','車ガレージへの単相200V電源追加'],['詳細','正式募集時にご案内します']],
+        note:NOTE_PLAN, cta:CTA_PRICE}
+    };
+
+    var n;
+    for(n = 1; n <= 4; n++){
+      DETAILS['unit-car-' + n] = carDetail('車ガレージ ' + n + '号', '車ガレージ' + n + '号（共用フリーガレージは0号）', statusText('car-' + n), unitCta('car-' + n));
+    }
+    for(n = 1; n <= 8; n++){
+      DETAILS['unit-bike-' + n] = bikeDetail('バイクガレージ ' + n + '号',
+        n === 1 ? 'バイクガレージ1号（間口の狭い区画）' : 'バイクガレージ' + n + '号', n === 1, statusText('bike-' + n), unitCta('bike-' + n));
+    }
+
+    /* 契約名の下に値段を置く縦積みブロック（通常契約／終了日確定契約） */
+    function planBlocks(plans){
+      var wrap = document.createElement('div');
+      wrap.className = 'plan-prices';
+      (plans || []).forEach(function(p){
+        var box = document.createElement('div');
+        box.className = 'plan-price';
+        var name = document.createElement('span');
+        name.className = 'plan-name'; name.textContent = p[0];
+        var amount = document.createElement('span');
+        amount.className = 'plan-amount'; amount.textContent = p[1];
+        if(p[2]){
+          var unit = document.createElement('span');
+          unit.className = 'plan-unit'; unit.textContent = p[2];
+          amount.appendChild(unit);
+        }
+        box.appendChild(name); box.appendChild(amount);
+        wrap.appendChild(box);
+      });
+      return wrap;
+    }
+    function render(d){
+      elTag.textContent = d.tag || '';
+      elTitle.textContent = d.title || '';
+      elLead.textContent = d.lead || '';
+      elLead.hidden = !d.lead;
+      elPlans.textContent = '';
+      if(d.plans && d.plans.length){
+        var blocks = planBlocks(d.plans);
+        while(blocks.firstChild){ elPlans.appendChild(blocks.firstChild); }
+        elPlans.hidden = false;
+        elYen.textContent = ''; elYen.hidden = true;
+        elPer.textContent = d.per || ''; elPer.hidden = !d.per;
+        elPer.className = 'per plan-note';
+        elPrice.hidden = false;
+      } else if(d.yen){
+        elPlans.hidden = true;
+        elYen.textContent = d.yen; elYen.hidden = false;
+        elPer.textContent = d.per || ''; elPer.hidden = !d.per;
+        elPer.className = 'per';
+        elPrice.hidden = false;
+      } else {
+        elPlans.hidden = true;
+        elYen.textContent = ''; elPer.textContent = ''; elPrice.hidden = true;
+      }
+      elSpec.textContent = '';
+      (d.rows || []).forEach(function(r){
+        var tr = document.createElement('tr');
+        var th = document.createElement('th'); th.textContent = r[0];
+        var td = document.createElement('td');
+        if(r[1] && typeof r[1] === 'object'){
+          if(r[1].intro){
+            var intro = document.createElement('div');
+            intro.textContent = r[1].intro;
+            td.appendChild(intro);
+          }
+          if(r[1].plans && r[1].plans.length){ td.appendChild(planBlocks(r[1].plans)); }
+          if(r[1].outro){
+            var outro = document.createElement('div');
+            outro.textContent = r[1].outro;
+            td.appendChild(outro);
+          }
+        } else {
+          td.textContent = r[1];
+        }
+        tr.appendChild(th); tr.appendChild(td); elSpec.appendChild(tr);
+      });
+      elSpec.hidden = !(d.rows && d.rows.length);
+      elNote.textContent = d.note || '';
+      elNote.hidden = !d.note;
+      elCta.textContent = '';
+      (d.cta || []).forEach(function(c){
+        if(c.disabled){
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'btn btn-line';
+          b.textContent = c.label;
+          b.disabled = true;
+          b.setAttribute('aria-disabled', 'true');
+          elCta.appendChild(b);
+          return;
+        }
+        var a = document.createElement('a');
+        a.className = 'btn ' + (c.primary ? 'btn-accent' : 'btn-line');
+        a.href = c.href; a.textContent = c.label;
+        a.addEventListener('click', function(){ closeDialog(); });
+        elCta.appendChild(a);
+      });
+      elCta.hidden = !(d.cta && d.cta.length);
+    }
+    function openDialog(d){
+      render(d);
+      if(typeof dlg.showModal === 'function'){ if(!dlg.open){ dlg.showModal(); } }
+      else { dlg.setAttribute('open', ''); }
+      var body = dlg.querySelector('.detail-body');
+      if(body){ body.scrollTop = 0; }
+      closeBtn.focus();
+    }
+    function closeDialog(){
+      if(dlg.open && typeof dlg.close === 'function'){ dlg.close(); }
+      else { dlg.removeAttribute('open'); }
+    }
+    closeBtn.addEventListener('click', closeDialog);
+    /* 背景（ダイアログの外側）をクリック／タップしたら閉じる */
+    dlg.addEventListener('click', function(e){ if(e.target === dlg){ closeDialog(); } });
+
+    function bind(el, getDetail){
+      el.addEventListener('click', function(e){
+        if(e.target.closest && e.target.closest('a')){ return; }
+        var d = getDetail();
+        if(d){ openDialog(d); }
+      });
+      el.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){
+          if(e.target !== el){ return; }
+          e.preventDefault();
+          var d = getDetail();
+          if(d){ openDialog(d); }
+        }
+      });
+    }
+
+    var triggers = document.querySelectorAll('[data-detail]');
+    for(var i = 0; i < triggers.length; i++){
+      (function(el){
+        bind(el, function(){ return DETAILS[el.getAttribute('data-detail')]; });
+      })(triggers[i]);
+    }
+
+    /* フリーガレージ設備一覧：「設備一覧」ボタンで一覧を開閉する（最初は閉じた状態） */
+    var equipToggle = document.getElementById('equip-toggle');
+    var equipList = document.getElementById('equip-list');
+    if(equipToggle && equipList){
+      equipToggle.addEventListener('click', function(){
+        var open = equipList.hidden;
+        equipList.hidden = !open;
+        equipToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+
+    /* 利用規約：各条文の見出し横に「要約」ボタンを付け、要約をダイアログで開く */
+    var articles = document.querySelectorAll('.terms-doc article');
+    for(var j = 0; j < articles.length; j++){
+      (function(article){
+        var h3 = article.querySelector('h3');
+        var summary = article.getAttribute('data-summary');
+        if(!h3 || !summary){ return; }
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'sum-btn';
+        btn.textContent = '要約 ›';
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.setAttribute('aria-label', h3.textContent.trim() + 'の要約を開く');
+        h3.appendChild(btn);
+        btn.addEventListener('click', function(){
+          var title = h3.cloneNode(true);
+          var b = title.querySelector('.sum-btn');
+          if(b){ b.remove(); }
+          openDialog({
+            tag:'利用規約 ― 要約',
+            title:title.textContent.replace(/\s+/g, ' ').trim().replace(/^(第\d+条)/, '$1 '),
+            lead:summary,
+            rows:[],
+            note:'これは要約です。正式な取り決めは、この条文の全文と、ご契約時に締結する契約書の内容となります。全文はこのページの条文でご確認ください。',
+            cta:[{label:'条文の全文へ戻る', href:'#' + article.id, primary:true}]
+          });
+        });
+      })(articles[j]);
+    }
+  })();
+</script>
+</body>
+</html>
