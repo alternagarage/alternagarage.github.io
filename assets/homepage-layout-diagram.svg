@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="sans-serif">
+<rect width="1200" height="900" fill="#f7f7f3"/>
+<rect x="30" y="30" width="976" height="56" rx="16" fill="#2a2e35" stroke="#2a2e35" stroke-width="3"/>
+<text x="518.0" y="58" font-size="30" font-weight="700" fill="#f4f2ec" text-anchor="middle" dominant-baseline="central">国道（北側）</text>
+<text x="1095.0" y="58" font-size="30" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">バイク棟</text>
+<rect x="30" y="94" width="976" height="36" rx="10" fill="#e8e8e0" stroke="#d9d9d2" stroke-width="2"/>
+<text x="518.0" y="112" font-size="24" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">歩道</text>
+<rect x="30.0" y="144" width="158.4" height="210" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="109.2" y="219" font-size="44" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">1号</text>
+<text x="109.2" y="289" font-size="26" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">車</text>
+<rect x="198.4" y="144" width="158.4" height="210" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="277.6" y="219" font-size="44" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">2号</text>
+<text x="277.6" y="289" font-size="26" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">車</text>
+<rect x="366.8" y="144" width="158.4" height="210" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="446.0" y="219" font-size="44" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">3号</text>
+<text x="446.0" y="289" font-size="26" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">車</text>
+<rect x="535.2" y="144" width="158.4" height="210" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="614.4000000000001" y="219" font-size="44" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">4号</text>
+<text x="614.4000000000001" y="289" font-size="26" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">車</text>
+<rect x="703.6" y="144" width="158.4" height="210" rx="16" fill="#f3ecd9" stroke="#b08d4f" stroke-width="3"/>
+<text x="782.8000000000001" y="219" font-size="44" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">0号</text>
+<text x="782.8000000000001" y="274" font-size="26" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">フリー</text>
+<text x="782.8000000000001" y="312" font-size="20" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">ガレージ（共用）</text>
+<rect x="30" y="368" width="832" height="502" rx="16" fill="#f7f7f3" stroke="#d9d9d2" stroke-width="3"/>
+<text x="446.0" y="523" font-size="36" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">入口：西側の道路</text>
+<text x="446.0" y="598" font-size="30" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="central">ヤード（出入り・転回専用）</text>
+<rect x="876" y="144" width="130" height="726" rx="16" fill="#f7f7f3" stroke="#d9d9d2" stroke-width="3"/>
+<text x="941.0" y="214" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">転</text>
+<text x="941.0" y="258" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">回</text>
+<text x="941.0" y="302" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">ス</text>
+<text x="941.0" y="346" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">ペ</text>
+<text x="941.0" y="390" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">ー</text>
+<text x="941.0" y="434" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">ス</text>
+<text x="941.0" y="478" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">・</text>
+<text x="941.0" y="522" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">バ</text>
+<text x="941.0" y="566" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">イ</text>
+<text x="941.0" y="610" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">ク</text>
+<text x="941.0" y="654" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">通</text>
+<text x="941.0" y="698" font-size="32" font-weight="700" fill="#454a28" text-anchor="middle" dominant-baseline="central">路</text>
+<rect x="1020" y="144.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="185.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">1号</text>
+<rect x="1020" y="236.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="277.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">2号</text>
+<rect x="1020" y="328.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="369.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">3号</text>
+<rect x="1020" y="420.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="461.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">4号</text>
+<rect x="1020" y="512.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="553.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">5号</text>
+<rect x="1020" y="604.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="645.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">6号</text>
+<rect x="1020" y="696.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="737.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">7号</text>
+<rect x="1020" y="788.0" width="150" height="82.0" rx="16" fill="#ffffff" stroke="#5a5e38" stroke-width="3"/>
+<text x="1095.0" y="829.0" font-size="36" font-weight="700" fill="#191c20" text-anchor="middle" dominant-baseline="central">8号</text>
+</svg>
