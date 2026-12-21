@@ -1199,6 +1199,8 @@
     #member .member-detail>div{grid-template-columns:104px 1fr;gap:4px 14px;padding:12px 2px}
     #member .member-detail dd{font-size:.94rem}
   }
+  /* 複数区画の契約は区画ごとに分けて表示する（色・枠は既存のまま） */
+  #member .member-contract + .member-contract{margin-top:32px}
   /* 予約の開始時刻：時計のダイヤルではなく「時」と「分」を選ぶ */
   #member .reserve-time{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   #member .reserve-summary{margin:2px 0 16px;color:#efe3c2;font-weight:800;font-size:1rem}
@@ -1335,6 +1337,261 @@
     #waitlist .btn-accent{background:#7d8152}
     #waitlist .btn-accent:hover{background:#8b8f58}
     #waitlist .cform-note{color:#e6e8d4}
+  }
+
+  /* 全ページの色調をトップページの銀・クールグレーに統一：
+     会員ページと空室待ち予約ページのオリーブ地＋淡い金も、トップと同じ銀系にする。
+     リンク・申込ボタンの青は分かりやすさのためそのまま残す。 */
+  #member,#waitlist{
+    --olive:#3d454f;--olive-2:#5a636e;
+    --gold:#9aa3ad;--gold-soft:#e9ecef;
+    --accent:#aeb6c0;--accent-ink:#d3d8de;--accent-soft:rgba(211,216,222,.14);
+    --ink:#f2f3f4;--ink-2:#d8dde3;--muted:#c9ced4;--line:rgba(255,255,255,.25);
+    --bg:#454d57;--bg-2:#454d57;--surface:transparent;--surface-2:transparent;
+    --silver:#d3d8de;--silver-2:#d8dde3;--silver-line:rgba(211,216,222,.5);
+    background:#454d57;color:#f2f3f4;box-shadow:inset 0 2px 0 #aeb6c0;
+  }
+  #member .sec-head .no,#waitlist .sec-head .no{color:var(--silver)}
+  #member .sec-head h2,#waitlist .sec-head h2{color:#ffffff}
+  #waitlist .sec-head h2::after{background:#9aa3ad}
+  #member .sec-head p,#waitlist .sec-head p{color:var(--silver-2)}
+  #waitlist .sec-head p strong{color:#ffffff}
+  #member .page-back,#waitlist .page-back{background:transparent;color:#f2f3f4;border-color:rgba(242,243,244,.45)}
+  #member .page-back:hover,#waitlist .page-back:hover{background:rgba(255,255,255,.08);border-color:var(--silver)}
+  #member .member-guide{background:transparent;border-bottom:1px solid rgba(255,255,255,.25);color:#eef0f2}
+  #member .member-guide b{color:#ffffff}
+  #member .pre-notice,#waitlist .pre-notice{background:transparent;border-bottom:1px solid var(--silver-line);color:#e3e7ec}
+  #member .pre-notice b,#waitlist .pre-notice b{color:#ffffff}
+  #member .contact,#waitlist .contact{background:transparent;color:#f2f3f4}
+  #member .cform,#waitlist .cform{background:transparent;border:0;box-shadow:none}
+  #member .cform label,#waitlist .cform label{color:#ffffff}
+  #member .cform .req,#waitlist .cform .req{background:transparent;color:var(--silver)}
+  #member .cform input,#member .cform select,#member .cform textarea,
+  #waitlist .cform input,#waitlist .cform select,#waitlist .cform textarea{background:#f4f5f6;color:#191c20;border-color:#c3c9d1}
+  #member .cform input:focus,#member .cform select:focus,#member .cform textarea:focus,
+  #waitlist .cform input:focus,#waitlist .cform select:focus,#waitlist .cform textarea:focus{outline-color:#8d959f;border-color:#8d959f}
+  #member .cform input[readonly]{color:#39414a}
+  #member .contact .cform-note,#waitlist .cform-note{color:var(--silver-2)}
+  #member .btn-accent,#waitlist .btn-accent{background:var(--silver);color:#26292e;box-shadow:none}
+  #member .btn-accent:hover,#waitlist .btn-accent:hover{background:#e8ebee;color:#26292e}
+  #member .terms-foot-nav .btn-dark,#waitlist .terms-foot-nav .btn-dark{background:#f2f3f4;color:#39414a}
+  #member .terms-foot-nav .btn-dark:hover,#waitlist .terms-foot-nav .btn-dark:hover{background:var(--silver);color:#39414a}
+  #member .terms-foot-nav .btn-line,#waitlist .terms-foot-nav .btn-line{background:transparent;color:#f2f3f4;border-color:rgba(242,243,244,.45)}
+  #member .terms-foot-nav .btn-line:hover,#waitlist .terms-foot-nav .btn-line:hover{background:rgba(255,255,255,.08);border-color:var(--silver)}
+  /* 会員ページ：区画・契約明細・予約状況 */
+  #member .member-block>h3{color:#ffffff}
+  #member .member-block>h3::after{background:#9aa3ad}
+  #member .member-block-lead{color:var(--silver-2)}
+  #member .member-unit-group>h4{color:#ffffff}
+  #member .member-unit-group>h4 span{color:#c9ced4}
+  #member .member-unit{border-bottom-color:rgba(255,255,255,.22)}
+  #member .member-unit b{color:#ffffff}
+  #member .member-unit-status{color:var(--silver-2)}
+  #member .member-unit-free{border-bottom-color:var(--silver-line)}
+  #member .member-unit-free .member-unit-status{color:#e3e7ec}
+  #member .member-own{border-top-color:var(--silver-line);border-bottom-color:rgba(255,255,255,.25)}
+  #member .member-own-name b{color:#ffffff}
+  #member .member-own-sample{color:var(--silver)}
+  #member .member-own-status{color:#e3e7ec}
+  #member .member-own-note{color:#c9ced4}
+  #member .member-detail>div{border-bottom-color:rgba(255,255,255,.18)}
+  #member .member-detail dt{color:#c9ced4}
+  #member .member-detail dd{color:#f2f3f4}
+  #member .member-detail dd b{color:#ffffff}
+  #member .member-detail dd small{color:#c9ced4}
+  #member .member-detail .is-end{border-bottom-color:var(--silver-line)}
+  #member .member-detail .is-end dt{color:var(--silver)}
+  #member .member-detail .is-end dd b{color:#e3e7ec}
+  #member .reserve-summary{color:#e3e7ec}
+  #member .reserve-summary span{color:#c9ced4}
+  #member .reserve-overlap{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+  #member .reserve-allowance{color:#e3e7ec}
+  #member .reserve-allowance.is-full{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+  #member .today-head h3{color:#ffffff}
+  #member .today-head h3::after{background:#9aa3ad}
+  #member .today-date{color:#e3e7ec}
+  #member .today-sample{color:var(--silver)}
+  #member .today-legend{color:var(--silver-2)}
+  #member .today-legend i.sw-booked{background:var(--silver)}
+  /* 自分の予約の緑＋白い縁取りは、色だけでなく明度と形でも見分けるためそのまま残す */
+  #member .today-start{color:#e3e7ec}
+  #member .today-start::after{background:var(--silver)}
+  #member .today-divider{background:rgba(30,34,40,.45)}
+  #member .today-divider.is-major{background:rgba(30,34,40,.75)}
+  #member .today-booked{background:var(--silver)}
+  #member .today-now i{background:#e8ebf0;color:#26292e}
+  #member .today-hours{color:var(--silver-2)}
+  #member .today-list li{border-bottom-color:rgba(255,255,255,.18);color:#f2f3f4}
+  #member .today-list li b{color:#ffffff}
+  #member .today-list .today-state{color:var(--silver-2)}
+  #member .today-list li.is-overlap{border-bottom-color:var(--silver)}
+  #member .today-list li.is-overlap b,#member .today-list li.is-overlap .today-state{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+  #member .member-msg{color:#e3e7ec}
+  #member .member-msg.is-error{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+  #member .my-item{border-bottom-color:rgba(255,255,255,.18)}
+  #member .my-item.is-using{border-bottom-color:var(--silver-line)}
+  #member .my-when{color:#ffffff}
+  #member .my-when small{color:#c9ced4}
+  #member .my-state{color:var(--silver-2)}
+  #member .my-item.is-using .my-state{color:#e3e7ec}
+  #member .my-empty{border-bottom-color:rgba(255,255,255,.18);color:var(--silver-2)}
+  #member .btn-finish{background:linear-gradient(135deg,#e8ebee,#aeb6c0);color:#26292e}
+  #member .btn-finish:hover{background:linear-gradient(135deg,#f2f3f4,#c3c9d1)}
+  #member .btn-finish small{color:#454b53}
+  #member .btn-cancel{border-color:rgba(242,243,244,.5);color:#f2f3f4}
+  #member .btn-cancel:hover{border-color:var(--silver);background:rgba(255,255,255,.08)}
+  #member .my-confirm{border-color:var(--silver-line);background:rgba(255,255,255,.06)}
+  #member .my-confirm p{color:#f2f3f4}
+  #member .btn-cancel-yes{background:linear-gradient(135deg,#e8ebee,#aeb6c0);color:#26292e}
+  #member .btn-cancel-yes:hover{background:linear-gradient(135deg,#f2f3f4,#c3c9d1)}
+  #member .btn-cancel-no{border-color:rgba(242,243,244,.5);color:#f2f3f4}
+  #member .btn-cancel-no:hover{border-color:var(--silver);background:rgba(255,255,255,.08)}
+  #member .reserve-how li{border-bottom-color:rgba(255,255,255,.18);color:var(--silver-2)}
+  /* 空室待ち予約ページ：流れ・金額・注意事項 */
+  #waitlist .step{background:transparent;border-top-color:rgba(255,255,255,.25);box-shadow:none}
+  #waitlist .step .n{color:var(--silver)}
+  #waitlist .step h3{color:#ffffff}
+  #waitlist .step p{color:var(--silver-2)}
+  #waitlist .waitlist-form-head h3,#waitlist .waitlist-notes h3,#waitlist .waitlist-amounts h3{color:#ffffff}
+  #waitlist .waitlist-form-head p{color:var(--silver-2)}
+  #waitlist .waitlist-notes{color:var(--silver-2)}
+  #waitlist .waitlist-notes b{color:#ffffff}
+  #waitlist .waitlist-amounts{border-top-color:var(--silver-line)}
+  #waitlist .waitlist-amounts dl div{border-bottom-color:rgba(255,255,255,.22)}
+  #waitlist .waitlist-amounts dt{color:var(--silver-2)}
+  #waitlist .waitlist-amounts dd{color:#e3e7ec}
+  @media (prefers-color-scheme: dark){
+    #member,#waitlist{background:#2b3038;--bg:#2b3038;--bg-2:#2b3038}
+    #member .cform,#waitlist .cform{background:transparent;border:0;box-shadow:none}
+    #member .cform label,#waitlist .cform label{color:#ffffff}
+    #member .cform .req,#waitlist .cform .req{background:transparent;color:var(--silver)}
+    #member .cform input,#member .cform select,#member .cform textarea,
+    #waitlist .cform input,#waitlist .cform select,#waitlist .cform textarea{background:#2f343c;color:#eceef0;border-color:#4c545f}
+    #member .cform input:focus,#member .cform select:focus,#member .cform textarea:focus,
+    #waitlist .cform input:focus,#waitlist .cform select:focus,#waitlist .cform textarea:focus{outline-color:#aeb6c0;border-color:#aeb6c0}
+    #member .cform input[readonly]{color:#eceef0}
+    #member .btn-accent,#waitlist .btn-accent{background:var(--silver);color:#26292e}
+    #member .btn-accent:hover,#waitlist .btn-accent:hover{background:#e8ebee;color:#26292e}
+    #member .contact .cform-note,#waitlist .cform-note{color:var(--silver-2)}
+  }
+
+  /* サンプル装飾（シンプル）：銀・クールグレーのまま、見出し下の細い銀ライン、
+     カードの控えめな影と角の丸み、ボタンの軽い立体感だけを足す。
+     枠は増やしすぎず（空き状況・FAQなどは細い区切り線のまま）、
+     光沢の強いグラデーションや点滅・大きな動きは使わない。 */
+  header.site{box-shadow:0 6px 18px rgba(38,42,48,.05)}
+
+  /* 見出し：下に細い銀のライン（端は薄く消える） */
+  .sec-head h2::after,#waitlist .sec-head h2::after,#member .member-block>h3::after,#member .today-head h3::after{
+    width:56px;height:2px;border-radius:99px;
+    background:linear-gradient(90deg,#8d959f,rgba(174,182,192,.25));
+  }
+  .concept-grid h3::after,.fee-title::after{
+    content:"";display:block;width:40px;height:2px;border-radius:99px;margin-top:10px;
+    background:linear-gradient(90deg,#8d959f,rgba(174,182,192,.25));
+  }
+
+  /* カード：面・角の丸み・控えめな影 */
+  .g-card,.feat,.step,.apply-card,.terms-entry{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 6px 18px rgba(38,42,48,.06);
+  }
+  .g-card{overflow:hidden}
+  .g-card img{border-radius:0}
+  .g-body{padding:22px 24px 24px}
+  .feat,.step{padding:22px}
+  .apply-card{padding:24px}
+  .terms-entry{padding:22px 24px}
+  .g-card[data-detail],.feat[data-detail]{transition:box-shadow .18s ease,border-color .18s ease}
+  .g-card[data-detail]:hover,.feat[data-detail]:hover{
+    border-color:#b9c0c9;box-shadow:0 10px 24px rgba(38,42,48,.1);
+  }
+  .photo-card img,.layout-card .layout-img,.free-photo{box-shadow:0 8px 22px rgba(38,42,48,.1)}
+  /* フリーガレージの設備一覧だけ、暗い地に薄い面を敷く */
+  .equip{
+    background:rgba(255,255,255,.04);border:1px solid rgba(211,216,222,.18);
+    border-radius:16px;padding:26px;box-shadow:0 8px 22px rgba(0,0,0,.14);
+  }
+  /* 空室待ちページの流れは暗い銀地に合わせ、面は敷かず薄い枠だけ */
+  #waitlist .step{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.18);box-shadow:none}
+
+  /* ボタン：上面の細い明るさと柔らかい影で軽い立体感を出す */
+  .btn,.member-btn,nav.main a.cta{border-radius:11px;transition:box-shadow .15s ease,transform .15s ease,background-color .15s ease}
+  .btn-accent,.member-btn,#terms .btn-accent,#apply-form .btn-accent{
+    background:linear-gradient(180deg,#525b66,#454d57);color:#ffffff;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 4px 12px rgba(38,42,48,.18);
+  }
+  .btn-accent:hover,.member-btn:hover,#terms .btn-accent:hover,#apply-form .btn-accent:hover{
+    background:linear-gradient(180deg,#5a636e,#4c545f);color:#ffffff;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 6px 16px rgba(38,42,48,.2);
+  }
+  .btn-dark,nav.main a.cta{
+    background:linear-gradient(180deg,#343a42,#262a2f);color:#f2f3f4;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 4px 12px rgba(38,42,48,.16);
+  }
+  .btn-dark:hover,nav.main a.cta:hover{background:linear-gradient(180deg,#3d454f,#2e343c);color:#ffffff}
+  .btn-line{
+    background:linear-gradient(180deg,var(--surface),var(--surface-2));color:var(--ink);border-color:var(--line);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 3px 10px rgba(38,42,48,.08);
+  }
+  .btn-line:hover{border-color:#aeb6c0}
+  .btn-ghost{
+    background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.42);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 12px rgba(0,0,0,.16);
+  }
+  .btn-ghost:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.65)}
+  /* 申込ボタンは青のまま、影だけ同じ質感にそろえる */
+  .btn-apply{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 12px rgba(11,92,173,.22)}
+  /* 会員・空室待ちページの主ボタンは明るい銀のまま */
+  #member .btn-accent,#waitlist .btn-accent{
+    background:linear-gradient(180deg,#eef0f2,#d3d8de);color:#26292e;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 4px 12px rgba(0,0,0,.18);
+  }
+  #member .btn-accent:hover,#waitlist .btn-accent:hover{background:linear-gradient(180deg,#f7f8f9,#dde1e6);color:#26292e}
+  .btn:active,.member-btn:active,nav.main a.cta:active{transform:translateY(1px)}
+  .btn:disabled,.btn[disabled]{box-shadow:none;transform:none}
+  .btn:focus-visible,.member-btn:focus-visible,nav.main a.cta:focus-visible{outline:3px solid #8d959f;outline-offset:2px}
+
+  @media (prefers-color-scheme: dark){
+    .g-card,.feat,.step,.apply-card,.terms-entry{box-shadow:0 6px 18px rgba(0,0,0,.28)}
+    .g-card[data-detail]:hover,.feat[data-detail]:hover{border-color:#5a636e;box-shadow:0 10px 24px rgba(0,0,0,.34)}
+    .btn-line{box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 3px 10px rgba(0,0,0,.3)}
+    .btn-line:hover{border-color:#5a636e}
+    #member .btn-accent,#waitlist .btn-accent{background:linear-gradient(180deg,#eef0f2,#d3d8de);color:#26292e}
+    #member .btn-accent:hover,#waitlist .btn-accent:hover{background:linear-gradient(180deg,#f7f8f9,#dde1e6);color:#26292e}
+  }
+  @media (max-width:640px){
+    .g-body{padding:20px 18px 22px}
+    .feat,.step,.apply-card{padding:20px 18px}
+    .terms-entry{padding:20px 18px}
+    .equip{padding:20px 18px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .btn,.member-btn,nav.main a.cta,.g-card[data-detail],.feat[data-detail]{transition:none}
+    .btn:active,.member-btn:active,nav.main a.cta:active{transform:none}
+  }
+  /* お問い合わせフォーム：送信結果とメールアプリ送信への切り替え */
+  #contact-form .send-status{border-bottom:1px solid var(--gold);padding:0 2px 14px;font-size:.92rem;font-weight:700;line-height:1.7;margin:14px 0 0;text-align:left;color:var(--ink-2)}
+  #contact-form .send-status[hidden]{display:none}
+  #contact-form .send-mailto{width:100%;margin-top:12px}
+  #contact-form .send-mailto[hidden]{display:none}
+  /* 会員ログイン：パスワードの表示／非表示切り替え */
+  #member .password-field{position:relative}
+  #member .password-field input{padding-right:78px}
+  #member .password-field input::-ms-reveal{display:none}
+  #member .password-toggle{
+    position:absolute;top:50%;right:5px;transform:translateY(-50%);
+    min-width:62px;min-height:40px;padding:0 12px;
+    border:1px solid #c3c9d1;border-radius:8px;
+    background:#e8ebee;color:#39414a;
+    font:inherit;font-size:.88rem;font-weight:800;line-height:1;cursor:pointer;
+  }
+  #member .password-toggle:hover{background:#dde1e6}
+  #member .password-toggle:focus-visible{outline:3px solid #8d959f;outline-offset:2px}
+  @media (prefers-color-scheme: dark){
+    #member .password-toggle{border-color:#5a636e;background:#454b54;color:#eceef0}
+    #member .password-toggle:hover{background:#525b66}
+    #member .password-toggle:focus-visible{outline-color:#aeb6c0}
   }
 </style>
 </head>
@@ -1765,7 +2022,7 @@
             <li><span class="k">所在地</span><span class="v">青森県三戸郡階上町（国道沿い）<br /><span class="note">入口は西側の道路からのみ（国道から直接は入れません。国道を東・西どちらの方向からお越しでも、西側の道路へお回りください）／詳細な所在地は開業時にご案内します（現在は町名までの公開です）</span></span></li>
             <li><span class="k">営業形態</span><span class="v">無人運営（ALSOK・カードキー管理）／フリーガレージは24時間利用可</span></li>
             <li><span class="k">開業時期</span><span class="v">開業準備中 ― 決まり次第このページでお知らせします</span></li>
-            <li><span class="k">お問い合わせ</span><span class="v"><a class="text-link" href="#contact-form">alternagarage@gmail.com</a><br /><span class="note">現在は受付開始前です（フォームは開きますが、まだ送信できません）</span></span></li>
+            <li><span class="k">お問い合わせ</span><span class="v"><a class="text-link" href="#contact-form">alternagarage@gmail.com</a><br /><span class="note">お問い合わせフォームから受け付けています（お申し込みの受付は開始前です）</span></span></li>
           </ul>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%9D%92%E6%A3%AE%E7%9C%8C%E4%B8%89%E6%88%B8%E9%83%A1%E9%9A%8E%E4%B8%8A%E7%94%BA" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -1996,7 +2253,7 @@
           <article id="terms-12" data-summary="規約は変更されることがあります。変更時は事前にお知らせします。">
             <h3><span class="art-no">第12条</span>規約の変更・お問い合わせ</h3>
             <p>本規約は、正式募集時に確定版を掲載し、ご契約時にお渡しする契約書とあわせて適用します。確定後の変更がある場合は、このページおよびメール等で事前にお知らせします。</p>
-            <p>本規約・ご契約に関するお問い合わせ窓口は、受付開始後に<a href="#contact-form" class="text-link">alternagarage@gmail.com</a>で開設いたします。現在は開業準備中で受付開始前のため、まだお問い合わせを受け付けておりません。</p>
+            <p>本規約・ご契約に関するお問い合わせは、<a href="#contact-form" class="text-link">alternagarage@gmail.com</a>（お問い合わせフォーム）で受け付けています。なお、お申し込みの受付は開始前です。</p>
             <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第12条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
           </article>
 
@@ -2032,7 +2289,7 @@
     <div class="wrap">
       <div class="contact">
         <h2>募集開始のお知らせを、<br />いち早くお届けします。</h2>
-        <p>現在は開業準備中で、受付はまだ開始しておりません。受付開始はこのページでお知らせします。工事開始後は、公式Instagramでも進捗をご案内する予定です。</p>
+        <p>現在は開業準備中で、お申し込みの受付はまだ開始しておりませんが、お問い合わせは受け付けています。募集開始はこのページでお知らせします。工事開始後は、公式Instagramでも進捗をご案内する予定です。</p>
         <div class="row">
           <a class="mail-btn" href="#contact-form" aria-label="お問い合わせフォーム（別ページ）を開く">
             <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -2044,7 +2301,7 @@
           </a>
           <a class="btn btn-apply" href="#apply">お申し込み・登録の流れを見る</a>
         </div>
-        <p class="note" style="color:var(--on-dark-2);margin:22px auto 0">※ ボタンを押すとお問い合わせフォームが開きますが、現在は送信できません。電話窓口は準備が整い次第掲載します。</p>
+        <p class="note" style="color:var(--on-dark-2);margin:22px auto 0">※ ボタンを押すとお問い合わせフォームが開きます。ご質問・ご要望はこちらからお送りください。電話窓口は準備が整い次第掲載します。</p>
       </div>
     </div>
   </section>
@@ -2056,15 +2313,19 @@
       <div class="sec-head">
         <p class="no en">CONTACT FORM</p>
         <h2>お問い合わせフォーム</h2>
-        <p>現在は受付開始前のため、まだ送信できません。受付開始はこのページでお知らせします。</p>
+        <p>ご質問・ご要望を受け付けています。送信内容は alternagarage@gmail.com へ届きます。なお、お申し込み・空室待ちの受付は開始前です。</p>
       </div>
       <div class="contact">
-        <form class="cform" id="contactForm" style="margin:0 auto">
-          <p class="pre-notice"><b>受付開始前です。</b>現在は開業準備中のため、このフォームからお問い合わせを送信することはできません。入力内容が当方へ届くこともありません。</p>
+        <form class="cform" id="contactForm" style="margin:0 auto" action="https://formsubmit.co/alternagarage@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="【お問い合わせ】オルタナガレージ" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="pre-notice"><b>お問い合わせを受け付けています。</b>開業準備中ですが、ご質問・ご要望はこのフォームからお送りいただけます。下のボタンを押すと、そのまま alternagarage@gmail.com へ送信されます。内容を確認のうえ、alternagarage@gmail.com からご連絡します。</p>
           <div class="cform-grid">
             <div class="field">
               <label for="cfName">お名前<span class="req">必須</span></label>
-              <input id="cfName" name="name" type="text" autocomplete="name" placeholder="例：山田 太郎" required />
+              <input id="cfName" name="お名前" type="text" autocomplete="name" placeholder="例：山田 太郎" required />
             </div>
             <div class="field">
               <label for="cfEmail">メールアドレス<span class="req">必須</span></label>
@@ -2073,7 +2334,7 @@
           </div>
           <div class="field">
             <label for="cfType">お問い合わせの種類</label>
-            <select id="cfType" name="type">
+            <select id="cfType" name="お問い合わせの種類">
               <option value="">選択してください（任意）</option>
               <option>先行案内の希望</option>
               <option>空き状況について</option>
@@ -2084,10 +2345,12 @@
           </div>
           <div class="field">
             <label for="cfMsg">お問い合わせ内容<span class="req">必須</span></label>
-            <textarea id="cfMsg" name="message" rows="5" placeholder="ご質問や、ご希望の区画（車／バイク）などがあればお書きください" required></textarea>
+            <textarea id="cfMsg" name="お問い合わせ内容" rows="5" placeholder="ご質問や、ご希望の区画（車／バイク）などがあればお書きください" required></textarea>
           </div>
-          <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">受付開始前（送信できません）</button>
-          <p class="cform-note">受付開始後は、このフォームからお問い合わせをお送りいただけるようになります。開始時期はこのページでお知らせします。</p>
+          <button class="btn btn-accent cform-submit" type="submit" id="contactSubmit">お問い合わせを送信する</button>
+          <p class="send-status" id="contactStatus" role="status" aria-live="polite" hidden></p>
+          <a class="btn btn-line send-mailto" id="contactMailto" href="mailto:alternagarage@gmail.com" hidden>メールアプリで送信する（入力内容入り）</a>
+          <p class="cform-note">送信内容は alternagarage@gmail.com へ送られます。うまく送信できない場合は、入力内容入りのメールをメールアプリから送るボタンが表示されます。口座番号・カード番号をこのフォームで入力いただくことはありません。</p>
         </form>
       </div>
       <div class="terms-foot-nav">
@@ -2411,7 +2674,10 @@
           </div>
           <div class="field">
             <label for="loginPassword">パスワード<span class="req">必須</span></label>
-            <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+            <div class="password-field">
+              <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+              <button class="password-toggle" type="button" id="toggleLoginPassword" aria-controls="loginPassword" aria-pressed="false" aria-label="パスワードを表示">表示</button>
+            </div>
           </div>
           <button class="btn btn-accent cform-submit" type="submit" id="loginBtn">ログイン</button>
           <p class="member-msg" id="loginMsg" aria-live="polite" hidden></p>
@@ -2497,11 +2763,7 @@
 
       <div class="member-block" id="member-status">
         <h3>ご契約区画</h3>
-        <div class="member-own" id="contractOwn" hidden>
-          <span class="member-own-name"><b id="contractUnit"></b></span>
-          <span class="member-own-status">ご契約中</span>
-        </div>
-        <dl class="member-detail" id="contractDetail"></dl>
+        <div id="contractList"></div>
         <p class="member-own-note" id="contractNote">読み込み中…</p>
       </div>
 
@@ -2550,7 +2812,7 @@
     <div>
       <p class="f-brand">オルタナガレージ <span class="en" style="font-size:.78rem;letter-spacing:.2em;color:var(--muted)">ALTERNA GARAGE</span></p>
       <p>青森県三戸郡階上町（国道沿い）／ 開業準備中</p>
-      <p>お問い合わせ：<a href="#contact-form">alternagarage@gmail.com</a>（現在は受付開始前）</p>
+      <p>お問い合わせ：<a href="#contact-form">alternagarage@gmail.com</a>（お問い合わせフォームから受け付けています）</p>
     </div>
     <div>
       <p><a href="#waitlist">空室待ち予約</a> ／ <a href="#terms">利用規約</a> ／ <a href="#apply">お申し込み・登録のご案内</a></p>
@@ -2693,10 +2955,109 @@
     }
     /* 申込受付開始前：「この内容で申し込む」ボタンは無効化済みで、クリックしても何も送信しない */
 
-    /* お問い合わせフォーム：受付開始前のため送信を止める（Enterキーでの送信も含む） */
+    /* お問い合わせフォーム：デフォルトはフォーム送信サービス（FormSubmit）経由で
+       alternagarage@gmail.com へ直接送信する。送信サービスが応答しない・受け付けない
+       場合だけ、入力内容入りのメールアプリ送信ボタンを予備として出す。
+       応答が遅いことがあるため、待ち時間は60秒までとし、送信中であることを表示する。 */
     var cform = document.getElementById('contactForm');
-    if(cform){
-      cform.addEventListener('submit', function(e){ e.preventDefault(); });
+    var cSubmit = document.getElementById('contactSubmit');
+    if(cform && cSubmit){
+      var cStatus = document.getElementById('contactStatus');
+      var cMailto = document.getElementById('contactMailto');
+      var cSending = false;
+      function showContactStatus(msg){
+        if(!cStatus){ return; }
+        cStatus.hidden = false;
+        cStatus.className = 'send-status';
+        cStatus.textContent = msg;
+        cStatus.scrollIntoView({block:'nearest', behavior:'smooth'});
+      }
+      function resetContactBtn(){
+        cSending = false;
+        cSubmit.disabled = false;
+        cSubmit.textContent = 'お問い合わせを送信する';
+      }
+      cform.addEventListener('submit', function(e){
+        e.preventDefault();
+        if(cSending){ return; }
+        if(!cform.reportValidity()){ return; }
+        /* 入力内容を集める（予備のメールアプリ送信の本文にも使う） */
+        var payload = {};
+        var lines = [];
+        var fd = new FormData(cform);
+        fd.forEach(function(v, k){
+          var val = String(v == null ? '' : v).trim();
+          if(k === '_honey'){ return; }
+          payload[k] = val;
+          if(k.charAt(0) !== '_'){ lines.push(k + '：' + (val || '（未入力）')); }
+        });
+        if(cMailto){
+          cMailto.href = 'mailto:alternagarage@gmail.com'
+            + '?subject=' + encodeURIComponent('【お問い合わせ】オルタナガレージ')
+            + '&body=' + encodeURIComponent(lines.join('\n'));
+          cMailto.hidden = true;
+        }
+        function offerContactMailto(msg){
+          showContactStatus(msg + ' 下のボタンから、入力内容入りのメールとして alternagarage@gmail.com へ送ることもできます。');
+          if(cMailto){ cMailto.hidden = false; }
+        }
+        cSending = true;
+        cSubmit.disabled = true;
+        cSubmit.textContent = '送信中…';
+        showContactStatus('送信中です。そのままお待ちください（応答に1分ほどかかる場合があります）。');
+        var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+        var timedOut = false;
+        var timer = null;
+        var request;
+        try{
+          /* 応答が返らなくても60秒で打ち切り、予備のメールアプリ送信を出す */
+          var timeoutPromise = new Promise(function(resolve, reject){
+            timer = setTimeout(function(){
+              timedOut = true;
+              if(controller){ try{ controller.abort(); }catch(err){} }
+              reject(new Error('timeout'));
+            }, 60000);
+          });
+          request = Promise.race([
+            fetch('https://formsubmit.co/ajax/alternagarage@gmail.com', {
+              method: 'POST',
+              /* この送信サービスの ajax 窓口は JSON 形式で受け付ける */
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify(payload),
+              signal: controller ? controller.signal : undefined
+            }),
+            timeoutPromise
+          ]);
+        }catch(err){
+          clearTimeout(timer);
+          resetContactBtn();
+          offerContactMailto('送信を開始できませんでした。');
+          return;
+        }
+        request.then(function(res){
+          return res.json().catch(function(){ return {}; }).then(function(data){
+            var ok = res.ok && (data.success === true || data.success === 'true');
+            if(ok){
+              showContactStatus('送信しました。内容を確認のうえ、alternagarage@gmail.com からご連絡します。');
+              cform.reset();
+            }else{
+              offerContactMailto('送信サービスが受け付けませんでした。少し時間をおいてもう一度お試しください。');
+            }
+          });
+        }).catch(function(){
+          if(timedOut){
+            offerContactMailto('60秒待っても送信サービスから応答がありませんでした。');
+          }else{
+            offerContactMailto('送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。');
+          }
+        }).then(function(){
+          clearTimeout(timer);
+          resetContactBtn();
+        }, function(){
+          clearTimeout(timer);
+          resetContactBtn();
+        });
+      });
     }
 
     /* 会員ページ：予約フォームの通常送信は止め、送信処理は下のFirebase側で行う */
@@ -2754,7 +3115,7 @@
           var todayIso = dNow.getFullYear() + '-' + pad2(dNow.getMonth() + 1) + '-' + pad2(dNow.getDate());
           var dayLabel = (rfDate.value === todayIso) ? '今日の予約' : 'その日の予約';
           rfOverlap.textContent = overlapped ? 'この時間は' + dayLabel + 'と重なっています' : dayLabel + 'とは重なっていません';
-          rfOverlap.style.color = overlapped ? '#f2c879' : '#d8dcc2';
+          rfOverlap.style.color = overlapped ? '#ffffff' : '#d8dde3';
           rfOverlap.hidden = false;
         }
       }
@@ -2781,7 +3142,7 @@
           status.scrollIntoView({block:'nearest', behavior:'smooth'});
         }
         function resetBtn(){
-          if(btn){ btn.disabled = false; btn.textContent = '受付開始前（送信できません）'; }
+          if(btn){ btn.disabled = false; btn.textContent = 'テスト送信する'; }
         }
         /* 入力内容を集める（「／」だけの任意車両欄は未入力として扱う） */
         var payload = {};
@@ -3418,6 +3779,19 @@
       el.hidden = !text;
       el.classList.toggle('is-error', !!isError);
     }
+    var loginPassword = $('loginPassword'), toggleLoginPassword = $('toggleLoginPassword');
+    function setLoginPasswordVisible(visible){
+      if(!loginPassword || !toggleLoginPassword){ return; }
+      loginPassword.type = visible ? 'text' : 'password';
+      toggleLoginPassword.setAttribute('aria-pressed', visible ? 'true' : 'false');
+      toggleLoginPassword.setAttribute('aria-label', visible ? 'パスワードを隠す' : 'パスワードを表示');
+      toggleLoginPassword.textContent = visible ? '隠す' : '表示';
+    }
+    if(loginPassword && toggleLoginPassword){
+      toggleLoginPassword.addEventListener('click', function(){
+        setLoginPasswordVisible(loginPassword.type === 'password');
+      });
+    }
     if(!window.firebase){
       showMsg(loginMsg, 'ログインの読み込みに失敗しました。通信環境を確認して、ページを読み直してください。', true);
       return;
@@ -3639,38 +4013,85 @@
     }
     renderTimelineFrame(new Date());
 
-    /* ご契約区画：users/{uid} の内容を、賃料を最初に表示する */
+    /* ご契約区画：users/{uid} の contracts 配列（複数区画）を全区画表示し、
+       区画ごとに賃料を最初に表示する。contracts が無い既存の単一契約データ
+       （unit／rent 等が直下にある形）も1区画として表示する */
+    function contractDateText(v){
+      if(!v){ return ''; }
+      if(typeof v.toDate === 'function'){ v = v.toDate(); }
+      if(v instanceof Date && !isNaN(v)){
+        return v.getFullYear() + '-' + pad2(v.getMonth() + 1) + '-' + pad2(v.getDate());
+      }
+      return String(v);
+    }
+    function contractRentHtml(rent){
+      if(rent === null || rent === undefined || rent === ''){ return ''; }
+      var n = Number(String(rent).replace(/[,¥円\s]/g, ''));
+      if(isFinite(n) && n > 0){ return '<b>¥' + n.toLocaleString() + '</b>／月'; }
+      return '<b>' + esc(rent) + '</b>';
+    }
+    function contractVehiclesText(vehicles){
+      if(Array.isArray(vehicles)){
+        return vehicles.filter(function(v){ return v; }).join('、');
+      }
+      return vehicles ? String(vehicles) : '';
+    }
+    function contractItemsHtml(c){
+      var items = [
+        ['月額賃料', contractRentHtml(c.rent), false],
+        ['区画', c.unit ? '<b>' + esc(c.unit) + '</b>' : '', false],
+        ['契約方法', c.contractType ? '<b>' + esc(c.contractType) + '</b>' : '', false],
+        ['契約開始日', c.startDate ? esc(contractDateText(c.startDate)) : '', false],
+        ['解約予定日', c.endDate ? '<b>' + esc(contractDateText(c.endDate)) + '</b>' : '', true],
+        ['お支払い方法', c.payment ? esc(c.payment) : '', false],
+        ['次回お支払い', c.nextPayment ? esc(contractDateText(c.nextPayment)) : '', false],
+        ['登録車両', contractVehiclesText(c.vehicles) ? esc(contractVehiclesText(c.vehicles)) : '', false]
+      ].filter(function(x){ return x[1]; });
+      return items.map(function(x){
+        return '<div' + (x[2] ? ' class="is-end"' : '') + '><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>';
+      }).join('');
+    }
+    function contractsOf(c){
+      if(Array.isArray(c.contracts)){
+        var list = c.contracts.filter(function(x){ return x && typeof x === 'object'; });
+        if(list.length){ return list; }
+      }
+      if(c.unit || c.rent || c.contractType || c.startDate || c.endDate ||
+         contractVehiclesText(c.vehicles)){
+        return [c];
+      }
+      return [];
+    }
     function loadContract(uid){
-      var own = $('contractOwn'), unitEl = $('contractUnit'), detail = $('contractDetail'), note = $('contractNote');
+      var listEl = $('contractList'), note = $('contractNote');
       return db.collection('users').doc(uid).get().then(function(snap){
-        if(!snap.exists){
-          if(own){ own.hidden = true; }
-          if(detail){ detail.innerHTML = ''; }
+        var c = snap.exists ? (snap.data() || {}) : {};
+        var contracts = contractsOf(c);
+        if(!contracts.length){
+          if(listEl){ listEl.innerHTML = ''; }
           if(note){ note.textContent = '契約情報がまだ登録されていません。'; note.hidden = false; }
           return;
         }
-        var c = snap.data() || {};
-        if(own && unitEl){
-          unitEl.textContent = c.unit || 'ご契約区画';
-          own.hidden = false;
-        }
-        var items = [
-          ['月額賃料', c.rent ? '<b>¥' + Number(c.rent).toLocaleString() + '</b>／月' : '', false],
-          ['区画', c.unit ? '<b>' + esc(c.unit) + '</b>' : '', false],
-          ['契約方法', c.contractType ? '<b>' + esc(c.contractType) + '</b>' : '', false],
-          ['契約開始日', c.startDate ? esc(c.startDate) : '', false],
-          ['解約予定日', c.endDate ? '<b>' + esc(c.endDate) + '</b>' : '', true],
-          ['お支払い方法', c.payment ? esc(c.payment) : '', false],
-          ['次回お支払い', c.nextPayment ? esc(c.nextPayment) : '', false],
-          ['登録車両', (c.vehicles && c.vehicles.length) ? esc(c.vehicles.join('、')) : '', false]
-        ].filter(function(x){ return x[1]; });
-        if(detail){
-          detail.innerHTML = items.map(function(x){
-            return '<div' + (x[2] ? ' class="is-end"' : '') + '><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>';
-          }).join('');
+        if(listEl){
+          listEl.innerHTML = contracts.map(function(contract){
+            return '<div class="member-contract">' +
+              '<div class="member-own">' +
+                '<span class="member-own-name"><b>' + esc(contract.unit || 'ご契約区画') + '</b></span>' +
+                '<span class="member-own-status">ご契約中</span>' +
+              '</div>' +
+              '<dl class="member-detail">' + contractItemsHtml(contract) + '</dl>' +
+            '</div>';
+          }).join('') +
+          /* お支払い情報が直下にだけある場合は、区画の後に一度だけ表示する */
+          ((Array.isArray(c.contracts) && (c.payment || c.nextPayment) &&
+            !contracts.some(function(x){ return x.payment || x.nextPayment; }))
+            ? '<dl class="member-detail">' + contractItemsHtml({
+                payment: c.payment, nextPayment: c.nextPayment }) + '</dl>'
+            : '');
         }
         if(note){ note.hidden = true; }
       }).catch(function(){
+        if(listEl){ listEl.innerHTML = ''; }
         if(note){ note.textContent = '契約情報を読み込めませんでした。'; note.hidden = false; }
       });
     }
@@ -4012,6 +4433,7 @@
       logoutBtn.addEventListener('click', function(){
         var pw = $('loginPassword');
         if(pw){ pw.value = ''; }
+        setLoginPasswordVisible(false);
         auth.signOut();
       });
     }
@@ -4139,6 +4561,7 @@
       if(loginBox){ loginBox.hidden = !!user; }
       if(contentBox){ contentBox.hidden = !user; }
       if(user){
+        setLoginPasswordVisible(false);
         showMsg(loginMsg, '');
         loadToday();
         loadMyReservations();
@@ -4148,6 +4571,9 @@
         reserveSubmitting = false;
         resetReserveAllowance();
         showMsg(myMsg, '');
+        var contractListEl = $('contractList'), contractNoteEl = $('contractNote');
+        if(contractListEl){ contractListEl.innerHTML = ''; }
+        if(contractNoteEl){ contractNoteEl.textContent = '読み込み中…'; contractNoteEl.hidden = false; }
         if(myList){ myList.innerHTML = '<li class="my-empty">読み込み中…</li>'; }
       }
     });
