@@ -3180,7 +3180,7 @@
     }
 
     /* 申込フォーム：テスト送信（フォーム送信サービス経由で alternagarage@gmail.com へ送る。正式な申込受付ではない）
-       応答が返らない環境でも「テスト送信中…」で止まらないよう、15秒で打ち切り、
+       応答が返らない環境でも「テスト送信中…」で止まらないよう、60秒で打ち切り、
        入力内容入りのメールアプリ送信へ切り替えられるようにする。 */
     if(aform){
       aform.addEventListener('submit', function(e){
@@ -3226,13 +3226,13 @@
         var timer = null;
         var request;
         try{
-          /* 応答が返らなくても15秒で必ず打ち切る（ボタンの復帰を保証する） */
+          /* 応答が返らなくても60秒で必ず打ち切る（ボタンの復帰を保証する） */
           var timeoutPromise = new Promise(function(resolve, reject){
             timer = setTimeout(function(){
               timedOut = true;
               if(controller){ try{ controller.abort(); }catch(err){} }
               reject(new Error('timeout'));
-            }, 15000);
+            }, 60000);
           });
           request = Promise.race([
             fetch('https://formsubmit.co/ajax/alternagarage@gmail.com', {
@@ -3263,7 +3263,7 @@
           });
         }).catch(function(){
           if(timedOut){
-            offerMailto('15秒待っても送信サービスから応答がありませんでした。');
+            offerMailto('60秒待っても送信サービスから応答がありませんでした。');
           }else{
             offerMailto('テスト送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。');
           }
@@ -3278,7 +3278,7 @@
     }
 
     /* 空室待ち登録フォーム：テスト送信（フォーム送信サービス経由で alternagarage@gmail.com へ送る。正式な登録受付ではない）
-       申込フォームのテスト送信と同じ仕組みで、応答が返らない場合は15秒で打ち切り、
+       申込フォームのテスト送信と同じ仕組みで、応答が返らない場合は60秒で打ち切り、
        入力内容入りのメールアプリ送信へ切り替えられるようにする。 */
     var wform = document.getElementById('waitlistForm');
     if(wform){
@@ -3325,13 +3325,13 @@
         var timer = null;
         var request;
         try{
-          /* 応答が返らなくても15秒で必ず打ち切る（ボタンの復帰を保証する） */
+          /* 応答が返らなくても60秒で必ず打ち切る（ボタンの復帰を保証する） */
           var timeoutPromise = new Promise(function(resolve, reject){
             timer = setTimeout(function(){
               timedOut = true;
               if(controller){ try{ controller.abort(); }catch(err){} }
               reject(new Error('timeout'));
-            }, 15000);
+            }, 60000);
           });
           request = Promise.race([
             fetch('https://formsubmit.co/ajax/alternagarage@gmail.com', {
@@ -3361,7 +3361,7 @@
           });
         }).catch(function(){
           if(timedOut){
-            offerMailto('15秒待っても送信サービスから応答がありませんでした。');
+            offerMailto('60秒待っても送信サービスから応答がありませんでした。');
           }else{
             offerMailto('テスト送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。');
           }
