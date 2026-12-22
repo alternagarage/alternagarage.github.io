@@ -478,12 +478,6 @@
   #apply-form .cform input:focus,#apply-form .cform select:focus,#apply-form .cform textarea:focus{outline-color:var(--accent);border-color:var(--accent)}
   #apply-form .pre-notice{background:#fdf0dc;border-color:#eed9ac;color:#7a5205}
   #apply-form .pre-notice b{color:#5f3f04}
-  #apply-form .test-status{border-radius:12px;padding:14px 16px;font-size:.92rem;font-weight:700;line-height:1.7;margin:14px 0 0}
-  #apply-form .test-status[hidden]{display:none}
-  #apply-form .test-status.ok{background:#e3f2e9;border:1px solid #bcdcc9;color:#17613f}
-  #apply-form .test-status.ng{background:#fdf0dc;border:1px solid #eed9ac;color:#7a5205}
-  #apply-form .test-mailto{width:100%;margin-top:12px;background:#ffffff;color:var(--ink);border-color:var(--accent)}
-  #apply-form .test-mailto[hidden]{display:none}
   #apply-form .contact .cform-note{color:var(--muted)}
   #apply-form .btn-accent{background:var(--accent);color:#ffffff}
   #apply-form .btn-accent:hover{background:var(--olive-2)}
@@ -511,12 +505,6 @@
   #waitlist .waitlist-amounts dl div{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding-bottom:8px}
   #waitlist .waitlist-amounts dt{font-weight:700}
   #waitlist .waitlist-amounts dd{margin:0;font-weight:900;color:var(--ink);white-space:nowrap}
-  #waitlist .test-status{border-radius:12px;padding:14px 16px;font-size:.92rem;font-weight:700;line-height:1.7;margin:14px 0 0}
-  #waitlist .test-status[hidden]{display:none}
-  #waitlist .test-status.ok{background:#e3f2e9;border:1px solid #bcdcc9;color:#17613f}
-  #waitlist .test-status.ng{background:#fdf0dc;border:1px solid #eed9ac;color:#7a5205}
-  #waitlist .test-mailto{width:100%;margin-top:12px;background:#f4f5f6;color:#26292e;border-color:#c3c9d1}
-  #waitlist .test-mailto[hidden]{display:none}
   #waitlist .formal-note{margin:14px 0 0;font-size:.88rem;font-weight:700;color:var(--silver-2,#e6e8d4)}
   /* payment method selection as a separate page (between agreeing to the terms and registering) */
   body[data-page="home"] #pay-select{display:none}
@@ -797,7 +785,6 @@
   #member .cform label{color:#ffffff}
   #member .cform .req{color:#e8cc8f}
   #member .contact .cform-note{color:#e6e8d4}
-  #apply-form .test-status.ok,#apply-form .test-status.ng{background:transparent;border:0;border-radius:0;padding:0}
   @media (prefers-color-scheme: dark){
     .price-row .incl{background:transparent;color:var(--muted)}
     .st-open,.st-apply,.st-full,.st-soon{background:transparent;border:0}
@@ -892,7 +879,7 @@
   .equip li .more:hover{border-color:transparent;background:transparent}
   .pre-notice,#terms .pre-notice,#apply-form .pre-notice{color:var(--ink-2);border-bottom-color:var(--gold)}
   .pre-notice b,#terms .pre-notice b,#apply-form .pre-notice b{color:var(--ink)}
-  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing,#apply-form .test-status.ng{background:transparent;border:0;color:var(--ink-2)}
+  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing{background:transparent;border:0;color:var(--ink-2)}
   div[style*="176,141,79"]{background:rgba(141,149,159,.14)!important;border-color:var(--gold)!important}
   p[style*="5a5e47"]{border-color:#4c545f!important}
   #member{background:#454d57;box-shadow:inset 0 3px 0 #aeb6c0;color:#f2f3f4}
@@ -1030,7 +1017,7 @@
   .equip-toggle .chev,.equip li .more,.free .tap-hint{color:#e0d0a4}
   .pre-notice,#terms .pre-notice,#apply-form .pre-notice{color:var(--ink-2);border-bottom-color:var(--gold)}
   .pre-notice b,#terms .pre-notice b,#apply-form .pre-notice b{color:var(--ink)}
-  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing,#apply-form .test-status.ng{background:transparent;border:0;color:#8a6f3a}
+  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing{background:transparent;border:0;color:#8a6f3a}
   div[style*="176,141,79"]{background:rgba(201,181,134,.16)!important;border-color:var(--gold)!important}
   p[style*="5a5e47"]{border-color:#5a5e47!important}
   dialog.detail::backdrop{background:rgba(34,37,28,.5)}
@@ -1118,7 +1105,7 @@
   .equip li .more:hover{border-color:transparent;background:transparent}
   .pre-notice,#terms .pre-notice,#apply-form .pre-notice{color:var(--ink-2);border-bottom-color:var(--gold)}
   .pre-notice b,#terms .pre-notice b,#apply-form .pre-notice b{color:var(--ink)}
-  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing,#apply-form .test-status.ng{background:transparent;border:0;color:var(--ink-2)}
+  .st-apply,.pay-soon,.apply-missing,#terms .apply-missing{background:transparent;border:0;color:var(--ink-2)}
   div[style*="176,141,79"]{background:rgba(154,163,173,.14)!important;border-color:var(--gold)!important}
   p[style*="5a5e47"]{border-color:#4c545f!important}
   dialog.detail::backdrop{background:rgba(30,34,40,.5)}
@@ -1985,13 +1972,13 @@
       <div class="sec-head">
         <p class="no en">APPLY &amp; PAYMENT</p>
         <h2>お申し込み・決済登録のご案内</h2>
-        <p>現地看板やチラシの<strong>QRコードの飛び先</strong>です。お申し込み・本人確認・賃料のご入金・決済登録・鍵・カードキーのお渡しまでの手順は、<a href="#flow" class="text-link">ご契約までの流れ</a>にまとめています。現在は正式な申込受付開始前です。申込フォームはテスト送信のみ可能で、正式な申込みとしてはまだ送信できません（空室待ち登録フォームもテスト送信のみ可能で、正式な登録はまだできません）。</p>
+        <p>現地看板やチラシの<strong>QRコードの飛び先</strong>です。お申し込み・本人確認・賃料のご入金・決済登録・鍵・カードキーのお渡しまでの手順は、<a href="#flow" class="text-link">ご契約までの流れ</a>にまとめています。現在は受付開始前のため、フォームはまだ送信できません。</p>
       </div>
 
       <div class="terms-entry">
         <div>
           <h3>お申し込みフォーム（別画面）</h3>
-          <p>リンクを押すと、このサイト内で申込フォームの画面に切り替わります（外部サイトには移動しません）。スマートフォンで入力して進めます。現在はテスト送信のみ可能で、正式な申込みは受付開始前です。入力項目とその後の手順は<a href="#flow" class="text-link">ご契約までの流れ</a>をご覧ください。</p>
+          <p>リンクを押すと、このサイト内で申込フォームの画面に切り替わります（外部サイトには移動しません）。スマートフォンで入力して進めます。現在は申込受付開始前です。入力項目とその後の手順は<a href="#flow" class="text-link">ご契約までの流れ</a>をご覧ください。</p>
         </div>
         <a class="btn btn-apply" href="#apply-form">申込フォームを開く</a>
       </div>
@@ -1999,7 +1986,7 @@
       <div class="terms-entry">
         <div>
           <h3>空室待ち予約のご案内（別画面）</h3>
-          <p>リンクを押すと、このサイト内で空室待ち予約の画面に切り替わります（外部サイトには移動しません）。終了日確定契約の空き予定について、メールアドレスでの空室待ち受付と、入居確認から予約確定までの流れをご案内します。現在は受付開始前のため正式な登録はまだできませんが、フォームのテスト送信はできます。</p>
+          <p>リンクを押すと、このサイト内で空室待ち予約の画面に切り替わります（外部サイトには移動しません）。終了日確定契約の空き予定について、メールアドレスでの空室待ち受付と、入居確認から予約確定までの流れをご案内します。現在は受付開始前のため、正式な登録はまだできません。</p>
         </div>
         <a class="btn btn-apply" href="#waitlist">空室待ち予約ページを開く</a>
       </div>
@@ -2107,7 +2094,7 @@
       <div class="sec-head">
         <p class="no en">TERMS OF USE</p>
         <h2>利用規約</h2>
-        <p>お申し込みからご契約へ進む途中でご確認いただく利用規約（原案）です。正式な規約は募集開始時に確定し、ご契約時の契約書が最終的な取り決めとなります。各条文末尾のチェック欄にすべてチェックが入ると、最後の「同意します」にチェックできます。現在は正式な申込受付開始前のため、この画面から正式な申込みを送信することはできません（申込フォームのテスト送信は正式な申込みにはなりません）。</p>
+        <p>お申し込みからご契約へ進む途中でご確認いただく利用規約（原案）です。正式な規約は募集開始時に確定し、ご契約時の契約書が最終的な取り決めとなります。各条文末尾のチェック欄にすべてチェックが入ると、最後の「同意します」にチェックできます。現在は正式な申込受付開始前のため、この画面から正式な申込みを送信することはできません。</p>
       </div>
 
       <div class="terms-layout">
@@ -2283,7 +2270,7 @@
             <p class="agree-hint" id="agreeHint">すべての条文のチェック欄にチェックが入ると、「同意します」にチェックできるようになります。</p>
             <p class="agree-done" id="agreeDone" hidden>全12条への確認と「同意します」へのチェックが完了しました。正式な契約の締結は、ご契約時の電子契約（または郵送）の手続きで行います。</p>
             <div class="agree-apply">
-              <p class="pre-notice" style="margin-bottom:14px"><b>現在は開業準備中で、正式な申込受付開始前です。</b>規約の確認はしていただけますが、正式なお申し込みはまだ送信できません（申込フォームのテスト送信は正式な申込みにはなりません）。受付開始はこのページでお知らせします。</p>
+              <p class="pre-notice" style="margin-bottom:14px"><b>現在は開業準備中で、正式な申込受付開始前です。</b>規約の確認はしていただけますが、正式なお申し込みはまだ送信できません。受付開始はこのページでお知らせします。</p>
               <button class="btn btn-accent" type="button" id="applyNowBtn" disabled aria-disabled="true" style="width:100%">正式な申込みは受付開始前です（送信できません）</button>
               <p class="agree-hint" id="applyNowHint" style="margin:10px 0 0">受付開始後は、全12条の確認と「同意します」へのチェックが完了し、申込フォームへの入力が済んでいると、このボタンからお申し込みいただけるようになります。</p>
               <p class="apply-missing" id="applyMissing" hidden style="margin:12px 0 0">お申し込みには、先に申込フォームへの入力が必要です。<a href="#apply-form">申込フォームへ進む</a></p>
@@ -2381,15 +2368,11 @@
       <div class="sec-head">
         <p class="no en">APPLICATION FORM</p>
         <h2>お申し込みフォーム</h2>
-        <p>現在は正式な申込受付開始前ですが、<b>テスト送信</b>ができます。正式なお申し込みの受付ではありません。希望区画と希望契約方法を選ぶと、フォーム内に月額賃料と予約前払い（2か月分）の合計が表示されます。利用規約は下記のリンクからご確認いただけます。</p>
+        <p>現在は申込受付開始前です。希望区画と希望契約方法を選ぶと、フォーム内に月額賃料と予約前払い（2か月分）の合計が表示されます。利用規約は下記のリンクからご確認いただけます。</p>
       </div>
       <div class="contact">
-        <form class="cform" id="applyForm" style="margin:0 auto" action="https://formsubmit.co/alternagarage@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="【テスト】オルタナガレージ お申し込みフォーム" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <p class="pre-notice"><b>テスト送信中です。</b>正式な申込受付ではありません。送信内容はテスト送信先 <b>alternagarage@gmail.com</b> へ送られます。初回送信時は、送信先へ確認（有効化）メールが届く場合があります。その場合はメール内のリンクを押してから、もう一度テスト送信してください。</p>
+        <form class="cform" id="applyForm" style="margin:0 auto">
+          <p class="pre-notice"><b>現在は受付開始前です。</b>申込フォームの送信はできません。</p>
           <div class="cform-grid">
             <div class="field">
               <label for="afName">お名前（氏名）<span class="req">必須</span></label>
@@ -2479,10 +2462,8 @@
             <p id="applyAmountSelected" style="margin:10px 0 0;font-weight:800" aria-live="polite">希望区画と希望契約方法を選ぶと、選択中の月額賃料と予約前払い（2か月分）の合計がここに表示されます。</p>
           </div>
           <p class="cform-note" style="margin:0 0 12px">金額は上の欄と<a href="#price" class="text-link">料金欄</a>をご覧ください。ご予約には本人確認・承認と契約賃料2か月分の前払いが必要で（通常のお申し込みも空室待ち予約も同じです）、前払い分は初月と2か月目の賃料に充てます。キャンセル時は、前払いいただいた2か月分は返金いたしません。</p>
-          <button class="btn btn-accent cform-submit" type="submit" id="applyTestSubmit">テスト送信する</button>
-          <p class="test-status" id="applyTestStatus" role="status" aria-live="polite" hidden></p>
-          <a class="btn btn-line test-mailto" id="applyTestMailto" href="mailto:alternagarage@gmail.com" hidden>メールアプリでテスト送信する（入力内容入り）</a>
-          <p class="cform-note">テスト送信の内容は alternagarage@gmail.com へ送られます（正式な申込受付ではありません）。口座番号・カード番号をこのフォームで入力いただくことはありません（登録は各決済サービスの公式画面で行います）。</p>
+          <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">受付開始前（送信できません）</button>
+          <p class="cform-note">現在は受付開始前のため、送信はできません。口座番号・カード番号をこのフォームで入力いただくことはありません（登録は各決済サービスの公式画面で行います）。</p>
         </form>
       </div>
       <div class="terms-foot-nav">
@@ -2499,7 +2480,7 @@
       <div class="sec-head">
         <p class="no en">WAITLIST RESERVATION</p>
         <h2>空室待ち予約</h2>
-        <p>終了日確定契約では終了日を公開し、<strong>募集開始後は、メールアドレスで常時空室待ちを受け付けます</strong>。空室待ちへの登録だけでは予約は確定しません。入居確認は終了日3か月前から順次メールで行います。入居確認のメールが届いた後、本人確認・承認・賃料2か月分の前払いを経て予約確定となり、前払い分は初月と2か月目の賃料に充てます。現在は開業準備中で、正式な受付は開始前です（正式な登録はまだできませんが、下の登録フォームからテスト送信ができます）。</p>
+        <p>終了日確定契約では終了日を公開し、<strong>募集開始後は、メールアドレスで常時空室待ちを受け付けます</strong>。空室待ちへの登録だけでは予約は確定しません。入居確認は終了日3か月前から順次メールで行います。入居確認のメールが届いた後、本人確認・承認・賃料2か月分の前払いを経て予約確定となり、前払い分は初月と2か月目の賃料に充てます。現在は開業準備中で、正式な受付は開始前です。</p>
       </div>
 
       <div class="flow">
@@ -2513,14 +2494,10 @@
         <div>
           <div class="waitlist-form-head">
             <h3>空室待ち登録フォーム</h3>
-            <p>受付開始後は、このフォームからメールアドレスで空室待ちをご登録いただけるようになります。現在は正式な登録は受付開始前ですが、フォームに入力して<b>テスト送信</b>を試すことができます。</p>
+            <p>受付開始後は、このフォームからメールアドレスで空室待ちをご登録いただけるようになります。</p>
           </div>
-          <form class="cform" id="waitlistForm" action="https://formsubmit.co/alternagarage@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="【テスト】オルタナガレージ 空室待ち登録フォーム" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-            <p class="pre-notice"><b>テスト送信ができます。</b>正式な空室待ち登録の受付ではありません。送信内容はテスト送信先 <b>alternagarage@gmail.com</b> へ送られます。初回送信時は、送信先へ確認（有効化）メールが届く場合があります。その場合はメール内のリンクを押してから、もう一度テスト送信してください。</p>
+          <form class="cform" id="waitlistForm">
+            <p class="pre-notice"><b>受付開始前です。</b>現在は開業準備中のため、このフォームから空室待ちを送信することはできません。入力内容が当方へ届くこともありません。</p>
             <div class="cform-grid">
               <div class="field">
                 <label for="wlName">お名前<span class="req">必須</span></label>
@@ -2587,11 +2564,8 @@
               <label for="wlNote">備考（任意）</label>
               <textarea id="wlNote" name="備考" rows="4" placeholder="車両・保管物のことなど"></textarea>
             </div>
-            <button class="btn btn-accent cform-submit" type="submit" id="waitlistTestSubmit">テスト送信する</button>
-            <p class="test-status" id="waitlistTestStatus" role="status" aria-live="polite" hidden></p>
-            <a class="btn btn-line test-mailto" id="waitlistTestMailto" href="mailto:alternagarage@gmail.com" hidden>メールアプリでテスト送信する（入力内容入り）</a>
-            <p class="formal-note">正式な空室待ち登録は受付開始前です（上のボタンはテスト送信専用で、正式な登録にはなりません）。</p>
-            <p class="cform-note">テスト送信の内容は alternagarage@gmail.com へ送られます（正式な登録受付ではありません）。受付開始後にご登録いただいたメールアドレスは、空室待ちの入居確認と、予約・契約手続きのご案内に使用します。入居が決まった後の正式なお申し込みは、<a href="#apply-form" class="text-link">申込フォーム</a>から行います。</p>
+            <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">受付開始前（送信できません）</button>
+            <p class="cform-note">ご登録いただいたメールアドレスは、空室待ちの入居確認と、予約・契約手続きのご案内に使用します。入居が決まった後の正式なお申し込みは、<a href="#apply-form" class="text-link">申込フォーム</a>から行います。</p>
           </form>
         </div>
 
@@ -3179,200 +3153,13 @@
       });
     }
 
-    /* 申込フォーム：テスト送信（フォーム送信サービス経由で alternagarage@gmail.com へ送る。正式な申込受付ではない）
-       応答が返らない環境でも「テスト送信中…」で止まらないよう、60秒で打ち切り、
-       入力内容入りのメールアプリ送信へ切り替えられるようにする。 */
+    /* 申込・空室待ちフォーム：開業準備中・受付開始前のため、送信は行わない */
     if(aform){
-      aform.addEventListener('submit', function(e){
-        e.preventDefault();
-        var btn = document.getElementById('applyTestSubmit');
-        var status = document.getElementById('applyTestStatus');
-        var mailto = document.getElementById('applyTestMailto');
-        function showStatus(ok, msg){
-          if(!status){ return; }
-          status.hidden = false;
-          status.className = 'test-status ' + (ok ? 'ok' : 'ng');
-          status.textContent = msg;
-          status.scrollIntoView({block:'nearest', behavior:'smooth'});
-        }
-        function resetBtn(){
-          if(btn){ btn.disabled = false; btn.textContent = 'テスト送信する'; }
-        }
-        /* 入力内容を集める（「／」だけの任意車両欄は未入力として扱う） */
-        var payload = {};
-        var lines = [];
-        var fd = new FormData(aform);
-        fd.forEach(function(v, k){
-          var val = String(v == null ? '' : v).trim();
-          if((k === 'その他の車両1台目' || k === 'その他の車両2台目') && val.replace(/[\s／/]/g, '') === ''){ val = ''; }
-          if(k === '_honey'){ return; }
-          payload[k] = val;
-          if(k.charAt(0) !== '_'){ lines.push(k + '：' + (val || '（未入力）')); }
-        });
-        if(mailto){
-          mailto.href = 'mailto:alternagarage@gmail.com'
-            + '?subject=' + encodeURIComponent('【テスト】オルタナガレージ お申し込みフォーム')
-            + '&body=' + encodeURIComponent(lines.join('\n'));
-          mailto.hidden = true;
-        }
-        function offerMailto(msg){
-          showStatus(false, msg + ' 下のボタンから、入力内容入りのメールとして alternagarage@gmail.com へ送ることもできます。');
-          if(mailto){ mailto.hidden = false; }
-        }
-        if(btn){ btn.disabled = true; btn.textContent = 'テスト送信中…'; }
-        if(status){ status.hidden = true; }
-        var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-        var timedOut = false;
-        var timer = null;
-        var request;
-        try{
-          /* 応答が返らなくても60秒で必ず打ち切る（ボタンの復帰を保証する） */
-          var timeoutPromise = new Promise(function(resolve, reject){
-            timer = setTimeout(function(){
-              timedOut = true;
-              if(controller){ try{ controller.abort(); }catch(err){} }
-              reject(new Error('timeout'));
-            }, 60000);
-          });
-          request = Promise.race([
-            fetch('https://formsubmit.co/ajax/alternagarage@gmail.com', {
-              method: 'POST',
-              /* この送信サービスの ajax 窓口は JSON 形式で受け付ける */
-              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-              body: JSON.stringify(payload),
-              signal: controller ? controller.signal : undefined
-            }),
-            timeoutPromise
-          ]);
-        }catch(err){
-          clearTimeout(timer);
-          resetBtn();
-          offerMailto('テスト送信を開始できませんでした。');
-          return;
-        }
-        request.then(function(res){
-          return res.json().catch(function(){ return {}; }).then(function(data){
-            var ok = res.ok && (data.success === true || data.success === 'true');
-            if(ok){
-              showStatus(true, 'テスト送信しました。alternagarage@gmail.com の受信トレイをご確認ください（届かない場合は迷惑メールフォルダもご確認ください）。');
-            }else if(data && /activ/i.test(String(data.message || ''))){
-              offerMailto('送信先の有効化がまだ完了していません。alternagarage@gmail.com へ届く確認（有効化）メールのリンクを押してから、もう一度テスト送信してください。');
-            }else{
-              offerMailto('送信サービスが受け付けませんでした。初回は alternagarage@gmail.com へ確認（有効化）メールが届く場合があります。メール内のリンクを押してから、もう一度テスト送信してください。');
-            }
-          });
-        }).catch(function(){
-          if(timedOut){
-            offerMailto('60秒待っても送信サービスから応答がありませんでした。');
-          }else{
-            offerMailto('テスト送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。');
-          }
-        }).then(function(){
-          clearTimeout(timer);
-          resetBtn();
-        }, function(){
-          clearTimeout(timer);
-          resetBtn();
-        });
-      });
+      aform.addEventListener('submit', function(e){ e.preventDefault(); });
     }
-
-    /* 空室待ち登録フォーム：テスト送信（フォーム送信サービス経由で alternagarage@gmail.com へ送る。正式な登録受付ではない）
-       申込フォームのテスト送信と同じ仕組みで、応答が返らない場合は60秒で打ち切り、
-       入力内容入りのメールアプリ送信へ切り替えられるようにする。 */
     var wform = document.getElementById('waitlistForm');
     if(wform){
-      wform.addEventListener('submit', function(e){
-        e.preventDefault();
-        if(!wform.reportValidity()){ return; }
-        var btn = document.getElementById('waitlistTestSubmit');
-        var status = document.getElementById('waitlistTestStatus');
-        var mailto = document.getElementById('waitlistTestMailto');
-        function showStatus(ok, msg){
-          if(!status){ return; }
-          status.hidden = false;
-          status.className = 'test-status ' + (ok ? 'ok' : 'ng');
-          status.textContent = msg;
-          status.scrollIntoView({block:'nearest', behavior:'smooth'});
-        }
-        function resetBtn(){
-          if(btn){ btn.disabled = false; btn.textContent = 'テスト送信する'; }
-        }
-        /* 入力内容を集める（未選択の希望番号は未入力として扱う） */
-        var payload = {};
-        var lines = [];
-        var fd = new FormData(wform);
-        fd.forEach(function(v, k){
-          var val = String(v == null ? '' : v).trim();
-          if(k === '_honey'){ return; }
-          payload[k] = val;
-          if(k.charAt(0) !== '_'){ lines.push(k + '：' + (val || '（未入力）')); }
-        });
-        if(mailto){
-          mailto.href = 'mailto:alternagarage@gmail.com'
-            + '?subject=' + encodeURIComponent('【テスト】オルタナガレージ 空室待ち登録フォーム')
-            + '&body=' + encodeURIComponent(lines.join('\n'));
-          mailto.hidden = true;
-        }
-        function offerMailto(msg){
-          showStatus(false, msg + ' 下のボタンから、入力内容入りのメールとして alternagarage@gmail.com へ送ることもできます。');
-          if(mailto){ mailto.hidden = false; }
-        }
-        if(btn){ btn.disabled = true; btn.textContent = 'テスト送信中…'; }
-        if(status){ status.hidden = true; }
-        var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-        var timedOut = false;
-        var timer = null;
-        var request;
-        try{
-          /* 応答が返らなくても60秒で必ず打ち切る（ボタンの復帰を保証する） */
-          var timeoutPromise = new Promise(function(resolve, reject){
-            timer = setTimeout(function(){
-              timedOut = true;
-              if(controller){ try{ controller.abort(); }catch(err){} }
-              reject(new Error('timeout'));
-            }, 60000);
-          });
-          request = Promise.race([
-            fetch('https://formsubmit.co/ajax/alternagarage@gmail.com', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-              body: JSON.stringify(payload),
-              signal: controller ? controller.signal : undefined
-            }),
-            timeoutPromise
-          ]);
-        }catch(err){
-          clearTimeout(timer);
-          resetBtn();
-          offerMailto('テスト送信を開始できませんでした。');
-          return;
-        }
-        request.then(function(res){
-          return res.json().catch(function(){ return {}; }).then(function(data){
-            var ok = res.ok && (data.success === true || data.success === 'true');
-            if(ok){
-              showStatus(true, 'テスト送信しました。alternagarage@gmail.com の受信トレイをご確認ください（届かない場合は迷惑メールフォルダもご確認ください）。正式な空室待ち登録にはなっていません。');
-            }else if(data && /activ/i.test(String(data.message || ''))){
-              offerMailto('送信先の有効化がまだ完了していません。alternagarage@gmail.com へ届く確認（有効化）メールのリンクを押してから、もう一度テスト送信してください。');
-            }else{
-              offerMailto('送信サービスが受け付けませんでした。初回は alternagarage@gmail.com へ確認（有効化）メールが届く場合があります。メール内のリンクを押してから、もう一度テスト送信してください。');
-            }
-          });
-        }).catch(function(){
-          if(timedOut){
-            offerMailto('60秒待っても送信サービスから応答がありませんでした。');
-          }else{
-            offerMailto('テスト送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。');
-          }
-        }).then(function(){
-          clearTimeout(timer);
-          resetBtn();
-        }, function(){
-          clearTimeout(timer);
-          resetBtn();
-        });
-      });
+      wform.addEventListener('submit', function(e){ e.preventDefault(); });
     }
 
     /* 日付入力：過去の日付を選べないよう、利用開始希望日の最小値を今日にする */
