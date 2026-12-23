@@ -1641,6 +1641,89 @@
     #member .password-toggle:hover{background:#525b66}
     #member .password-toggle:focus-visible{outline-color:#aeb6c0}
   }
+
+  /* クリックできる場所の見分け方を統一する：
+     テキストリンクは「青＋太い下線（2px）」、ボタンは「面＋枠＋白文字など押せる見た目」にそろえる。
+     色だけに頼らず、下線・背景・枠・シェブロンでも区別する。無効化されたボタンは対象外（グレーのまま）。 */
+  /* ヘッダーナビ：全項目をリンク様式（青＋太い下線）に統一（.cta はボタンのまま） */
+  nav.main a:not(.cta){color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+  nav.main a:not(.cta):hover{color:var(--link-hover);background:var(--accent-soft)}
+  /* 規約ページの目次リンク */
+  .terms-toc a,#terms .terms-toc a{color:var(--link);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .terms-toc a:hover,#terms .terms-toc a:hover{color:var(--link-hover)}
+  /* カード内の「詳細を見る」などの展開テキスト */
+  .g-open-hint{color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .g-open-hint .arr{color:var(--link)}
+  .feat .more,.row-more{color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  /* 空き状況チップのシェブロン */
+  button.vac-chip .chev{color:var(--link)}
+  /* 地図リンク・戻るリンク（本文ページ側）：リンク様式に統一 */
+  .map-link,.page-back{color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+  .map-link:hover,.page-back:hover{color:var(--link-hover)}
+  #terms .page-back,#apply-form .page-back{color:var(--link)}
+  #terms .page-back:hover,#apply-form .page-back:hover{color:var(--link-hover)}
+  /* 規約の要約開閉ボタン：リンク様式に統一 */
+  .terms-doc h3 .sum-btn,#terms .terms-doc h3 .sum-btn{color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .terms-doc h3 .sum-btn:hover,#terms .terms-doc h3 .sum-btn:hover{color:var(--link-hover)}
+  /* 設備リストの「説明 ›」ボタン：暗い地でも読める明るい青＋太い下線 */
+  .equip li .more{color:#a8d8ff;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .equip li .more:hover{color:#d3ecff;background:transparent}
+  /* 設備一覧の開閉ボタン：面と枠のあるボタンにし、開いた状態は背景を変える */
+  .equip-toggle{background:rgba(255,255,255,.07);border:1px solid rgba(211,216,222,.4);border-radius:12px;padding:14px 16px}
+  .equip-toggle:hover{border-color:#d3d8de}
+  .equip-toggle[aria-expanded="true"]{background:rgba(211,216,222,.16);border-color:#d3d8de}
+  /* 合意事項の開閉ボタン：見出しではなくボタンと分かる面＋枠を付け、開いた状態は背景色を変える */
+  .agree-toggle{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin-top:14px;box-shadow:0 3px 10px rgba(38,42,48,.05)}
+  .agree-toggle:hover{color:var(--ink);border-color:var(--accent);background:var(--surface-2)}
+  .agree-toggle[aria-expanded="true"]{background:var(--accent-soft);border-color:var(--accent)}
+  .agree-toggle .chev{color:var(--link)}
+  @media (prefers-color-scheme: dark){ .agree-toggle{box-shadow:0 3px 10px rgba(0,0,0,.25)} }
+  /* FAQの開閉マーカーをリンク色にして、押せる行と分かるようにする */
+  details.faq summary::after{color:var(--link)}
+  /* ハンバーガーメニューと詳細ダイアログの閉じるボタン：面と枠を戻してボタンと分かるようにする */
+  .menu-btn{background:var(--surface);border:1px solid var(--line);border-radius:10px}
+  .menu-btn:hover{border-color:var(--accent)}
+  .detail-close{background:var(--surface-2);border:1px solid var(--line)}
+  .detail-close:hover{border-color:var(--accent);color:var(--link)}
+  /* Instagram（外部リンク）：枠付きボタン様式を明確にする */
+  .insta{background:var(--surface);border-color:#9aa3ad}
+  .insta:hover{border-color:var(--accent);background:var(--surface-2)}
+  /* メールボタン：ホバーで枠色を変えて押せると分かるようにする */
+  .mail-btn:hover{border-color:var(--accent)}
+
+  /* 点検の残り2か所：統一ルール（リンク＝青＋太字＋2px太下線／ボタン＝面＋枠＋角丸）に合わせる */
+  /* 1. 料金表のクリック可能な行：最後のセルに「詳細を見る ›」をリンク様式で常時表示し、
+        ホバーだけに頼らずいつでも押せる行と分かるようにする。本文の文言・数値は変えない */
+  .fee-table tbody tr[data-detail] td:last-child::after{
+    content:"詳細を見る ›";display:inline-block;margin-left:14px;vertical-align:baseline;white-space:nowrap;
+    color:var(--link);font-size:.82rem;font-weight:800;
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+  }
+  .fee-table tbody tr[data-detail]:hover td:last-child::after{color:var(--link-hover)}
+  .fee-table tbody tr[data-detail]:focus-visible{outline:3px solid var(--link);outline-offset:-3px}
+  @media (max-width:640px){
+    /* スマホでは金額の行（ラベル＋金額の横並び）に割り込ませず、行見出しの下に表示する */
+    .fee-table tbody tr[data-detail] td:last-child::after{content:none}
+    .fee-table tbody tr[data-detail] th::after{
+      content:"詳細を見る ›";display:block;margin-top:6px;
+      color:var(--link);font-size:.82rem;font-weight:800;
+      text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+    }
+  }
+  /* 2. 空き状況チップ：透明＋下線だけの行形式をやめ、面（背景）＋枠＋角丸のボタン様式にする。
+        状態の文字（募集開始前など）とドットはそのまま残し、色だけに意味を頼らせない */
+  button.vac-chip{
+    background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px;box-shadow:0 3px 10px rgba(38,42,48,.06);
+  }
+  button.vac-chip:hover{background:var(--surface-2);border-color:var(--link)}
+  button.vac-chip:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+  button.vac-chip .chev{color:var(--link);font-size:1.05rem;line-height:1}
+  button.vac-chip.free-chip{background:var(--gold-soft);border-color:var(--gold)}
+  @media (prefers-color-scheme: dark){
+    button.vac-chip{box-shadow:0 3px 10px rgba(0,0,0,.25)}
+    button.vac-chip.free-chip{background:#38301c}
+  }
 </style>
 </head>
 <body data-page="home">
