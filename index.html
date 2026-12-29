@@ -1817,7 +1817,12 @@
   @media (max-width:700px){
     #progress{padding:48px 0 40px}
     #progress .prog-num{font-size:2.25rem}
-    #progress .prog-name{font-size:.95rem}
+    /* スマホでは段階名を縦書きのままにすると、最長の「造成・ガレージ建設」だけが
+       背景の帯を越えて下に伸びてしまうため、横書きで段の幅に折り返す。
+       あわせて段階名の領域を各段で同じ高さまで伸ばし、状態バッジの
+       縦位置が段ごとに揃うようにする（文言・色・背景は変えない） */
+    #progress .prog-main{flex:1 1 auto}
+    #progress .prog-name{writing-mode:horizontal-tb;text-orientation:mixed;white-space:normal;word-break:normal;height:auto;width:100%;flex:1 0 auto;text-align:center;font-size:.85rem;line-height:1.55;letter-spacing:.02em}
     #progress .prog-state{font-size:.66rem;padding:2px 5px;letter-spacing:0}
   }
   /* 狭い画面では状態チップ（2027年予定）が段階の幅より広がり、
@@ -1877,6 +1882,35 @@
     footer.site{background:color-mix(in srgb, var(--bg) 58%, transparent)}
     header.site{background:color-mix(in srgb, var(--bg) 66%, transparent);backdrop-filter:blur(8px)}
   }
+
+  /* ===== 2026-12-26／27見直し分（残り4件）ここから ===== */
+  /* 1. ヘッダーロゴを銀色・クールグレー基調のAGエンブレム（正方形）に差し替え。
+        旧ロゴ用の白地＋横長パディングは外し、エンブレム画像そのままの
+        正方形チップとして表示する。高さは従来どおり44pxにそろえ、
+        ヘッダーの高さ・レイアウトは変えない */
+  .brand-logo{width:44px;height:44px;max-width:44px;object-fit:cover;background:#303236;border:1px solid var(--line);border-radius:9px;padding:0}
+  @media (max-width:560px){ .brand-logo{width:38px;height:38px;max-width:38px} }
+
+  /* 2. 紋の帯と「開業までの進捗」の重なり対策：
+        縦向きスマホでは固定レイヤーの銀紋の帯がこのセクションを横切るため、
+        進捗セクションだけ地色ベールを厚くし、見出し・縦書きの段階名・
+        ステータスチップの読みやすさを確保する（帯そのものや他セクションは変えない） */
+  #progress{background:color-mix(in srgb, var(--bg) 93%, transparent)}
+  @media (prefers-color-scheme: dark){
+    #progress{background:color-mix(in srgb, var(--bg) 90%, transparent)}
+  }
+
+  /* 3. 戻るリンク・設備の「説明」・規約の「要約」：
+        後段の枠外しで下線だけになり本文リンクと見分けが弱かったため、
+        枠＋背景＋余白のボタン様式に戻して押せる要素と分かるようにする。
+        本文リンク自体（.map-link など）の体裁は変えない */
+  .page-back{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 18px;text-decoration:none}
+  .page-back:hover{color:var(--link-hover);border-color:var(--accent);background:var(--surface-2)}
+  .terms-doc h3 .sum-btn,#terms .terms-doc h3 .sum-btn{background:var(--accent-soft);border:1px solid var(--line);border-radius:999px;padding:4px 13px;text-decoration:none}
+  .terms-doc h3 .sum-btn:hover,#terms .terms-doc h3 .sum-btn:hover{border-color:var(--accent)}
+  .equip li .more{background:rgba(168,216,255,.10);border:1px solid rgba(168,216,255,.55);border-radius:999px;padding:7px 14px;text-decoration:none}
+  .equip li .more:hover{color:#d3ecff;background:rgba(168,216,255,.20);border-color:#a8d8ff}
+  /* ===== 2026-12-26／27見直し分 ここまで ===== */
 </style>
 </head>
 <body data-page="home">
@@ -1891,7 +1925,7 @@
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="オルタナガレージ トップへ">
-      <img class="brand-logo" src="assets/logo-olive.webp" alt="オルタナガレージ 公式ロゴ（オリーブ＋ゴールド）" />
+      <img class="brand-logo" src="data:image/webp;base64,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" alt="オルタナガレージ 公式ロゴ（銀色・クールグレー基調のエンブレム）" />
       <span class="brand-text">
         <span class="name">オルタナ<em>ガレージ</em></span>
         <span class="sub en">ALTERNA GARAGE</span>
@@ -1925,7 +1959,7 @@
     <div class="wrap">
       <div class="sec-head" style="margin-bottom:28px">
         <h2>開業までの進捗</h2>
-        <p>階上町で開業に向けて準備を進めています。進み具合はこのページとInstagramで<span class="nb">お知らせします。</span></p>
+        <p>階上町で開業に向けて準備を進めています。<span class="nb">進み具合は</span>このページとInstagramで<span class="nb">お知らせします。</span></p>
       </div>
       <div class="prog-overall">
         <div class="prog-overall-head">
@@ -1983,7 +2017,7 @@
       <div class="hero-in">
         <span class="status"><i></i>開業準備中 ― 青森県・階上町</span>
         <h1>作業ができる、<br /><span class="hl nb">自分のガレージ。</span></h1>
-        <p class="lead">車・バイクを守りながら、その場で<span class="nb">整備・カスタム</span>もできる<span class="nb">レンタルガレージ。</span>全契約者が24時間使える共用フリーガレージ付きです。</p>
+        <p class="lead"><span class="nb">車・バイクを守りながら、</span><span class="nb">その場で整備・カスタムもできる</span><span class="nb">レンタルガレージ。</span><span class="nb">全契約者が24時間使える</span><span class="nb">共用フリーガレージ付きです。</span></p>
         <div class="hero-cta">
           <a class="btn btn-accent" href="#price">料金を見る</a>
           <a class="btn btn-ghost" href="#vacancy">空き状況を見る</a>
@@ -2008,7 +2042,7 @@
             <h2>「保管場所」ではなく、<br />クルマ・バイクと向き合う場所を。</h2>
           </div>
           <h3>月極め駐車場でも、ただの貸し倉庫でもない。</h3>
-          <p>オルタナガレージは、愛車を雨風と雪から守るだけでなく、その場で整備・カスタムできる「作業のできるガレージ」です。車ガレージとバイク2〜8号は多雪型（積雪100cm対応）、バイク1号は豪雪型です。</p>
+          <p>オルタナガレージは、愛車を雨風と雪から守るだけでなく、その場で整備・カスタムできる「作業のできるガレージ」です。車ガレージとバイクガレージは多雪型（積雪100cm対応）です。</p>
           <ul class="points">
             <li>
               <span class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
@@ -2020,7 +2054,7 @@
             </li>
             <li>
               <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5v-7z"/><path d="M3 8.5 12 13l9-4.5M12 13v7"/></svg></span>
-              <div><b>倉庫・併用利用も可</b><span>用途によらず同じ月額です（<a href="#price" class="text-link">料金</a>）。</span></div>
+              <div><b>倉庫のみの利用でも契約できます</b><span>区画に車両を置かない倉庫のみの利用でもご契約いただけます。用途によらず同じ月額で、フリーガレージも全契約者と同じく使えます（<a href="#price" class="text-link">料金</a>）。</span></div>
             </li>
           </ul>
         </div>
@@ -2048,7 +2082,7 @@
               <tr><th>サイズ</th><td>開口 約3.3m × 奥行 約6.3m × 高さ 約2.7m（本体幅 3.63m／フリーガレージと同一仕様）</td></tr>
               <tr><th>仕様</th><td>多雪型（積雪100cm対応）／換気ファン用パネル付き</td></tr>
               <tr><th>内装</th><td>落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）</td></tr>
-              <tr><th>設備</th><td>100V電源・エアー配管<br /><span class="note">200V電源の追加が可能です。費用と条件はお問い合わせください</span></td></tr>
+              <tr><th>設備</th><td>100V電源・エアー配管／<br /><span class="note">200V電源の追加が可能です。費用と条件はお問い合わせください</span></td></tr>
             </table>
             <div class="price-row">
               <span class="yen">¥60,000</span><span class="per">/ 月・通常契約</span>
@@ -2067,10 +2101,10 @@
             <h3>バイクガレージ 1〜8号</h3>
             <p class="desc">独立区画で、近隣のバイクボックスよりひと回り広く、ヘルメットや用品の収納にも余裕があります。</p>
             <table class="spec">
-              <tr><th>サイズ</th><td>間口 約1.5m × 奥行 約3.1m（1号）<br />間口 約1.8m × 奥行 約3.1m（2〜8号）<br />内高 約2.18m（ハイルーフ仕様・全高 約2.39m）</td></tr>
-              <tr><th>仕様</th><td>ハイルーフ仕様／1号：豪雪型、2〜8号：多雪型（積雪100cm対応）</td></tr>
+              <tr><th>サイズ</th><td>間口 約1.5m × 奥行 約3.1m（1号）／<br />間口 約1.8m × 奥行 約3.1m（2〜8号）<br />内高 約2.18m（ハイルーフ仕様・全高 約2.39m）</td></tr>
+              <tr><th>仕様</th><td>ハイルーフ仕様／多雪型（積雪100cm対応）</td></tr>
               <tr><th>内装</th><td>落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）</td></tr>
-              <tr><th>設備</th><td>後面棚（Dセット）標準装備（全8区画・側面棚なし）<br />電源・エアー配管</td></tr>
+              <tr><th>設備</th><td>後面棚（Dセット）標準装備（全8区画・側面棚なし）<br /><span class="note">後面棚は区画の奥の壁面に付く棚で、ヘルメットや用品の収納に使えます</span><br />電源・エアー配管</td></tr>
             </table>
             <div class="price-row">
               <span class="yen">¥20,000</span><span class="per">/ 月・通常契約</span>
@@ -2155,7 +2189,7 @@
       <div class="sec-head">
         <p class="no en">FREE GARAGE — No.0</p>
         <h2>フリーガレージ ― 全契約者が24時間使える共用作業場</h2>
-        <p>全契約者共用の区画です。車・バイクどちらの契約者も、カードキーで24時間利用できます。ここには水道・洗車設備を備え、洗車や流し台の利用ができます。</p>
+        <p>全契約者共用の区画です。車・バイクの契約者はもちろん、区画を倉庫としてのみ使う契約者も、カードキーで24時間利用できます。倉庫のみの契約の方も、お車で荷物を運んできて、そのままフリーガレージで洗車やタイヤ交換などの作業ができます。ここには水道・洗車設備を備え、洗車や流し台の利用ができます。</p>
         <p style="margin-top:12px">白い壁・天井と黒い防滑エポキシ床にハニカムLED照明を組み合わせ、部品や汚れも見分けやすい明るい作業場にします。屋内なので、雨や雪の日でも天候を気にせず作業できます。</p>
       </div>
       <div class="free-grid">
@@ -2184,7 +2218,7 @@
             <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div>Wi-Fi<small>作業中の調べものや動画視聴にも</small></div><button type="button" class="more" data-detail="equip-wifi" aria-haspopup="dialog" aria-label="Wi-Fiの説明を開く">説明 ›</button></li>
           </ul>
           <div style="margin:18px 0 0;padding:16px 18px;border:1px solid var(--gold);border-radius:12px;background:rgba(176,141,79,.12)">
-            <p style="margin:0 0 6px;font-weight:900;color:var(--on-dark);font-size:.98rem">タイヤ交換から保管まで、その場で完結</p>
+            <p style="margin:0 0 6px;font-weight:900;color:var(--on-dark);font-size:.98rem">フリーガレージでタイヤ交換、外したタイヤは自分の区画に保管</p>
             <p style="margin:0;font-size:.9rem;color:var(--on-dark-2)">フリーガレージで ポータブルカーリフト QuickJack（クイックジャック）とコンプレッサーを使ってタイヤ交換ができ、外したタイヤは高圧洗浄機や水道で洗浄してから、自分のガレージにそのまま保管して退出できます。汚れたタイヤを車に積んで持ち帰る必要がなく、自宅に保管場所を用意する必要もありません。シーズンオフのタイヤ保管にも便利です。</p>
           </div>
           <p style="margin:18px 0 0;padding:14px 16px;border:1px solid #5a5e47;border-radius:12px;font-size:.9rem;color:var(--on-dark-2)"><b style="color:var(--on-dark)">フリーガレージ使用中の水道利用について：</b>フリーガレージをどなたかが使用している最中に水道を使いたくなった場合は、トラブル防止のため、使用中の方に一言お声がけのうえ、シャッターではなく開き戸の方から入ってご利用ください。作業中の方のスペースや動線を妨げないよう、譲り合ってお使いください。</p>
@@ -2372,7 +2406,7 @@
           <h2 style="font-size:1.5rem">ご契約までの流れ（予定）</h2>
         </div>
         <div class="flow flow-6">
-          <div class="step"><span class="n">01</span><h3>お申し込み（QRコード）</h3><p>QRコードから<a href="#apply-form" class="text-link">申込フォーム</a>へ進み、氏名・電話番号・メールアドレス、登録車両（車種・ナンバーなど）、希望区画・開始希望日、希望契約方法（通常契約／終了日確定契約。終了日確定契約の場合は終了希望日も）をご自身で入力いただきます。</p></div>
+          <div class="step"><span class="n">01</span><h3>お申し込み（QRコード）</h3><p>QRコードから<a href="#apply-form" class="text-link">申込フォーム</a>へ進み、氏名・電話番号・メールアドレス、利用形態、登録車両（車種・ナンバーなど）、希望区画・開始希望日、希望契約方法（通常契約／終了日確定契約。終了日確定契約の場合は終了希望日も）をご自身で入力いただきます。登録車両の入力は、利用形態にかかわらず必須です。倉庫利用のみの方もお申し込みいただけます。その場合は、区画に保管する車両ではなく、ガレージへお越しの際やフリーガレージで使う車両をご入力ください。</p></div>
           <div class="step"><span class="n">02</span><h3>本人確認・ご契約</h3><p>本人確認は、顔写真付き書類1点の写真の提出で行います（運転免許証は両面、マイナンバーカードは表面のみ）。あわせて、支払い登録（口座振替・クレジットカード）の名義が申込者ご本人と一致することを確認します。写真は、当方からのご案内メール（alternagarage@gmail.com）への返信に添付してお送りください。そのうえで、<a href="#terms" class="text-link">利用規約</a>に同意のうえ、電子契約で完結します。現地に来なくても手続きできます。</p></div>
           <div class="step"><span class="n">03</span><h3>賃料のご入金（2か月分前払い）</h3><p>ご予約・ご契約の確定には、契約方法を問わず賃料2か月分を前払いいただきます（通常のお申し込みも空室待ち予約も同じです）。金額は区画と契約方法で決まります（車：通常契約 ¥120,000／終了日確定契約 ¥110,000、バイク：通常契約 ¥40,000／終了日確定契約 ¥36,000）。決済リンクからご入金いただき、確認後に次のステップへ進みます。前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。現金でのお支払いは受け付けておりません。</p></div>
           <div class="step"><span class="n">04</span><h3>決済方法の登録</h3><p>口座振替（収納代行会社のネット口座振替受付で、銀行の認証により申し込み完了）・クレジットカード（Stripeの決済ページで登録し、月額の定期課金）から選択し、各サービスの公式画面で登録いただきます。登録する口座・カードの名義は、申込者ご本人と一致するものをご登録ください（本人確認として、名義の一致を確認します）。口座番号・カード番号を当サイトで集めることはなく、カード番号はStripe側が保管して当方には残りません。登録リンクは契約手続きのご案内メールでお送りします。</p></div>
@@ -2493,15 +2527,15 @@
           </details>
           <details class="faq">
             <summary>敷金・礼金などはかかりますか？</summary>
-            <div class="a">いいえ、敷金・礼金・更新料・仲介手数料・事務手数料はいただきません。ただし、ご予約・ご契約の確定時に賃料2か月分を前払いいただきます（利用開始月の賃料（日割り）から順に充てるため、追加の初期費用ではありません）。金額は<a href="#price" class="text-link">料金欄</a>、前払いの扱いは<a href="#waitlist" class="text-link">空室待ち予約ページ</a>をご覧ください。</div>
+            <div class="a">いいえ、敷金・礼金・更新料・仲介手数料・事務手数料はいただきません。ご予約・ご契約の確定時にいただく「予約前払い」は、契約賃料2か月分そのもので、賃料とは別に発生する追加の初期費用ではありません。前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。金額は<a href="#price" class="text-link">料金欄</a>、前払いの扱いは<a href="#waitlist" class="text-link">空室待ち予約ページ</a>をご覧ください。</div>
           </details>
           <details class="faq">
             <summary>倉庫として使えますか？</summary>
-            <div class="a">はい。車両の保管だけでなく、物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）や、車両と物品の併用も可能です。月額は用途によらず同額で、倉庫利用のみの契約者もフリーガレージをご利用いただけます。保管できるのは契約者ご本人の所有物に限ります（危険物・腐敗物・貴重品などは保管できません）。</div>
+            <div class="a">はい。車両の保管だけでなく、物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）や、車両と物品の併用も可能です。区画に車両を置かない「倉庫利用のみ」でも、ご契約・ご登録いただけます。月額は用途によらず同額で、倉庫利用のみの契約者もフリーガレージをご利用いただけます。荷物の搬入にはお車でお越しになることがほとんどですし、フリーガレージを使えば洗車やタイヤ交換などもその場で行えます。お申し込みの際は、登録車両のご記入が必須です。倉庫利用のみの方は、保管する車両の代わりに、お越しの際やフリーガレージで使う車両を申込フォームの車両欄にご記入ください。保管できるのは契約者ご本人の所有物に限ります（危険物・腐敗物・貴重品などは保管できません）。</div>
           </details>
           <details class="faq">
             <summary>冬の雪の日でも出入りできますか？</summary>
-            <div class="a">車ガレージとバイク2〜8号は多雪型（積雪100cm対応）、バイク1号は豪雪型です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪の際は出入りにお時間をいただく場合があり、各区画シャッター前の雪寄せにご協力をお願いすることがあります。</div>
+            <div class="a">車ガレージとバイクガレージは多雪型（積雪100cm対応）です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪の際は出入りにお時間をいただく場合があり、各区画シャッター前の雪寄せにご協力をお願いすることがあります。</div>
           </details>
         </div>
       </div>
@@ -2547,10 +2581,10 @@
             <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第1条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
           </article>
 
-          <article id="terms-2" data-summary="1. 申込はフォーム入力。決済登録は案内メールから。&#10;2. 本人確認は顔写真付き書類1点。免許証は両面。&#10;　マイナンバーカードは表面のみ。名義は本人と一致、電子契約。&#10;3. 通常契約は1年更新。終了日確定は最長12か月・更新なし。&#10;　最低2か月。開始月は日割り。&#10;4. 空室待ちは募集開始後に常時受付（現在は開始前）。&#10;　3か月前から確認、返事期限7日。前払い2か月で確定、返金なし。&#10;5. 入金と決済登録の完了で利用開始。&#10;6. 虚偽の申込はお断り・解除もあり。">
+          <article id="terms-2" data-summary="1. 申込はフォーム入力。登録車両は必須。&#10;　倉庫のみの方は、来場・フリーガレージ用車両を登録。決済登録は案内メールから。&#10;2. 本人確認は顔写真付き書類1点。免許証は両面。&#10;　マイナンバーカードは表面のみ。名義は本人と一致、電子契約。&#10;3. 通常契約は1年更新。終了日確定は最長12か月・更新なし。&#10;　最低2か月。開始月は日割り。&#10;4. 空室待ちは募集開始後に常時受付（現在は開始前）。&#10;　3か月前から確認、返事期限7日。前払い2か月で確定、返金なし。&#10;5. 入金と決済登録の完了で利用開始。&#10;6. 虚偽の申込はお断り・解除もあり。">
             <h3><span class="art-no">第2条</span>お申し込みとご契約</h3>
             <ol>
-              <li>お申し込みは、QRコードから案内する申込フォームに、氏名・電話番号・メールアドレス・登録車両（車種・ナンバーなど）・希望区画・開始希望日・希望契約方法（通常契約／終了日確定契約。終了日確定契約の場合は終了希望日も）をご自身で入力いただく形で行います。決済方法（口座振替／クレジットカード）の登録リンクは、契約手続きのご案内メールでお送りします。</li>
+              <li>お申し込みは、QRコードから案内する申込フォームに、氏名・電話番号・メールアドレス・利用形態・登録車両（車種・ナンバーなど）・希望区画・開始希望日・希望契約方法（通常契約／終了日確定契約。終了日確定契約の場合は終了希望日も）をご自身で入力いただく形で行います。登録車両の入力は必須です。倉庫利用のみ（区画に車両を置かない使い方）の場合もお申し込みいただけます。その場合は、区画に保管する車両ではなく、ガレージへお越しの際やフリーガレージで使用する車両をご入力ください（後からの追加登録もできます）。決済方法（口座振替／クレジットカード）の登録リンクは、契約手続きのご案内メールでお送りします。</li>
               <li>本人確認は、顔写真付き書類1点の写真のご提出で行います。運転免許証の場合は両面、マイナンバーカードの場合は表面のみの写真をお送りください。写真は、当方からのご案内メール（alternagarage@gmail.com）への返信に添付してお送りください。あわせて、支払い登録（口座振替・クレジットカード）の名義が申込者ご本人と一致することを確認します。契約書は電子契約で締結します。</li>
               <li>契約方法は、通常契約と終了日確定契約（契約時に終了日を決める契約）からお選びいただきます。車・バイクとも同じ契約方法です。通常契約の契約期間は1年で更新し、終了日確定契約は最長12か月で更新はなく、最低契約期間は2か月です。最低2か月などの契約期間は開始日から数え、期間の末日は、その満了日が属する月の末日とします（月末締め）。利用開始月の賃料は、開始日からの日割りとします。</li>
               <li>終了日確定契約では終了日を公開し、募集開始後は常時空室待ちを受け付けます（現在は受付開始前です）。入居確認は終了日3か月前から順次メールで行います。返事期限は7日で、無返事の場合は次の順番へご案内します。本人確認・承認後の賃料2か月分の前払い（車 通常120,000円／終了日確定110,000円、バイク 通常40,000円／終了日確定36,000円）で予約確定となり、前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。現在の契約は終了日に終了し、延長はありません。現在の契約者も優先されず、続けて使いたい場合は他の方と同じ条件で空室待ち予約が必要です。予約確定後のキャンセルでは前払い2か月分を返金しません。空室待ちの流れの詳細は<a href="#waitlist" class="text-link">空室待ち予約ページ</a>をご覧ください。</li>
@@ -2587,7 +2621,7 @@
           <article id="terms-5" data-summary="1. 車両保管・軽整備、倉庫利用、併用可。住居・宿泊・店舗は不可。&#10;2. 保管は本人の所有物のみ（禁止物を除く）。他人の預かりは不可。&#10;3. 寄託ではなく場所の貸し。搬入出と管理は本人の責任。&#10;4. 床荷重の上限なし。重機の乗り入れは禁止、重量物は事前相談。&#10;5. 電源・エアー配管あり。洗車はフリーガレージ推奨、水濡れは自己責任。&#10;6. 床はシャッター側へ傾斜。流した液体と区画の清掃は本人の負担。&#10;7. 火気禁止。騒音・臭気・振動のある作業も禁止。&#10;8. 構造部材への穴あけ・改造は禁止。&#10;　内装は許可制。退去時は原状回復か補修費＋補修期間分の補填。&#10;9. ヤードは転回のみ。作業はフリーガレージで。">
             <h3><span class="art-no">第5条</span>貸し区画の使い方</h3>
             <ol>
-              <li>貸し区画は、次のいずれの目的でもご利用いただけます。車ガレージ・バイクガレージのどちらの区画でも同じです。<br />（1）契約車両（バイク）の保管と軽整備<br />（2）物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）<br />（3）車両と物品の併用<br />居住・宿泊・営業店舗としての利用はできません。</li>
+              <li>貸し区画は、次のいずれの目的でもご利用いただけます。車ガレージ・バイクガレージのどちらの区画でも同じです。<br />（1）契約車両（バイク）の保管と軽整備<br />（2）物品の保管（倉庫利用。事業用の在庫・資材の保管も含みます）<br />（3）車両と物品の併用<br />居住・宿泊・営業店舗としての利用はできません。倉庫利用のみの場合も、荷物の搬入のためにお車でお越しいただくことができ、フリーガレージの利用権は他の契約と同様に付きます。</li>
               <li>倉庫利用で保管できるのは、第7条の禁止物に当たらない、<b>契約者ご本人の所有物</b>に限ります。第三者の物品を預かる利用はできません。</li>
               <li>本契約はスペースの賃貸であり、<b>物品の寄託契約ではありません</b>。物品の搬入・搬出は契約者ご本人が行い、当施設が物品の受け取り・引き渡しを行うことはありません。保管物品の管理は契約者の責任となります（第11条）。</li>
               <li>区画の床は土間（地盤に直接打つコンクリート床）のため、床荷重の数値上限は設けません。ただし、<b>フォークリフト等の重機の乗り入れは禁止</b>します。大型金庫・機械類・大量の飲料ケース等、特に重量のある物品を保管する場合は、集中荷重で土間にひびが入るおそれがあるため、事前に当施設へご相談ください。</li>
@@ -2603,7 +2637,7 @@
           <article id="terms-6" data-summary="1. 全契約者が24時間使える共用スペース。入室はカードキーで履歴記録。&#10;2. 予約は会員ページで14日先まで、1回3時間まで。&#10;　直近は合計3時間まで、先は1件まで。&#10;3. 共用設備は譲り合って使用。工具類は元の場所へ戻す。&#10;4. 利用後は清掃し元に戻す。破損・不具合は速やかに連絡。&#10;5. 使用中に水道のみ使うときは声をかけ開き戸から入室。&#10;6. 設備でのケガ・損傷は自己責任。昇降設備は慎重に扱う。">
             <h3><span class="art-no">第6条</span>フリーガレージ（共用）</h3>
             <ol>
-              <li>フリーガレージは、車・バイクの契約者はもちろん、倉庫利用のみの契約者も<b>24時間</b>利用できる共用スペースです。カードキーで入室し、入退室の履歴が記録されます。</li>
+              <li>フリーガレージは、車・バイクの契約者はもちろん、倉庫利用のみの契約者も<b>24時間</b>利用できる共用スペースです。カードキーで入室し、入退室の履歴が記録されます。フリーガレージで作業する車両は、申込時に登録した車両（倉庫利用のみの場合は、来場・フリーガレージ用として登録した車両を含みます）に限ります。登録のない車両で作業する場合は、事前に追加登録をお願いします。</li>
               <li>予約は会員ページから行います。予約できるのは今日から14日先までで、1回最大3時間です。24時間以内に始まる予約は合計3時間まで、24時間より先の予約は別に1件まで持てます。</li>
               <li>共用設備（QuickJack、高圧洗浄機、コンプレッサー、流し台・温水、単相200V・100V電源、電動シャッター、貸出工具、ジャンプスターター、洗車用品、Wi-Fi等）は、取扱方法を守り、他の契約者と譲り合ってご利用ください。貸出工具・洗車用品は、利用後に元の位置へ戻してください。</li>
               <li>利用後は清掃し、工具・設備を元の位置に戻してください。設備を破損させた場合、または設備の不具合・破損を発見した場合は、速やかに当施設までご連絡ください。</li>
@@ -2617,7 +2651,7 @@
             <h3><span class="art-no">第7条</span>禁止事項</h3>
             <ul>
               <li>契約区画・カードキーの第三者への転貸・譲渡</li>
-              <li>第5条に定める目的の範囲を超える使用、契約していない車両・物品の持ち込み、敷地内への無断駐車</li>
+              <li>第5条に定める目的の範囲を超える使用、契約していない車両・物品の持ち込み（倉庫利用のみの契約で、来場・フリーガレージ用として登録した車両の乗り入れは含みません）、敷地内への無断駐車</li>
               <li>次の物品の保管
                 <ul>
                   <li>危険物（ガソリン・灯油等の燃料、ガスボンベ、塗料・溶剤、花火、その他消防法に定める危険物）</li>
@@ -2626,8 +2660,7 @@
                   <li>動物・植物</li>
                   <li>現金・有価証券・貴金属等の貴重品（万一保管した場合も、盗難・滅失について当施設は責任を負いません）</li>
                   <li>その他、当施設が保管に適さないと認めるもの</li>
-                </ul>
-              </li>
+                </ul></li>
               <li>ヤード（転回スペース）での洗車・整備等の作業（車両の出入り・転回を除く）</li>
               <li>敷地内での火気使用・喫煙（指定場所以外）・花火等</li>
               <li>防犯カメラ・警備設備の妨害、破損</li>
@@ -2644,9 +2677,9 @@
             <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第8条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
           </article>
 
-          <article id="terms-9" data-summary="多雪型（積雪100cm対応）。バイク1号は豪雪型。&#10;除雪体制は開業までに決めて案内します。&#10;大雪時は出入りが遅れることも。雪寄せにご協力を。">
+          <article id="terms-9" data-summary="車・バイクとも多雪型（積雪100cm対応）。&#10;除雪体制は開業までに決めて案内します。&#10;大雪時は出入りが遅れることも。雪寄せにご協力を。">
             <h3><span class="art-no">第9条</span>冬季・除雪について</h3>
-            <p>車ガレージとバイク2〜8号は多雪型（積雪100cm対応）、バイク1号は豪雪型です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪等の際は出入りにお時間をいただく場合があります。各区画シャッター前の雪寄せは、契約者のご協力をお願いすることがあります。</p>
+            <p>車ガレージとバイクガレージは多雪型（積雪100cm対応）です。冬季の除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。大雪・吹雪等の際は出入りにお時間をいただく場合があります。各区画シャッター前の雪寄せは、契約者のご協力をお願いすることがあります。</p>
             <label class="art-check"><input type="checkbox" class="art-confirm" aria-label="第9条の内容を確認しました" /><span><b>内容を確認しました</b></span></label>
           </article>
 
@@ -2833,7 +2866,7 @@
       <div class="sec-head">
         <p class="no en">APPLICATION FORM</p>
         <h2>お申し込みフォーム</h2>
-        <p>現在は申込受付開始前です。希望区画と希望契約方法を選ぶと、フォーム内に月額賃料と予約前払い（2か月分）の金額が表示されます。利用規約は下記のリンクからご確認いただけます。</p>
+        <p>現在は申込受付開始前です。希望区画と希望契約方法を選ぶと、フォーム内に月額賃料と予約前払い（2か月分）の金額が表示されます。<b>区画に車両を置かない「倉庫利用のみ」でもお申し込みいただけます</b>（フリーガレージもご利用いただけます）。利用規約は下記のリンクからご確認いただけます。</p>
       </div>
       <div class="contact">
         <form class="cform" id="applyForm" style="margin:0 auto">
@@ -2853,23 +2886,23 @@
             <input id="afEmail" name="email" type="email" autocomplete="email" placeholder="例：example@mail.jp" required />
           </div>
           <div class="field">
-            <label for="afUse">利用形態</label>
-            <select id="afUse" name="利用形態">
+            <label for="afUse">利用形態<span class="req">必須</span></label>
+            <select id="afUse" name="利用形態" required>
               <option value="">選択してください</option>
               <option>車両の保管</option>
               <option>車両の保管と物品の保管（併用）</option>
               <option>倉庫利用のみ（車両なし）</option>
             </select>
-            <p style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">車両を置かず、物品の保管（倉庫利用）のみでご利用の場合は「倉庫利用のみ（車両なし）」を選んでください。その場合、次の登録車両の入力は不要です。</p>
+            <p style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">車両を置かず、物品の保管（倉庫利用）のみでご利用の場合は「倉庫利用のみ（車両なし）」を選んでください。その場合も登録車両の入力は必須です。保管する車両の代わりに、ガレージへお越しの際やフリーガレージで使う車両を、下の車両欄にご記入ください。</p>
           </div>
           <div class="field">
-            <label for="afVehicle">登録車両（車種／ナンバー）<span class="req" id="afVehicleReq">必須</span></label>
+            <label for="afVehicle"><span id="afVehicleLabel">登録車両（保管する車両／車種・ナンバー）</span><span class="req" id="afVehicleReq">必須</span></label>
             <input id="afVehicle" name="登録車両（車種／ナンバー）" type="text" value="／" placeholder="例：トヨタ ハイエース／品川 300 あ 12-34" required />
-            <p style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">あらかじめ入力されている「／」の前に車種、「／」の後ろにナンバーを入力してください。（例：トヨタ ハイエース／品川 300 あ 12-34）</p>
+            <p id="afVehicleHelp" style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">あらかじめ入力されている「／」の前に車種、「／」の後ろにナンバーを入力してください。（例：トヨタ ハイエース／品川 300 あ 12-34）</p>
           </div>
           <div class="field" style="margin-bottom:10px">
             <label>その他の利用車両（任意）</label>
-            <p style="margin:0;color:var(--on-dark-2);font-size:.85rem">登録車両のほかに、利用することのある車があればご入力ください（台数に上限はありません。入力欄が足りない場合は備考欄にご記入ください）。</p>
+            <p style="margin:0;color:var(--on-dark-2);font-size:.85rem">登録車両のほかに、利用することのある車があればご入力ください（台数に上限はありません。入力欄が足りない場合は備考欄にご記入ください）。倉庫利用のみの方も、来場やフリーガレージで使う車両が複数ある場合はこちらにご記入ください。</p>
           </div>
           <div class="field">
             <label for="afOther1">その他の車両 1台目（車種／ナンバー）</label>
@@ -2922,12 +2955,13 @@
               </select>
             </div>
             <div class="field">
-              <label for="afEnd">終了希望日（終了日確定契約の場合）</label>
+              <label for="afEnd">終了希望日（終了日確定契約の場合）<span class="req" id="afEndReq" hidden>必須</span></label>
               <input id="afEnd" name="終了希望日" type="date" />
+              <p style="margin:6px 0 0;color:var(--on-dark-2);font-size:.85rem">終了日確定契約を選んだ場合は必須です。契約期間は2〜12か月です（開始月から終了月までで数えます）。通常契約の場合は入力不要です。</p>
             </div>
           </div>
           <div id="applyAmounts" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 2px;margin:0 0 14px">
-            <p style="margin:0;font-weight:900">お支払い金額（月額賃料・予約前払い）</p>
+            <p style="margin:0;font-weight:900">お支払い金額（月額賃料・前払い額）</p>
             <ul style="margin:8px 0 0;padding-left:1.3em">
               <li>車ガレージ・通常契約：月額 ¥60,000／予約前払い（2か月分）¥120,000</li>
               <li>車ガレージ・終了日確定契約：月額 ¥55,000／予約前払い（2か月分）¥110,000</li>
@@ -2956,7 +2990,7 @@
       <div class="sec-head">
         <p class="no en">WAITLIST RESERVATION</p>
         <h2>空室待ち予約</h2>
-        <p>終了日確定契約では終了日を公開し、<strong>募集開始後は、メールアドレスで常時空室待ちを受け付けます</strong>。空室待ちへの登録だけでは予約は確定しません。入居確認は終了日3か月前から順次メールで行います。入居確認のメールが届いた後、本人確認・承認・賃料2か月分の前払いを経て予約確定となり、前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。現在は開業準備中で、正式な受付は開始前です。</p>
+        <p>終了日確定契約では終了日を公開し、<strong>募集開始後は、メールアドレスで常時空室待ちを受け付けます</strong>。空室待ちへの登録だけでは予約は確定しません。入居確認は終了日3か月前から順次メールで行います。入居確認のメールが届いた後、本人確認・承認・賃料2か月分の前払いを経て予約確定となり、前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。<strong>区画に車両を置かない「倉庫利用のみ」でのご利用も、同じ条件で空室待ち登録いただけます</strong>（フリーガレージもご利用いただけます）。現在は開業準備中で、正式な受付は開始前です。</p>
       </div>
 
       <div class="flow">
@@ -2991,6 +3025,16 @@
                 <option>車ガレージ</option>
                 <option>バイクガレージ</option>
               </select>
+            </div>
+            <div class="field">
+              <label for="wlUse">利用形態</label>
+              <select id="wlUse" name="利用形態">
+                <option value="">選択してください（任意）</option>
+                <option>車両の保管</option>
+                <option>車両の保管と物品の保管（併用）</option>
+                <option>倉庫利用のみ（車両なし）</option>
+              </select>
+              <p class="cform-note" style="margin-top:6px">倉庫利用のみ（区画に車両を置かない使い方）でも空室待ち登録いただけます。フリーガレージは、倉庫のみの方も含め全契約者が使えます。</p>
             </div>
             <div class="field">
               <label for="wlNumber">希望の番号（任意）</label>
@@ -3036,7 +3080,7 @@
             </div>
             <div class="field">
               <label for="wlNote">備考（任意）</label>
-              <textarea id="wlNote" name="備考" rows="4" placeholder="車両・保管物のことなど"></textarea>
+              <textarea id="wlNote" name="備考" rows="4" placeholder="車両・保管物のことなど（倉庫のみの方は、来場・フリーガレージで使う車両があればご記入ください）"></textarea>
             </div>
             <button class="btn btn-accent cform-submit" type="submit" disabled aria-disabled="true">受付開始前（送信できません）</button>
             <p class="cform-note">ご登録いただいたメールアドレスは、空室待ちの入居確認と、予約・契約手続きのご案内に使用します。入居が決まった後の正式なお申し込みは、<a href="#apply-form" class="text-link">申込フォーム</a>から行います。</p>
@@ -3051,6 +3095,7 @@
             <li><b>入居確認：</b>入居確認は終了日3か月前から順次メールで行います。確認順は先着順が基本ですが、通常契約希望者を終了日確定契約希望者より優先します。希望番号の指定の有無で順番は変わりません。</li>
             <li><b>延長なし：</b>終了日確定契約は終了日に終了します。現在の契約者も優先されず、続けて使いたい場合は他の方と同じ条件で空室待ち予約をし、本人確認・承認・賃料2か月分の前払いで予約が確定します。前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。</li>
             <li><b>前払いとキャンセル：</b>本人確認・承認・賃料2か月分の前払いで予約が確定します（通常のお申し込みも空室待ち予約も同じです）。前払い分は、利用開始月の賃料（開始日からの日割り）、2か月目の賃料の順に充て、余りがある場合は3か月目の賃料に充てます。予約確定後にキャンセルした場合は、前払いいただいた2か月分は返金いたしません。</li>
+            <li><b>倉庫のみの利用：</b>区画に車両を置かない倉庫利用のみでも、登録・契約いただけます。フリーガレージも使えます。正式なお申し込みの際は、登録車両として、来場・フリーガレージで使う車両のご記入が必要です。</li>
           </ul>
           <div class="waitlist-amounts">
             <h3>予約前払い（2か月分）</h3>
@@ -3156,6 +3201,7 @@
 
       <div class="member-block member-reserve" id="member-reserve">
         <h3>フリーガレージ予約</h3>
+        <p class="member-block-lead">今日から14日先まで予約できます。ご希望の日時を選んで、1回最大3時間までご利用いただけます。</p>
         <div class="contact">
         <form class="cform" id="reserveForm" style="margin:0 auto">
           <div class="cform-grid">
@@ -3601,21 +3647,30 @@
     /* 車両欄：区切りの「／」があらかじめ入力された状態にし、車種は「／」の前、ナンバーは「／」の後ろに入力してもらう。「／」だけ（空白・スラッシュのみ）の欄は未入力として扱う */
     function vehEmpty(v){ return (v || '').replace(/[\s／/]/g, '') === ''; }
     var vehMain = document.getElementById('afVehicle');
-    /* 利用形態が「倉庫利用のみ（車両なし）」のときは、登録車両を任意にして未入力でも申し込めるようにする */
+    /* 登録車両は利用形態にかかわらず必須。利用形態が「倉庫利用のみ（車両なし）」のときは、
+       車両欄の見出しと案内を「来場・フリーガレージ利用車両」に切り替えるが、必須の扱いは変わらない */
     var afUse = document.getElementById('afUse');
     function storageOnly(){
       return !!(afUse && afUse.value === '倉庫利用のみ（車両なし）');
     }
     function syncVehValidity(){
       if(!vehMain){ return; }
-      if(storageOnly()){ vehMain.setCustomValidity(''); return; }
+
       vehMain.setCustomValidity(vehEmpty(vehMain.value) ? '登録車両を入力してください（「／」の前に車種、後ろにナンバー）' : '');
     }
     function syncVehicleRequired(){
       var only = storageOnly();
-      if(vehMain){ vehMain.required = !only; }
+      if(vehMain){ vehMain.required = true; }
       var vehReqBadge = document.getElementById('afVehicleReq');
-      if(vehReqBadge){ vehReqBadge.textContent = only ? '任意' : '必須'; }
+      if(vehReqBadge){ vehReqBadge.textContent = '必須'; }
+      var vehLabel = document.getElementById('afVehicleLabel');
+      if(vehLabel){ vehLabel.textContent = only ? '登録車両（来場・フリーガレージ利用車両／車種・ナンバー）' : '登録車両（保管する車両／車種・ナンバー）'; }
+      var vehHelp = document.getElementById('afVehicleHelp');
+      if(vehHelp){
+        vehHelp.textContent = only
+          ? '倉庫利用のみの方も、登録車両の入力は必須です。区画に保管する車両の代わりに、お越しの際やフリーガレージで使う車両を、「／」の前に車種、後ろにナンバーでご記入ください。後からの追加登録もできます。（例：トヨタ ハイエース／品川 300 あ 12-34）'
+          : 'あらかじめ入力されている「／」の前に車種、「／」の後ろにナンバーを入力してください。（例：トヨタ ハイエース／品川 300 あ 12-34）';
+      }
       syncVehValidity();
     }
     if(afUse){
@@ -3692,12 +3747,19 @@
       if(selected && selected.disabled){
         wlPeriod.value = '';
       }
+      /* 選べる期間を絞るだけでなく、組み合わせが合わない値が入っていたら
+         送信できないよう、期間欄に検証メッセージも付ける */
+      var selVal = wlPeriod.value;
+      var mismatch = (isNormal && selVal !== '' && selVal.indexOf('12か月以上') !== 0)
+        || (isFixed && selVal.indexOf('12か月以上') === 0);
+      wlPeriod.setCustomValidity(mismatch ? '契約方法と合う契約期間を選んでください（通常契約は「12か月以上」、終了日確定契約は2〜12か月）' : '');
     }
     if(wlContract && wlPeriod){
       wlContract.addEventListener('change', function(){
         wlPeriod.value = '';
         updateWlPeriod();
       });
+      wlPeriod.addEventListener('change', updateWlPeriod);
       updateWlPeriod();
     }
 
@@ -3723,7 +3785,49 @@
     if(afUnit){ afUnit.addEventListener('change', updateApplyAmount); }
     if(afContract){ afContract.addEventListener('change', updateApplyAmount); }
     updateApplyAmount();
+
+    /* 申込フォーム：終了日確定契約のときだけ終了希望日を必須にし、
+       期間（開始月から終了月までを月末締めで数えた月数）が2〜12か月に
+       収まるかチェックする。通常契約では終了希望日は任意のまま */
+    var afStart = document.getElementById('afStart');
+    var afEnd = document.getElementById('afEnd');
+    var afEndReq = document.getElementById('afEndReq');
+    function syncAfEnd(){
+      var isFixed = !!(afContract && afContract.value === '終了日確定契約');
+      if(afEnd){ afEnd.required = isFixed; }
+      if(afEndReq){ afEndReq.hidden = !isFixed; }
+      if(afEnd){
+        if(isFixed && !afEnd.value){
+          afEnd.setCustomValidity('終了日確定契約では終了希望日を入力してください');
+        }else if(isFixed){
+          afEnd.setCustomValidity(applyFixedPeriodError(afStart ? afStart.value : '', afEnd.value));
+        }else{
+          afEnd.setCustomValidity('');
+        }
+      }
+    }
+    if(afContract){ afContract.addEventListener('change', syncAfEnd); }
+    if(afStart){ afStart.addEventListener('change', syncAfEnd); afStart.addEventListener('input', syncAfEnd); }
+    if(afEnd){ afEnd.addEventListener('change', syncAfEnd); afEnd.addEventListener('input', syncAfEnd); }
+    syncAfEnd();
   })();
+
+  /* 終了日確定契約の期間チェック：開始月から終了月までの月数（月末締めで数える）が
+     2〜12か月に収まるか。問題があれば案内文を、なければ空文字を返す */
+  function applyFixedPeriodError(startVal, endVal){
+    if(!startVal || !endVal){ return ''; }
+    var s = startVal.split('-'), e = endVal.split('-');
+    if(s.length !== 3 || e.length !== 3){ return ''; }
+    var sd = new Date(+s[0], +s[1] - 1, +s[2]);
+    var ed = new Date(+e[0], +e[1] - 1, +e[2]);
+    if(isNaN(sd.getTime()) || isNaN(ed.getTime())){ return ''; }
+    if(ed <= sd){ return '終了希望日は、利用開始希望日より後の日付をお選びください。'; }
+    var months = (+e[0] - +s[0]) * 12 + (+e[1] - +s[1]) + 1;
+    if(months < 2 || months > 12){
+      return '終了日確定契約の期間は2〜12か月です。いまの組み合わせは開始月から数えて' + months + 'か月になります。2〜12か月になるよう、終了希望日をお選びください。';
+    }
+    return '';
+  }
 </script>
 <script>
   /* 詳細ダイアログ：区画カード／空き状況の区画／設備の項目／料金の行／規約の要約をクリックで開く */
@@ -3855,10 +3959,10 @@
           ['サイズ', narrow === 'all' ? '間口 約1.5m × 奥行 約3.1m・約4.7㎡（1号）／間口 約1.8m × 奥行 約3.1m・約5.6㎡（2〜8号）／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'
                             : narrow ? '間口 約1.5m × 奥行 約3.1m・約4.7㎡（間口の狭い区画）／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'
                             : '間口 約1.8m × 奥行 約3.1m・約5.6㎡／内高 約2.18m（ハイルーフ仕様・全高 約2.39m）'],
-          ['仕様', narrow === 'all' ? 'ハイルーフ仕様／1号：豪雪型、2〜8号：多雪型（積雪100cm対応）' : narrow ? 'ハイルーフ仕様／豪雪型' : 'ハイルーフ仕様／多雪型（積雪100cm対応）'],
+          ['仕様', 'ハイルーフ仕様／多雪型（積雪100cm対応）'],
           ['内装','落ち着いた黒の内装・スポットライトが映えるダクトレール照明・黒エポキシ床（予定）'],
           ['設備','電源・エアー配管'],
-          ['収納','後面棚（Dセット）標準装備（全8区画・側面棚はなし）'],
+          ['収納','後面棚（Dセット）標準装備（全8区画・側面棚はなし）― 区画の奥の壁面に付く棚で、ヘルメットや用品の収納に使えます'],
           ['空室待ち予約','終了日確定契約は終了日を公開し、募集開始後は常時予約を受け付けます（現在は受付開始前です）。予約の確定条件と流れは、空室待ち予約ページをご覧ください。'],
           ['途中解約','通常契約・終了日確定契約とも、解約する月の2か月前までにお申し出いただければ追加のお支払いはありません（解約月の分まで）。1か月前のお申し出の場合は解約月＋1か月分まで、解約する月と同じ月のお申し出の場合は解約月＋2か月分までお支払いいただきます。終了日確定契約では、お支払いは元の契約期間の終わり（終了日）までを上限とし、終了日を超える分の請求はありません。既にお支払い済みの分の返金もありません。'],
           ['ご予約',{intro:'本人確認・承認・契約賃料2か月分の前払いで予約が確定します。詳しくは空室待ち予約ページをご覧ください。', plans:[['通常契約','¥40,000'],['終了日確定契約','¥36,000']], outro:'キャンセル時は、前払いいただいた2か月分は返金いたしません。'}],
@@ -3947,8 +4051,8 @@
         rows:[['警備','ALSOKのカメラ・警備体制'],['入室管理','フリーガレージはカードキー方式で、入退室の履歴が記録されます'],['映像の扱い','防犯・事故対応の目的でのみ使用し、法令に基づく場合を除き第三者へ提供しません']],
         note:NOTE_PLAN, cta:CTA_CONTACT},
       'feat-snow':{tag:'設備と安心', title:'多雪仕様とドライな室内',
-        lead:'車ガレージとバイク2〜8号は多雪型（積雪100cm対応）、バイク1号は豪雪型です。全棟に換気対策を施し、湿気をためないため、錆や結露を抑えて乾いた状態で保管・作業できます。',
-        rows:[['車ガレージ','多雪型（積雪100cm対応）／換気ファン用パネル付き'],['バイクガレージ','ハイルーフ仕様／1号：豪雪型、2〜8号：多雪型（積雪100cm対応）'],['洗車設備','フリーガレージに水道・洗車設備を完備']],
+        lead:'車ガレージとバイクガレージは多雪型（積雪100cm対応）です。全棟に換気対策を施し、湿気をためないため、錆や結露を抑えて乾いた状態で保管・作業できます。',
+        rows:[['車ガレージ','多雪型（積雪100cm対応）／換気ファン用パネル付き'],['バイクガレージ','ハイルーフ仕様／多雪型（積雪100cm対応）'],['洗車設備','フリーガレージに水道・洗車設備を完備']],
         note:NOTE_PLAN, cta:CTA_CONTACT},
       'feat-yard':{tag:'設備と安心', title:'区画された敷地',
         lead:'約100坪の敷地に車棟（1〜4号＋フリーガレージ）とバイク棟（1〜8号）を配置。車棟の前には約7.8mのヤードを確保します。',
@@ -3956,7 +4060,7 @@
         note:NOTE_PLAN, cta:[{label:'配置図を見る', href:'#layout', primary:true}, {label:'お問い合わせ', href:'#contact'}]},
       'feat-snowremoval':{tag:'設備と安心', title:'冬季の除雪について',
         lead:'除雪体制は、地元業者への委託を含めて検討中で、開業までに決定してご案内します。',
-        rows:[['建物','車ガレージ・バイク2〜8号：多雪型（積雪100cm対応）／バイク1号：豪雪型'],['除雪体制','検討中 ― 開業までに決定してご案内します'],['大雪・吹雪の際','出入りに時間をいただく場合があります。各区画シャッター前の雪寄せにご協力をお願いすることがあります']],
+        rows:[['建物','車ガレージ・バイクガレージ：多雪型（積雪100cm対応）'],['除雪体制','検討中 ― 開業までに決定してご案内します'],['大雪・吹雪の際','出入りに時間をいただく場合があります。各区画シャッター前の雪寄せにご協力をお願いすることがあります']],
         note:NOTE_PLAN, cta:CTA_CONTACT},
       'feat-cardkey':{tag:'設備と安心', title:'フリーガレージのカードキー入室管理',
         lead:'フリーガレージは契約者だけが入れるカードキー方式。利用履歴が残る安心の仕組みです。',
@@ -3972,7 +4076,7 @@
       'price-bike':{tag:'料金プラン', title:'バイクガレージ 1〜8号',
         lead:'フリーガレージの利用権が付いた月額です。間口の狭い1号も含め、全8区画同額です。車両保管・倉庫利用・併用のいずれの用途でも同額です。',
         plans:[['通常契約','¥20,000','/ 月'],['終了日確定契約','¥18,000','/ 月']], per:'フリーガレージ利用権付き',
-        rows:[['区画','間口 約1.5m（1号）・約1.8m（2〜8号）× 奥行 約3.1m／内高 約2.18m（ハイルーフ仕様）'],['設備','後面棚（Dセット）標準装備（全8区画・側面棚はなし）／電源・エアー配管'],['空室待ち予約','終了日確定契約は終了日を公開し、募集開始後は常時予約を受け付けます（現在は受付開始前です）。予約の確定条件と流れは、空室待ち予約ページをご覧ください。'],['途中解約','通常契約・終了日確定契約とも、解約する月の2か月前までにお申し出いただければ追加のお支払いはありません（解約月の分まで）。1か月前のお申し出の場合は解約月＋1か月分まで、解約する月と同じ月のお申し出の場合は解約月＋2か月分までお支払いいただきます。終了日確定契約では、お支払いは元の契約期間の終わり（終了日）までを上限とし、終了日を超える分の請求はありません。既にお支払い済みの分の返金もありません。'],['ご予約',{intro:'本人確認・承認・契約賃料2か月分の前払いで予約が確定します。詳しくは空室待ち予約ページをご覧ください。', plans:[['通常契約','¥40,000'],['終了日確定契約','¥36,000']], outro:'キャンセル時は、前払いいただいた2か月分は返金いたしません。'}],['お支払い','口座振替・クレジットカード（現金は取り扱いません）']],
+        rows:[['区画','間口 約1.5m（1号）・約1.8m（2〜8号）× 奥行 約3.1m／内高 約2.18m（ハイルーフ仕様）'],['設備','後面棚（Dセット）標準装備（全8区画・側面棚はなし。区画の奥の壁面に付く棚で、ヘルメットや用品の収納に使えます）／電源・エアー配管'],['空室待ち予約','終了日確定契約は終了日を公開し、募集開始後は常時予約を受け付けます（現在は受付開始前です）。予約の確定条件と流れは、空室待ち予約ページをご覧ください。'],['途中解約','通常契約・終了日確定契約とも、解約する月の2か月前までにお申し出いただければ追加のお支払いはありません（解約月の分まで）。1か月前のお申し出の場合は解約月＋1か月分まで、解約する月と同じ月のお申し出の場合は解約月＋2か月分までお支払いいただきます。終了日確定契約では、お支払いは元の契約期間の終わり（終了日）までを上限とし、終了日を超える分の請求はありません。既にお支払い済みの分の返金もありません。'],['ご予約',{intro:'本人確認・承認・契約賃料2か月分の前払いで予約が確定します。詳しくは空室待ち予約ページをご覧ください。', plans:[['通常契約','¥40,000'],['終了日確定契約','¥36,000']], outro:'キャンセル時は、前払いいただいた2か月分は返金いたしません。'}],['お支払い','口座振替・クレジットカード（現金は取り扱いません）']],
         note:NOTE_PLAN, cta:CTA_PRICE},
       'price-free':{tag:'料金プラン', title:'フリーガレージ 0号（共用）',
         lead:'単独での募集は行わず、全契約者が24時間使える共用設備です。車ガレージは月額に利用料が含まれ、バイク契約者にも利用権が付きます。',
